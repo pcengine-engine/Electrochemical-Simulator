@@ -1,0 +1,61 @@
+name: MVP 0.3 Alpha independent planar reference (illustrative physical inputs)
+electrolyte:
+  type: conventional
+  temperature_K: 298.15
+  redox_concentration_M: 0.001
+  conductivity_S_m: 1.0
+  redox_accessible_fraction: 1.0
+  chemical_loss_rate_s: 0.0
+  background:
+    cathodic_onset_V: -1.8
+    cathodic_scale_A_m2: 0.0
+    cathodic_slope_V: 0.1
+electrode:
+  material: glassy_carbon
+  geometry: planar_disk
+  radius_mm: 1.5
+  kinetic_active_fraction: 1.0
+  electron_transfer_k0_m_s: 0.01
+  transfer_coefficient: 0.5
+  double_layer_capacitance_F_m2: 0.0
+cell:
+  electrolyte_volume_mL: 20
+  diffusion_domain_um: 600.0
+  electrode_spacing_mm: 3
+  uncompensated_resistance_ohm: 0.0
+  resistance_mode: manual
+cv:
+  reference_electrode: configured theoretical reference (no conversion)
+  start_V: 0.25
+  vertex_V: -0.25
+  end_V: 0.25
+  scan_rate_V_s: 0.1
+  cycles: 1
+redox:
+  electrons: 1
+  formal_potential_V: 0.0
+  diffusion_oxidized_m2_s: 1.0e-09
+  diffusion_reduced_m2_s: 1.0e-09
+  initial_state: oxidized
+  initial_reduced_fraction: 0.0
+numerics:
+  grid_points: 240
+  time_step_s: 0.01
+  electrode_boundary: linear_face
+  potential_root_tolerance_V: 1.0e-13
+transport:
+  mode: phase_resolved
+  reference_environment: bulk
+  electrode_environment: bulk
+  environments:
+  - name: bulk
+    fraction: 1.0
+    partition_oxidized: 1.0
+    partition_reduced: 1.0
+    diffusion_oxidized_m2_s: 1.0e-09
+    diffusion_reduced_m2_s: 1.0e-09
+  exchange: []
+parameter_provenance:
+  status: illustrative physical inputs, no experimental calibration
+  purpose: Independent numerical verification of planar reversible limit; not Peng
+    or NMPI fit

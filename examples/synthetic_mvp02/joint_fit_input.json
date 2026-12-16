@@ -1,0 +1,19 @@
+{
+  "status": "SYNTHETIC, not experimental validation",
+  "true_k0_m_s": 2e-05,
+  "true_loss_rate_s": 0.08,
+  "datasets": [
+    {
+      "config": "scan_0.json",
+      "csv": "scan_0.csv",
+      "blank": "blank_0.csv",
+      "noise_sigma_A": 2e-10
+    },
+    {
+      "config": "scan_1.json",
+      "csv": "scan_1.csv",
+      "blank": "blank_1.csv",
+      "noise_sigma_A": 2e-10
+    }
+  ]
+}

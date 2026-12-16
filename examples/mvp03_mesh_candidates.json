@@ -1,0 +1,38 @@
+[
+  {
+    "grid_points": 120,
+    "time_step_s": 0.01
+  },
+  {
+    "grid_points": 120,
+    "time_step_s": 0.005
+  },
+  {
+    "grid_points": 120,
+    "time_step_s": 0.000625
+  },
+  {
+    "grid_points": 240,
+    "time_step_s": 0.01
+  },
+  {
+    "grid_points": 240,
+    "time_step_s": 0.005
+  },
+  {
+    "grid_points": 240,
+    "time_step_s": 0.000625
+  },
+  {
+    "grid_points": 480,
+    "time_step_s": 0.01
+  },
+  {
+    "grid_points": 480,
+    "time_step_s": 0.005
+  },
+  {
+    "grid_points": 480,
+    "time_step_s": 0.000625
+  }
+]

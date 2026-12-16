@@ -1,0 +1,927 @@
+{
+  "configuration": {
+    "schema_version": "1.1",
+    "species": [
+      {
+        "schema_version": "1.1",
+        "species_id": "demo_a_oxidized",
+        "phase": "bulk",
+        "identity_state": "user_confirmed",
+        "identity_source": {
+          "schema_version": "1.1",
+          "source_id": "generalized-demo-assumptions",
+          "locator": "Hypothetical author-declared test inputs",
+          "method": "synthetic configuration for software testing",
+          "version": "1",
+          "date": null,
+          "conditions": {
+            "formulation": "hypothetical-planar-pair-a",
+            "phase": "bulk",
+            "temperature_K": 300.0
+          }
+        },
+        "charge": 1,
+        "atoms": null,
+        "diffusivity": {
+          "schema_version": "1.1",
+          "name": "D_ox",
+          "quantity": {
+            "schema_version": "1.1",
+            "value": 1.05e-09,
+            "units": "m2/s",
+            "basis": "not_applicable"
+          },
+          "evidence": "assumed",
+          "applicability": "target_conditions",
+          "source": {
+            "schema_version": "1.1",
+            "source_id": "generalized-demo-assumptions",
+            "locator": "Hypothetical author-declared test inputs",
+            "method": "synthetic configuration for software testing",
+            "version": "1",
+            "date": null,
+            "conditions": {
+              "formulation": "hypothetical-planar-pair-a",
+              "phase": "bulk",
+              "temperature_K": 300.0
+            }
+          },
+          "uncertainty": {
+            "schema_version": "1.1",
+            "kind": "unknown",
+            "lower": null,
+            "upper": null,
+            "correlation_group": null
+          },
+          "assumptions": [],
+          "conflicts": [],
+          "limitations": [],
+          "categorical_value": null,
+          "configuration_path": null,
+          "origin": "supplied",
+          "active": true,
+          "physical_rule": "any",
+          "expected_unit": null,
+          "dependencies": [],
+          "applicability_reason": "not assessed",
+          "chemical_id": "demo_a_oxidized",
+          "dependency_roles": {},
+          "usage": "computational"
+        },
+        "initial_concentration": {
+          "schema_version": "1.1",
+          "name": "c_ox",
+          "quantity": {
+            "schema_version": "1.1",
+            "value": 1.4,
+            "units": "mol/m3",
+            "basis": "environment_volume"
+          },
+          "evidence": "assumed",
+          "applicability": "target_conditions",
+          "source": {
+            "schema_version": "1.1",
+            "source_id": "generalized-demo-assumptions",
+            "locator": "Hypothetical author-declared test inputs",
+            "method": "synthetic configuration for software testing",
+            "version": "1",
+            "date": null,
+            "conditions": {
+              "formulation": "hypothetical-planar-pair-a",
+              "phase": "bulk",
+              "temperature_K": 300.0
+            }
+          },
+          "uncertainty": {
+            "schema_version": "1.1",
+            "kind": "unknown",
+            "lower": null,
+            "upper": null,
+            "correlation_group": null
+          },
+          "assumptions": [],
+          "conflicts": [],
+          "limitations": [],
+          "categorical_value": null,
+          "configuration_path": null,
+          "origin": "supplied",
+          "active": true,
+          "physical_rule": "any",
+          "expected_unit": null,
+          "dependencies": [],
+          "applicability_reason": "not assessed",
+          "chemical_id": "demo_a_oxidized",
+          "dependency_roles": {},
+          "usage": "computational"
+        }
+      },
+      {
+        "schema_version": "1.1",
+        "species_id": "demo_a_reduced",
+        "phase": "bulk",
+        "identity_state": "user_confirmed",
+        "identity_source": {
+          "schema_version": "1.1",
+          "source_id": "generalized-demo-assumptions",
+          "locator": "Hypothetical author-declared test inputs",
+          "method": "synthetic configuration for software testing",
+          "version": "1",
+          "date": null,
+          "conditions": {
+            "formulation": "hypothetical-planar-pair-a",
+            "phase": "bulk",
+            "temperature_K": 300.0
+          }
+        },
+        "charge": 0,
+        "atoms": null,
+        "diffusivity": {
+          "schema_version": "1.1",
+          "name": "D_red",
+          "quantity": {
+            "schema_version": "1.1",
+            "value": 8.65e-10,
+            "units": "m2/s",
+            "basis": "not_applicable"
+          },
+          "evidence": "assumed",
+          "applicability": "target_conditions",
+          "source": {
+            "schema_version": "1.1",
+            "source_id": "generalized-demo-assumptions",
+            "locator": "Hypothetical author-declared test inputs",
+            "method": "synthetic configuration for software testing",
+            "version": "1",
+            "date": null,
+            "conditions": {
+              "formulation": "hypothetical-planar-pair-a",
+              "phase": "bulk",
+              "temperature_K": 300.0
+            }
+          },
+          "uncertainty": {
+            "schema_version": "1.1",
+            "kind": "unknown",
+            "lower": null,
+            "upper": null,
+            "correlation_group": null
+          },
+          "assumptions": [],
+          "conflicts": [],
+          "limitations": [],
+          "categorical_value": null,
+          "configuration_path": null,
+          "origin": "supplied",
+          "active": true,
+          "physical_rule": "any",
+          "expected_unit": null,
+          "dependencies": [],
+          "applicability_reason": "not assessed",
+          "chemical_id": "demo_a_reduced",
+          "dependency_roles": {},
+          "usage": "computational"
+        },
+        "initial_concentration": {
+          "schema_version": "1.1",
+          "name": "c_red",
+          "quantity": {
+            "schema_version": "1.1",
+            "value": 0.12,
+            "units": "mol/m3",
+            "basis": "environment_volume"
+          },
+          "evidence": "assumed",
+          "applicability": "target_conditions",
+          "source": {
+            "schema_version": "1.1",
+            "source_id": "generalized-demo-assumptions",
+            "locator": "Hypothetical author-declared test inputs",
+            "method": "synthetic configuration for software testing",
+            "version": "1",
+            "date": null,
+            "conditions": {
+              "formulation": "hypothetical-planar-pair-a",
+              "phase": "bulk",
+              "temperature_K": 300.0
+            }
+          },
+          "uncertainty": {
+            "schema_version": "1.1",
+            "kind": "unknown",
+            "lower": null,
+            "upper": null,
+            "correlation_group": null
+          },
+          "assumptions": [],
+          "conflicts": [],
+          "limitations": [],
+          "categorical_value": null,
+          "configuration_path": null,
+          "origin": "supplied",
+          "active": true,
+          "physical_rule": "any",
+          "expected_unit": null,
+          "dependencies": [],
+          "applicability_reason": "not assessed",
+          "chemical_id": "demo_a_reduced",
+          "dependency_roles": {},
+          "usage": "computational"
+        }
+      }
+    ],
+    "reaction": {
+      "schema_version": "1.1",
+      "reaction_id": "demo_a_one_electron",
+      "stoichiometry": {
+        "demo_a_oxidized": -1,
+        "demo_a_reduced": 1
+      },
+      "electrons": 1,
+      "source": {
+        "schema_version": "1.1",
+        "source_id": "generalized-demo-assumptions",
+        "locator": "Hypothetical author-declared test inputs",
+        "method": "synthetic configuration for software testing",
+        "version": "1",
+        "date": null,
+        "conditions": {
+          "formulation": "hypothetical-planar-pair-a",
+          "phase": "bulk",
+          "temperature_K": 300.0
+        }
+      },
+      "potential": {
+        "schema_version": "1.1",
+        "name": "E0",
+        "quantity": {
+          "schema_version": "1.1",
+          "value": 0.0,
+          "units": "V",
+          "basis": "not_applicable"
+        },
+        "evidence": "assumed",
+        "applicability": "target_conditions",
+        "source": {
+          "schema_version": "1.1",
+          "source_id": "generalized-demo-assumptions",
+          "locator": "Hypothetical author-declared test inputs",
+          "method": "synthetic configuration for software testing",
+          "version": "1",
+          "date": null,
+          "conditions": {
+            "formulation": "hypothetical-planar-pair-a",
+            "phase": "bulk",
+            "temperature_K": 300.0
+          }
+        },
+        "uncertainty": {
+          "schema_version": "1.1",
+          "kind": "unknown",
+          "lower": null,
+          "upper": null,
+          "correlation_group": null
+        },
+        "assumptions": [],
+        "conflicts": [],
+        "limitations": [],
+        "categorical_value": null,
+        "configuration_path": null,
+        "origin": "supplied",
+        "active": true,
+        "physical_rule": "any",
+        "expected_unit": null,
+        "dependencies": [],
+        "applicability_reason": "not assessed",
+        "chemical_id": null,
+        "dependency_roles": {},
+        "usage": "computational"
+      },
+      "potential_kind": "standard",
+      "reference_electrode": "hypothetical-reference-A",
+      "activity_convention": "constant_gamma_concentration_standard",
+      "kinetic_model": "activity_bv",
+      "rate_constant": {
+        "schema_version": "1.1",
+        "name": "k0",
+        "quantity": {
+          "schema_version": "1.1",
+          "value": 0.0002,
+          "units": "m/s",
+          "basis": "not_applicable"
+        },
+        "evidence": "assumed",
+        "applicability": "target_conditions",
+        "source": {
+          "schema_version": "1.1",
+          "source_id": "generalized-demo-assumptions",
+          "locator": "Hypothetical author-declared test inputs",
+          "method": "synthetic configuration for software testing",
+          "version": "1",
+          "date": null,
+          "conditions": {
+            "formulation": "hypothetical-planar-pair-a",
+            "phase": "bulk",
+            "temperature_K": 300.0
+          }
+        },
+        "uncertainty": {
+          "schema_version": "1.1",
+          "kind": "unknown",
+          "lower": null,
+          "upper": null,
+          "correlation_group": null
+        },
+        "assumptions": [],
+        "conflicts": [],
+        "limitations": [],
+        "categorical_value": null,
+        "configuration_path": null,
+        "origin": "supplied",
+        "active": true,
+        "physical_rule": "any",
+        "expected_unit": null,
+        "dependencies": [],
+        "applicability_reason": "not assessed",
+        "chemical_id": null,
+        "dependency_roles": {},
+        "usage": "computational"
+      },
+      "transfer_coefficient": {
+        "schema_version": "1.1",
+        "name": "alpha",
+        "quantity": {
+          "schema_version": "1.1",
+          "value": 0.46,
+          "units": "1",
+          "basis": "not_applicable"
+        },
+        "evidence": "assumed",
+        "applicability": "target_conditions",
+        "source": {
+          "schema_version": "1.1",
+          "source_id": "generalized-demo-assumptions",
+          "locator": "Hypothetical author-declared test inputs",
+          "method": "synthetic configuration for software testing",
+          "version": "1",
+          "date": null,
+          "conditions": {
+            "formulation": "hypothetical-planar-pair-a",
+            "phase": "bulk",
+            "temperature_K": 300.0
+          }
+        },
+        "uncertainty": {
+          "schema_version": "1.1",
+          "kind": "unknown",
+          "lower": null,
+          "upper": null,
+          "correlation_group": null
+        },
+        "assumptions": [],
+        "conflicts": [],
+        "limitations": [],
+        "categorical_value": null,
+        "configuration_path": null,
+        "origin": "supplied",
+        "active": true,
+        "physical_rule": "any",
+        "expected_unit": null,
+        "dependencies": [],
+        "applicability_reason": "not assessed",
+        "chemical_id": null,
+        "dependency_roles": {},
+        "usage": "computational"
+      }
+    },
+    "temperature": {
+      "schema_version": "1.1",
+      "name": "T",
+      "quantity": {
+        "schema_version": "1.1",
+        "value": 300.0,
+        "units": "K",
+        "basis": "not_applicable"
+      },
+      "evidence": "assumed",
+      "applicability": "target_conditions",
+      "source": {
+        "schema_version": "1.1",
+        "source_id": "generalized-demo-assumptions",
+        "locator": "Hypothetical author-declared test inputs",
+        "method": "synthetic configuration for software testing",
+        "version": "1",
+        "date": null,
+        "conditions": {
+          "formulation": "hypothetical-planar-pair-a",
+          "phase": "bulk",
+          "temperature_K": 300.0
+        }
+      },
+      "uncertainty": {
+        "schema_version": "1.1",
+        "kind": "unknown",
+        "lower": null,
+        "upper": null,
+        "correlation_group": null
+      },
+      "assumptions": [],
+      "conflicts": [],
+      "limitations": [],
+      "categorical_value": null,
+      "configuration_path": null,
+      "origin": "supplied",
+      "active": true,
+      "physical_rule": "any",
+      "expected_unit": null,
+      "dependencies": [],
+      "applicability_reason": "not assessed",
+      "chemical_id": null,
+      "dependency_roles": {},
+      "usage": "computational"
+    },
+    "area": {
+      "schema_version": "1.1",
+      "name": "A",
+      "quantity": {
+        "schema_version": "1.1",
+        "value": 2e-06,
+        "units": "m2",
+        "basis": "not_applicable"
+      },
+      "evidence": "assumed",
+      "applicability": "target_conditions",
+      "source": {
+        "schema_version": "1.1",
+        "source_id": "generalized-demo-assumptions",
+        "locator": "Hypothetical author-declared test inputs",
+        "method": "synthetic configuration for software testing",
+        "version": "1",
+        "date": null,
+        "conditions": {
+          "formulation": "hypothetical-planar-pair-a",
+          "phase": "bulk",
+          "temperature_K": 300.0
+        }
+      },
+      "uncertainty": {
+        "schema_version": "1.1",
+        "kind": "unknown",
+        "lower": null,
+        "upper": null,
+        "correlation_group": null
+      },
+      "assumptions": [],
+      "conflicts": [],
+      "limitations": [],
+      "categorical_value": null,
+      "configuration_path": null,
+      "origin": "supplied",
+      "active": true,
+      "physical_rule": "any",
+      "expected_unit": null,
+      "dependencies": [],
+      "applicability_reason": "not assessed",
+      "chemical_id": null,
+      "dependency_roles": {},
+      "usage": "computational"
+    },
+    "start": {
+      "schema_version": "1.1",
+      "name": "start",
+      "quantity": {
+        "schema_version": "1.1",
+        "value": 0.18,
+        "units": "V",
+        "basis": "not_applicable"
+      },
+      "evidence": "assumed",
+      "applicability": "target_conditions",
+      "source": {
+        "schema_version": "1.1",
+        "source_id": "generalized-demo-assumptions",
+        "locator": "Hypothetical author-declared test inputs",
+        "method": "synthetic configuration for software testing",
+        "version": "1",
+        "date": null,
+        "conditions": {
+          "formulation": "hypothetical-planar-pair-a",
+          "phase": "bulk",
+          "temperature_K": 300.0
+        }
+      },
+      "uncertainty": {
+        "schema_version": "1.1",
+        "kind": "unknown",
+        "lower": null,
+        "upper": null,
+        "correlation_group": null
+      },
+      "assumptions": [],
+      "conflicts": [],
+      "limitations": [],
+      "categorical_value": null,
+      "configuration_path": null,
+      "origin": "supplied",
+      "active": true,
+      "physical_rule": "any",
+      "expected_unit": null,
+      "dependencies": [],
+      "applicability_reason": "not assessed",
+      "chemical_id": null,
+      "dependency_roles": {},
+      "usage": "computational"
+    },
+    "vertex": {
+      "schema_version": "1.1",
+      "name": "vertex",
+      "quantity": {
+        "schema_version": "1.1",
+        "value": -0.18,
+        "units": "V",
+        "basis": "not_applicable"
+      },
+      "evidence": "assumed",
+      "applicability": "target_conditions",
+      "source": {
+        "schema_version": "1.1",
+        "source_id": "generalized-demo-assumptions",
+        "locator": "Hypothetical author-declared test inputs",
+        "method": "synthetic configuration for software testing",
+        "version": "1",
+        "date": null,
+        "conditions": {
+          "formulation": "hypothetical-planar-pair-a",
+          "phase": "bulk",
+          "temperature_K": 300.0
+        }
+      },
+      "uncertainty": {
+        "schema_version": "1.1",
+        "kind": "unknown",
+        "lower": null,
+        "upper": null,
+        "correlation_group": null
+      },
+      "assumptions": [],
+      "conflicts": [],
+      "limitations": [],
+      "categorical_value": null,
+      "configuration_path": null,
+      "origin": "supplied",
+      "active": true,
+      "physical_rule": "any",
+      "expected_unit": null,
+      "dependencies": [],
+      "applicability_reason": "not assessed",
+      "chemical_id": null,
+      "dependency_roles": {},
+      "usage": "computational"
+    },
+    "end": {
+      "schema_version": "1.1",
+      "name": "end",
+      "quantity": {
+        "schema_version": "1.1",
+        "value": 0.18,
+        "units": "V",
+        "basis": "not_applicable"
+      },
+      "evidence": "assumed",
+      "applicability": "target_conditions",
+      "source": {
+        "schema_version": "1.1",
+        "source_id": "generalized-demo-assumptions",
+        "locator": "Hypothetical author-declared test inputs",
+        "method": "synthetic configuration for software testing",
+        "version": "1",
+        "date": null,
+        "conditions": {
+          "formulation": "hypothetical-planar-pair-a",
+          "phase": "bulk",
+          "temperature_K": 300.0
+        }
+      },
+      "uncertainty": {
+        "schema_version": "1.1",
+        "kind": "unknown",
+        "lower": null,
+        "upper": null,
+        "correlation_group": null
+      },
+      "assumptions": [],
+      "conflicts": [],
+      "limitations": [],
+      "categorical_value": null,
+      "configuration_path": null,
+      "origin": "supplied",
+      "active": true,
+      "physical_rule": "any",
+      "expected_unit": null,
+      "dependencies": [],
+      "applicability_reason": "not assessed",
+      "chemical_id": null,
+      "dependency_roles": {},
+      "usage": "computational"
+    },
+    "scan_rate": {
+      "schema_version": "1.1",
+      "name": "scan",
+      "quantity": {
+        "schema_version": "1.1",
+        "value": 0.1,
+        "units": "V/s",
+        "basis": "not_applicable"
+      },
+      "evidence": "assumed",
+      "applicability": "target_conditions",
+      "source": {
+        "schema_version": "1.1",
+        "source_id": "generalized-demo-assumptions",
+        "locator": "Hypothetical author-declared test inputs",
+        "method": "synthetic configuration for software testing",
+        "version": "1",
+        "date": null,
+        "conditions": {
+          "formulation": "hypothetical-planar-pair-a",
+          "phase": "bulk",
+          "temperature_K": 300.0
+        }
+      },
+      "uncertainty": {
+        "schema_version": "1.1",
+        "kind": "unknown",
+        "lower": null,
+        "upper": null,
+        "correlation_group": null
+      },
+      "assumptions": [],
+      "conflicts": [],
+      "limitations": [],
+      "categorical_value": null,
+      "configuration_path": null,
+      "origin": "supplied",
+      "active": true,
+      "physical_rule": "any",
+      "expected_unit": null,
+      "dependencies": [],
+      "applicability_reason": "not assessed",
+      "chemical_id": null,
+      "dependency_roles": {},
+      "usage": "computational"
+    },
+    "cycles": 1,
+    "assumptions": [
+      "closed_outer_boundary",
+      "concentration_standard_state",
+      "constant_activity_coefficients",
+      "constant_diffusivity",
+      "homogeneous_liquid",
+      "no_side_reactions",
+      "planar_1d",
+      "supporting_electrolyte_no_migration",
+      "zero_resistance_and_capacitance"
+    ],
+    "standard_state": "concentration",
+    "quotient": "product_over_reactant",
+    "waveform_reference": "hypothetical-reference-A",
+    "standard_concentration": {
+      "schema_version": "1.1",
+      "name": "standard_concentration",
+      "quantity": {
+        "schema_version": "1.1",
+        "value": 1000.0,
+        "units": "mol/m3",
+        "basis": "environment_volume"
+      },
+      "evidence": "assumed",
+      "applicability": "target_conditions",
+      "source": {
+        "schema_version": "1.1",
+        "source_id": "generalized-demo-assumptions",
+        "locator": "Hypothetical author-declared test inputs",
+        "method": "synthetic configuration for software testing",
+        "version": "1",
+        "date": null,
+        "conditions": {
+          "formulation": "hypothetical-planar-pair-a",
+          "phase": "bulk",
+          "temperature_K": 300.0
+        }
+      },
+      "uncertainty": {
+        "schema_version": "1.1",
+        "kind": "unknown",
+        "lower": null,
+        "upper": null,
+        "correlation_group": null
+      },
+      "assumptions": [],
+      "conflicts": [],
+      "limitations": [],
+      "categorical_value": null,
+      "configuration_path": null,
+      "origin": "supplied",
+      "active": true,
+      "physical_rule": "any",
+      "expected_unit": null,
+      "dependencies": [],
+      "applicability_reason": "not assessed",
+      "chemical_id": null,
+      "dependency_roles": {},
+      "usage": "computational"
+    },
+    "activity_coefficients": {
+      "demo_a_oxidized": {
+        "schema_version": "1.1",
+        "name": "activity_coefficient",
+        "quantity": {
+          "schema_version": "1.1",
+          "value": 0.72,
+          "units": "1",
+          "basis": "not_applicable"
+        },
+        "evidence": "assumed",
+        "applicability": "target_conditions",
+        "source": {
+          "schema_version": "1.1",
+          "source_id": "generalized-demo-assumptions",
+          "locator": "Hypothetical author-declared test inputs",
+          "method": "synthetic configuration for software testing",
+          "version": "1",
+          "date": null,
+          "conditions": {
+            "formulation": "hypothetical-planar-pair-a",
+            "phase": "bulk",
+            "temperature_K": 300.0
+          }
+        },
+        "uncertainty": {
+          "schema_version": "1.1",
+          "kind": "unknown",
+          "lower": null,
+          "upper": null,
+          "correlation_group": null
+        },
+        "assumptions": [],
+        "conflicts": [],
+        "limitations": [],
+        "categorical_value": null,
+        "configuration_path": null,
+        "origin": "supplied",
+        "active": true,
+        "physical_rule": "any",
+        "expected_unit": null,
+        "dependencies": [],
+        "applicability_reason": "not assessed",
+        "chemical_id": "demo_a_oxidized",
+        "dependency_roles": {},
+        "usage": "computational"
+      },
+      "demo_a_reduced": {
+        "schema_version": "1.1",
+        "name": "activity_coefficient",
+        "quantity": {
+          "schema_version": "1.1",
+          "value": 0.91,
+          "units": "1",
+          "basis": "not_applicable"
+        },
+        "evidence": "assumed",
+        "applicability": "target_conditions",
+        "source": {
+          "schema_version": "1.1",
+          "source_id": "generalized-demo-assumptions",
+          "locator": "Hypothetical author-declared test inputs",
+          "method": "synthetic configuration for software testing",
+          "version": "1",
+          "date": null,
+          "conditions": {
+            "formulation": "hypothetical-planar-pair-a",
+            "phase": "bulk",
+            "temperature_K": 300.0
+          }
+        },
+        "uncertainty": {
+          "schema_version": "1.1",
+          "kind": "unknown",
+          "lower": null,
+          "upper": null,
+          "correlation_group": null
+        },
+        "assumptions": [],
+        "conflicts": [],
+        "limitations": [],
+        "categorical_value": null,
+        "configuration_path": null,
+        "origin": "supplied",
+        "active": true,
+        "physical_rule": "any",
+        "expected_unit": null,
+        "dependencies": [],
+        "applicability_reason": "not assessed",
+        "chemical_id": "demo_a_reduced",
+        "dependency_roles": {},
+        "usage": "computational"
+      }
+    }
+  },
+  "formulation": "hypothetical-planar-pair-a",
+  "exploratory_consent": true,
+  "assumed_consent": true,
+  "numerics": "automatic",
+  "formulation_context": {
+    "phase": "bulk",
+    "electrode_geometry": "planar",
+    "electrode_material": "Hypothetical inert planar electrode",
+    "migration": "neglected_supporting_electrolyte",
+    "convection": "none",
+    "resistance_ohm": 0.0,
+    "equilibration": "Assumed uniform initial concentrations",
+    "composition": {
+      "components": [
+        {
+          "name": "Hypothetical carrier solvent",
+          "chemical_id": "demo_solvent",
+          "amount": {
+            "value": 97.0,
+            "units": "%",
+            "basis": "mass_fraction"
+          }
+        },
+        {
+          "name": "Hypothetical supporting electrolyte",
+          "chemical_id": "demo_support",
+          "amount": {
+            "value": 3.0,
+            "units": "%",
+            "basis": "mass_fraction"
+          }
+        }
+      ],
+      "temperature": {
+        "value": 300.0,
+        "units": "K",
+        "basis": "not_applicable"
+      },
+      "preparation": "Hypothetical example for software acceptance",
+      "redox_loading": {
+        "value": 1.52,
+        "units": "mM",
+        "basis": "environment_volume"
+      }
+    },
+    "experiment": {
+      "electrode_material": "Hypothetical inert planar electrode",
+      "geometry": "planar",
+      "reference_electrode": "hypothetical-reference-A",
+      "start": {
+        "value": 0.18,
+        "units": "V",
+        "basis": "not_applicable"
+      },
+      "vertex": {
+        "value": -0.18,
+        "units": "V",
+        "basis": "not_applicable"
+      },
+      "end": {
+        "value": 0.18,
+        "units": "V",
+        "basis": "not_applicable"
+      },
+      "scan_rate": {
+        "value": 100.0,
+        "units": "mV/s",
+        "basis": "not_applicable"
+      },
+      "cycles": 1,
+      "geometry_inputs": {
+        "area": {
+          "value": 0.02,
+          "units": "cm2",
+          "basis": "not_applicable"
+        }
+      }
+    },
+    "phase_assessment": {
+      "morphology": "unknown",
+      "macroscopic_phase_count": 1,
+      "source": {
+        "schema_version": "1.1",
+        "source_id": "generalized-demo-assumptions",
+        "locator": "Hypothetical author-declared test inputs",
+        "method": "synthetic configuration for software testing",
+        "version": "1",
+        "date": null,
+        "conditions": {
+          "formulation": "hypothetical-planar-pair-a",
+          "phase": "bulk",
+          "temperature_K": 300.0
+        }
+      },
+      "assumptions": [
+        "Hypothetical one-phase declaration for workflow testing"
+      ]
+    }
+  }
+}

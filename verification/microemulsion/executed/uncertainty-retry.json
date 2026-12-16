@@ -1,0 +1,22 @@
+{
+  "id": "442e855f20bb4fa5b75a11c910d2cee6",
+  "state": "failed",
+  "study": "independent",
+  "configuration_sha256": "7a1ffd737377301cb4c1b7c5c9886476a5dc19e03a6afc290a45cad35a9e54b5",
+  "source_sha256": "7a89a5dc967d4c5ba61b31e8a2edf072055708ee5cdc15f48fcf943fd1c3d3b8",
+  "completed_evaluations": 0,
+  "total_evaluations": 2,
+  "qualification_status": "QUALIFICATION_OPEN",
+  "attempts": [
+    {
+      "number": 1,
+      "state": "failed",
+      "elapsed_seconds": 19.23549490000005,
+      "cpu_seconds": 2.859375,
+      "failure": "SQLITE_PROTOCOL"
+    }
+  ],
+  "storage_error": null,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false
+}

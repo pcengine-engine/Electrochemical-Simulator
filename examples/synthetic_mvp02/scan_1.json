@@ -1,0 +1,117 @@
+{
+  "name": "NMPI MVP 0.2 coupled exploratory environments",
+  "electrolyte": {
+    "type": "microemulsion",
+    "temperature_K": 298.15,
+    "composition_basis": "volume_fraction",
+    "components": {
+      "water": 0.8,
+      "toluene": 0.05,
+      "sls": 0.15
+    },
+    "nmpi_concentration_M_in_toluene": 0.01,
+    "conductivity_S_m": 0.3,
+    "conductivity_model": {
+      "mode": "measured"
+    },
+    "redox_accessible_fraction": 0.5,
+    "partition": {
+      "accessible_to_reservoir_forward_s": 0.0,
+      "reservoir_to_accessible_reverse_s": 0.0
+    },
+    "chemical_loss_rate_s": 0.04,
+    "background": {
+      "cathodic_onset_V": -1.8,
+      "cathodic_scale_A_m2": 0.02,
+      "cathodic_slope_V": 0.1
+    },
+    "conductivity_provenance": "illustrative placeholder; NOT measured for NMPI"
+  },
+  "electrode": {
+    "material": "glassy_carbon",
+    "geometry": "planar_disk",
+    "radius_mm": 1.5,
+    "kinetic_active_fraction": 1.0,
+    "electron_transfer_k0_m_s": 1e-05,
+    "transfer_coefficient": 0.5,
+    "double_layer_capacitance_F_m2": 0.1
+  },
+  "cell": {
+    "electrolyte_volume_mL": 20.0,
+    "diffusion_domain_um": 500.0,
+    "electrode_spacing_mm": 3.0,
+    "uncompensated_resistance_ohm": 0,
+    "resistance_mode": "manual",
+    "resistance_geometry_factor": 1.0
+  },
+  "cv": {
+    "reference_electrode": "Ag_AgCl",
+    "start_V": -0.4,
+    "vertex_V": -1.9,
+    "end_V": -0.4,
+    "scan_rate_V_s": 0.1,
+    "cycles": 1
+  },
+  "redox": {
+    "electrons": 1,
+    "formal_potential_V": -1.5,
+    "diffusion_oxidized_m2_s": 5e-10,
+    "diffusion_reduced_m2_s": 5e-10,
+    "oxidized_charge": 0,
+    "reduced_charge": -1
+  },
+  "numerics": {
+    "grid_points": 32,
+    "time_step_s": 0.25,
+    "nonlinear_tolerance": 1e-08
+  },
+  "parameter_provenance": {
+    "status": "illustrative",
+    "source": "SYNTHETIC verification dataset; not experimental NMPI measurements",
+    "environment_fractions": "Hypothetical homogenized fractions independent of feed recipe",
+    "partition": "Illustrative oxidized-neutral/reduced-charged hypotheses; species charges unverified"
+  },
+  "transport": {
+    "mode": "phase_resolved",
+    "reference_environment": "water",
+    "electrode_environment": "water",
+    "environments": [
+      {
+        "name": "water",
+        "fraction": 0.7,
+        "partition_oxidized": 1.0,
+        "partition_reduced": 1.0,
+        "diffusion_oxidized_m2_s": 5e-10,
+        "diffusion_reduced_m2_s": 5e-10
+      },
+      {
+        "name": "oil",
+        "fraction": 0.1,
+        "partition_oxidized": 20.0,
+        "partition_reduced": 0.2,
+        "diffusion_oxidized_m2_s": 2e-10,
+        "diffusion_reduced_m2_s": 2e-10
+      },
+      {
+        "name": "interface",
+        "fraction": 0.2,
+        "partition_oxidized": 5.0,
+        "partition_reduced": 3.0,
+        "diffusion_oxidized_m2_s": 1e-10,
+        "diffusion_reduced_m2_s": 1e-10
+      }
+    ],
+    "exchange": [
+      {
+        "from": "water",
+        "to": "oil",
+        "rate_s": 0.2
+      },
+      {
+        "from": "water",
+        "to": "interface",
+        "rate_s": 0.5
+      }
+    ]
+  }
+}

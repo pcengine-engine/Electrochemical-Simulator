@@ -1,0 +1,90 @@
+name: TPP-TEMPO posolyte in F2, exploratory cyclic voltammetry
+
+electrolyte:
+  type: microemulsion
+  temperature_K: 298.15
+  composition_basis: mass_fraction
+  components:
+    toluene: 0.013
+    aqueous_NaCl: 0.720
+    Triton_X_100: 0.267
+  # Assumes the table's 0.1 M means TPP-TEMPO per litre of final mixture.
+  # Confirm the concentration basis and supply the separate aqueous NaCl concentration.
+  redox_concentration_M_total: 0.1
+  conductivity_S_m: 0.3  # Placeholder required by the solver. Ohmic drop is disabled below.
+  chemical_loss_rate_s: 0.0  # Baseline omits reactions with formulation components.
+
+electrode:
+  material: glassy_carbon
+  geometry: planar_disk
+  radius_mm: 1.5
+  electron_transfer_k0_m_s: 1.0e-5
+  transfer_coefficient: 0.5
+  double_layer_capacitance_F_m2: 0.0
+
+cell:
+  electrolyte_volume_mL: 20.0
+  diffusion_domain_um: 500.0
+  uncompensated_resistance_ohm: 0.0
+
+cv:
+  # Model-relative sweep around E0, in volts. No experimental reference or window is implied.
+  reference_electrode: model_relative_to_formal_potential
+  start_V: -0.15
+  vertex_V: 0.15
+  end_V: -0.15
+  scan_rate_V_s: 0.05
+  cycles: 1
+
+redox:
+  electrons: 1
+  initial_state: reduced
+  formal_potential_V: 0.0
+  diffusion_oxidized_m2_s: 5.0e-10
+  diffusion_reduced_m2_s: 5.0e-10
+
+numerics:
+  grid_points: 120
+  time_step_s: 0.02
+
+parameter_provenance:
+  status: illustrative
+  source: User-provided TPP-TEMPO formulation row, reference label 107
+  formulation: F2 feed uses mass fractions, with no co-surfactant and a nominal pH of about 7.
+  morphology: Proposed and untested. The modeled environments are illustrative volume fractions.
+  transport: Diffusivities and exchange rates are placeholders. Unity partition coefficients assume equal equilibrium concentrations.
+  electrochemistry: Illustrative one-electron pair starting in the reduced state. Kinetics, electrode dimensions, and scan settings are placeholders.
+  chemistry: The possible reaction between oxoammonium and Triton terminal OH is outside this baseline.
+  alternative: F3 requires quantitative composition and phase-region evidence before configuring its environments.
+
+transport:
+  mode: phase_resolved
+  reference_environment: aqueous
+  electrode_environment: aqueous
+  environments:
+    # These volume fractions are independent of the F2 feed mass fractions.
+    - name: aqueous
+      fraction: 0.75
+      partition_oxidized: 1.0
+      partition_reduced: 1.0
+      diffusion_oxidized_m2_s: 5.0e-10
+      diffusion_reduced_m2_s: 5.0e-10
+    - name: oil
+      fraction: 0.05
+      partition_oxidized: 1.0
+      partition_reduced: 1.0
+      diffusion_oxidized_m2_s: 2.0e-10
+      diffusion_reduced_m2_s: 2.0e-10
+    - name: interface
+      fraction: 0.20
+      partition_oxidized: 1.0
+      partition_reduced: 1.0
+      diffusion_oxidized_m2_s: 1.0e-10
+      diffusion_reduced_m2_s: 1.0e-10
+  exchange:
+    - from: aqueous
+      to: oil
+      rate_s: 0.2
+    - from: aqueous
+      to: interface
+      rate_s: 0.5

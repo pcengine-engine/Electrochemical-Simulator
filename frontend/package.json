@@ -1,0 +1,8 @@
+{
+  "name": "physimesh-workbench", "private": true, "type": "module",
+  "scripts": {"dev":"vite --host 127.0.0.1 --strictPort","build":"tsc --noEmit && vite build","start":"node --env-file-if-exists=.env server.mjs","test":"node --experimental-strip-types --test tests/*.test.mjs","test:integration":"node --test tests/beta.integration.mjs"},
+  "dependencies": {"@react-three/drei":"^10.7.0","@react-three/fiber":"^9.3.0","plotly.js-cartesian-dist-min":"^3.1.0","react":"^19.1.0","react-dom":"^19.1.0","three":"^0.179.0"},
+  "devDependencies": {"playwright-core":"^1.60.0","@tailwindcss/vite":"^4.1.0","@types/node":"^22.0.0","@types/react":"^19.0.0","@types/react-dom":"^19.0.0","@types/three":"^0.179.0","tailwindcss":"^4.1.0","typescript":"^5.8.0","vite":"^6.3.0"}
+}
+
+

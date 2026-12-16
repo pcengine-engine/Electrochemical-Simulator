@@ -1,0 +1,162 @@
+{
+  "e8f342809c1f0460c212bc133dcb08801ea6d94a5e99baa375c62b2add2bdc03": {
+    "topology": "chain",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "chain_mesh.json": "ca5b27c1b0e1a2db07d4b10a11a3ee1695e71ba86c97f190b44771d353f0a88e",
+      "chain_time.json": "f7fa119087e709811be2bbcc808a359f4ce0d26c0493de99729ce09a8bd4c791",
+      "chain_domain.json": "304f8552900736632898ab4b8825093a4a030cb5966bb1e34723623821a3ee22"
+    }
+  },
+  "209f672a01a1275199f8cc7b8bd7fec6644c7271c297ee728988293364340517": {
+    "topology": "chain",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "chain_mesh.json": "ca5b27c1b0e1a2db07d4b10a11a3ee1695e71ba86c97f190b44771d353f0a88e",
+      "chain_time.json": "f7fa119087e709811be2bbcc808a359f4ce0d26c0493de99729ce09a8bd4c791",
+      "chain_domain.json": "304f8552900736632898ab4b8825093a4a030cb5966bb1e34723623821a3ee22"
+    }
+  },
+  "f2b2b0d0ddc6e1a7f6ef3a5b2ada9a0464aed71ab00248b773626839e12f132b": {
+    "topology": "chain",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "chain_mesh.json": "ca5b27c1b0e1a2db07d4b10a11a3ee1695e71ba86c97f190b44771d353f0a88e",
+      "chain_time.json": "f7fa119087e709811be2bbcc808a359f4ce0d26c0493de99729ce09a8bd4c791",
+      "chain_domain.json": "304f8552900736632898ab4b8825093a4a030cb5966bb1e34723623821a3ee22"
+    }
+  },
+  "846d5b6efe87aa30f2ca808441fe1c051765040cc9ed2bcb3d89c06149dae8e6": {
+    "topology": "chain",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "chain_mesh.json": "ca5b27c1b0e1a2db07d4b10a11a3ee1695e71ba86c97f190b44771d353f0a88e",
+      "chain_time.json": "f7fa119087e709811be2bbcc808a359f4ce0d26c0493de99729ce09a8bd4c791",
+      "chain_domain.json": "304f8552900736632898ab4b8825093a4a030cb5966bb1e34723623821a3ee22"
+    }
+  },
+  "e3d95f92bc410cf88a4ab063c49bbaf99393596306aff5a84f92743437b1a3c9": {
+    "topology": "chain",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "chain_mesh.json": "ca5b27c1b0e1a2db07d4b10a11a3ee1695e71ba86c97f190b44771d353f0a88e",
+      "chain_time.json": "f7fa119087e709811be2bbcc808a359f4ce0d26c0493de99729ce09a8bd4c791",
+      "chain_domain.json": "304f8552900736632898ab4b8825093a4a030cb5966bb1e34723623821a3ee22"
+    }
+  },
+  "2b1caf4c1976d0e3a1f025e1820d2a0ce6da88bb6cd47eada82649ef401b623c": {
+    "topology": "chain",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "chain_mesh.json": "ca5b27c1b0e1a2db07d4b10a11a3ee1695e71ba86c97f190b44771d353f0a88e",
+      "chain_time.json": "f7fa119087e709811be2bbcc808a359f4ce0d26c0493de99729ce09a8bd4c791",
+      "chain_domain.json": "304f8552900736632898ab4b8825093a4a030cb5966bb1e34723623821a3ee22"
+    }
+  },
+  "06b383d7ba6336b828fb70c514c10214631de8945c75ff847d882f1b7fa6d806": {
+    "topology": "chain",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "chain_mesh.json": "ca5b27c1b0e1a2db07d4b10a11a3ee1695e71ba86c97f190b44771d353f0a88e",
+      "chain_time.json": "f7fa119087e709811be2bbcc808a359f4ce0d26c0493de99729ce09a8bd4c791",
+      "chain_domain.json": "304f8552900736632898ab4b8825093a4a030cb5966bb1e34723623821a3ee22"
+    }
+  },
+  "ee75d6727f66804181351f7d54e1deb9982abc9c8629c620c6660edbbe70ff41": {
+    "topology": "chain",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "chain_mesh.json": "ca5b27c1b0e1a2db07d4b10a11a3ee1695e71ba86c97f190b44771d353f0a88e",
+      "chain_time.json": "f7fa119087e709811be2bbcc808a359f4ce0d26c0493de99729ce09a8bd4c791",
+      "chain_domain.json": "304f8552900736632898ab4b8825093a4a030cb5966bb1e34723623821a3ee22"
+    }
+  },
+  "9ce6c443ca2feebca98c68f52304495e074036b0c09d721e20f343d6dc509527": {
+    "topology": "merge",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "merge_mesh.json": "f16c73c2b69965c1392e38cd79768d9f364c51179298111be8290bd5695a8df9",
+      "merge_time.json": "ac968315f7921fe60f3b9b12a0a97439b570557ec24053c7688ac69428859014",
+      "merge_domain.json": "8954a8f76bfbfe23ca261327ca5b81345297895550a7bbe82ed191ded6e9cf7e"
+    }
+  },
+  "5816a19e62a115d9e0b28cfc1b8d74b13d42cd641b23bb65e7b6cbbdae235094": {
+    "topology": "merge",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "merge_mesh.json": "f16c73c2b69965c1392e38cd79768d9f364c51179298111be8290bd5695a8df9",
+      "merge_time.json": "ac968315f7921fe60f3b9b12a0a97439b570557ec24053c7688ac69428859014",
+      "merge_domain.json": "8954a8f76bfbfe23ca261327ca5b81345297895550a7bbe82ed191ded6e9cf7e"
+    }
+  },
+  "420f2997f170b382d8eed15d60290706e2a2d19a30b10843e0733984142f3e8b": {
+    "topology": "merge",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "merge_mesh.json": "f16c73c2b69965c1392e38cd79768d9f364c51179298111be8290bd5695a8df9",
+      "merge_time.json": "ac968315f7921fe60f3b9b12a0a97439b570557ec24053c7688ac69428859014",
+      "merge_domain.json": "8954a8f76bfbfe23ca261327ca5b81345297895550a7bbe82ed191ded6e9cf7e"
+    }
+  },
+  "7545fdb02c93869bc5697aecb055b2872b9a1b0f70fa0b4501b1411f5bb9e7f1": {
+    "topology": "merge",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "merge_mesh.json": "f16c73c2b69965c1392e38cd79768d9f364c51179298111be8290bd5695a8df9",
+      "merge_time.json": "ac968315f7921fe60f3b9b12a0a97439b570557ec24053c7688ac69428859014",
+      "merge_domain.json": "8954a8f76bfbfe23ca261327ca5b81345297895550a7bbe82ed191ded6e9cf7e"
+    }
+  },
+  "ba690f092a06fea73f1d4a8b570a38722d848a439ae67aa78194ddb95e3849f9": {
+    "topology": "merge",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "merge_mesh.json": "f16c73c2b69965c1392e38cd79768d9f364c51179298111be8290bd5695a8df9",
+      "merge_time.json": "ac968315f7921fe60f3b9b12a0a97439b570557ec24053c7688ac69428859014",
+      "merge_domain.json": "8954a8f76bfbfe23ca261327ca5b81345297895550a7bbe82ed191ded6e9cf7e"
+    }
+  },
+  "6a61615288945871ee1a6970d74ca4eff3753791c4836f77aaf8b1fe145190d6": {
+    "topology": "merge",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "merge_mesh.json": "f16c73c2b69965c1392e38cd79768d9f364c51179298111be8290bd5695a8df9",
+      "merge_time.json": "ac968315f7921fe60f3b9b12a0a97439b570557ec24053c7688ac69428859014",
+      "merge_domain.json": "8954a8f76bfbfe23ca261327ca5b81345297895550a7bbe82ed191ded6e9cf7e"
+    }
+  },
+  "8e08a912177169cf9ddd2edce04d8a3931d3634a03406b9b6709b06201677722": {
+    "topology": "merge",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "merge_mesh.json": "f16c73c2b69965c1392e38cd79768d9f364c51179298111be8290bd5695a8df9",
+      "merge_time.json": "ac968315f7921fe60f3b9b12a0a97439b570557ec24053c7688ac69428859014",
+      "merge_domain.json": "8954a8f76bfbfe23ca261327ca5b81345297895550a7bbe82ed191ded6e9cf7e"
+    }
+  },
+  "eddfb8bfeff147019791ceaf56dce991af4755a2e3f38430793a8ebd66fc5285": {
+    "topology": "merge",
+    "passed": true,
+    "scope": "exact synthetic refinement study member",
+    "evidence_sha256": {
+      "merge_mesh.json": "f16c73c2b69965c1392e38cd79768d9f364c51179298111be8290bd5695a8df9",
+      "merge_time.json": "ac968315f7921fe60f3b9b12a0a97439b570557ec24053c7688ac69428859014",
+      "merge_domain.json": "8954a8f76bfbfe23ca261327ca5b81345297895550a7bbe82ed191ded6e9cf7e"
+    }
+  }
+}

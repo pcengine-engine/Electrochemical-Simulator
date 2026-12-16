@@ -1,0 +1,82 @@
+[
+  {
+    "composition_id": "SYNTHETIC_salt_50.0_mol_m3",
+    "temperature_K": 285.0,
+    "measured_S_m": 0.08250168942345056,
+    "ions": [
+      {
+        "charge": -1,
+        "diffusion_m2_s": 1e-09,
+        "concentration_mol_m3": 50.0
+      },
+      {
+        "charge": 1,
+        "diffusion_m2_s": 1e-09,
+        "concentration_mol_m3": 50.0
+      }
+    ],
+    "conducting_fraction": 0.7,
+    "tortuosity": 2.0,
+    "provenance": "Synthetic fixed-D example; not measured NMPI conductivity"
+  },
+  {
+    "composition_id": "SYNTHETIC_salt_100.0_mol_m3",
+    "temperature_K": 298.15,
+    "measured_S_m": 0.15772585266264236,
+    "ions": [
+      {
+        "charge": -1,
+        "diffusion_m2_s": 1e-09,
+        "concentration_mol_m3": 100.0
+      },
+      {
+        "charge": 1,
+        "diffusion_m2_s": 1e-09,
+        "concentration_mol_m3": 100.0
+      }
+    ],
+    "conducting_fraction": 0.7,
+    "tortuosity": 2.0,
+    "provenance": "Synthetic fixed-D example; not measured NMPI conductivity"
+  },
+  {
+    "composition_id": "SYNTHETIC_salt_150.0_mol_m3",
+    "temperature_K": 315.0,
+    "measured_S_m": 0.22393315700650865,
+    "ions": [
+      {
+        "charge": -1,
+        "diffusion_m2_s": 1e-09,
+        "concentration_mol_m3": 150.0
+      },
+      {
+        "charge": 1,
+        "diffusion_m2_s": 1e-09,
+        "concentration_mol_m3": 150.0
+      }
+    ],
+    "conducting_fraction": 0.7,
+    "tortuosity": 2.0,
+    "provenance": "Synthetic fixed-D example; not measured NMPI conductivity"
+  },
+  {
+    "composition_id": "SYNTHETIC_salt_200.0_mol_m3",
+    "temperature_K": 325.0,
+    "measured_S_m": 0.28939054136225734,
+    "ions": [
+      {
+        "charge": -1,
+        "diffusion_m2_s": 1e-09,
+        "concentration_mol_m3": 200.0
+      },
+      {
+        "charge": 1,
+        "diffusion_m2_s": 1e-09,
+        "concentration_mol_m3": 200.0
+      }
+    ],
+    "conducting_fraction": 0.7,
+    "tortuosity": 2.0,
+    "provenance": "Synthetic fixed-D example; not measured NMPI conductivity"
+  }
+]

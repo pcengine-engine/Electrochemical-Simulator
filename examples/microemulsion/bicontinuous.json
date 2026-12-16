@@ -1,0 +1,213 @@
+{
+  "configuration": {
+    "model_version": "microemulsion_bicontinuous",
+    "assumptions": [
+      "closed_planar_domain",
+      "dilute_constant_properties",
+      "fixed_homogenized_morphology",
+      "initial_partition_equilibrium",
+      "no_convection_or_droplet_motion",
+      "single_wetted_electrode_phase",
+      "supporting_electrolyte_no_migration",
+      "zero_resistance_capacitance_and_side_reactions"
+    ],
+    "source": {
+      "source_id": "synthetic-bicontinuous",
+      "locator": "examples/microemulsion/bicontinuous.json",
+      "method": "Hypothetical fixed morphology, kinetics and properties for numerical testing",
+      "version": "1",
+      "conditions": {
+        "formulation": "synthetic-bicontinuous",
+        "morphology": "microemulsion_bicontinuous",
+        "temperature_K": 298.15,
+        "evidence": "assumed"
+      }
+    },
+    "water": {
+      "identity": "Aqueous supporting medium",
+      "fraction": {
+        "value": 0.52,
+        "units": "1",
+        "basis": "volume_fraction"
+      },
+      "viscosity": {
+        "value": 1.0,
+        "units": "mPa s",
+        "basis": "not_applicable"
+      },
+      "density": {
+        "value": 998,
+        "units": "kg/m3",
+        "basis": "not_applicable"
+      }
+    },
+    "oil": {
+      "identity": "Hypothetical hydrocarbon-rich medium",
+      "fraction": {
+        "value": 0.48,
+        "units": "1",
+        "basis": "volume_fraction"
+      },
+      "viscosity": {
+        "value": 2.1,
+        "units": "mPa s",
+        "basis": "not_applicable"
+      },
+      "density": {
+        "value": 800,
+        "units": "kg/m3",
+        "basis": "not_applicable"
+      }
+    },
+    "surfactant_identity": "Hypothetical nonionic amphiphile",
+    "surfactant_concentration": {
+      "value": 80,
+      "units": "mol/m3",
+      "basis": "mixture_volume"
+    },
+    "cosurfactant_identity": "Hypothetical alcohol co-surfactant",
+    "cosurfactant_concentration": {
+      "value": 25,
+      "units": "mol/m3",
+      "basis": "mixture_volume"
+    },
+    "interfacial_tension": {
+      "value": 0.04,
+      "units": "mN/m",
+      "basis": "not_applicable"
+    },
+    "electrode_phase": "water",
+    "electrons": 1,
+    "formal_potential": {
+      "value": 0.0,
+      "units": "V",
+      "basis": "not_applicable"
+    },
+    "reference_electrode": "hypothetical local reference",
+    "temperature": {
+      "value": 298.15,
+      "units": "K",
+      "basis": "not_applicable"
+    },
+    "electrode_area": {
+      "value": 0.02,
+      "units": "cm2",
+      "basis": "not_applicable"
+    },
+    "rate_constant": {
+      "value": 0.0002,
+      "units": "m/s",
+      "basis": "not_applicable"
+    },
+    "transfer_coefficient": {
+      "value": 0.48,
+      "units": "1",
+      "basis": "not_applicable"
+    },
+    "start": {
+      "value": 0.22,
+      "units": "V",
+      "basis": "not_applicable"
+    },
+    "vertex": {
+      "value": -0.27,
+      "units": "V",
+      "basis": "not_applicable"
+    },
+    "scan_rate": {
+      "value": 0.125,
+      "units": "V/s",
+      "basis": "not_applicable"
+    },
+    "length": {
+      "value": 460,
+      "units": "um",
+      "basis": "not_applicable"
+    },
+    "time_step": {
+      "value": 0.01,
+      "units": "s",
+      "basis": "not_applicable"
+    },
+    "grid_points": 72,
+    "oxidized": {
+      "identity": "synthetic_probe_oxidized",
+      "charge": 1,
+      "initial_mixture_concentration": {
+        "value": 1.6,
+        "units": "mol/m3",
+        "basis": "mixture_volume"
+      },
+      "water_diffusivity": {
+        "value": 8e-10,
+        "units": "m2/s",
+        "basis": "not_applicable"
+      },
+      "oil_diffusivity": {
+        "value": 4e-10,
+        "units": "m2/s",
+        "basis": "not_applicable"
+      },
+      "oil_over_water_partition": {
+        "value": 0.38,
+        "units": "1",
+        "basis": "not_applicable"
+      },
+      "water_basis_transfer": {
+        "value": 2e-08,
+        "units": "m/s",
+        "basis": "not_applicable"
+      }
+    },
+    "reduced": {
+      "identity": "synthetic_probe_reduced",
+      "charge": 0,
+      "initial_mixture_concentration": {
+        "value": 0.1,
+        "units": "mol/m3",
+        "basis": "mixture_volume"
+      },
+      "water_diffusivity": {
+        "value": 7e-10,
+        "units": "m2/s",
+        "basis": "not_applicable"
+      },
+      "oil_diffusivity": {
+        "value": 2.8e-10,
+        "units": "m2/s",
+        "basis": "not_applicable"
+      },
+      "oil_over_water_partition": {
+        "value": 3.2,
+        "units": "1",
+        "basis": "not_applicable"
+      },
+      "water_basis_transfer": {
+        "value": 8e-09,
+        "units": "m/s",
+        "basis": "not_applicable"
+      }
+    },
+    "bicontinuous_area_density": {
+      "value": 28000000.0,
+      "units": "1/m",
+      "basis": "not_applicable"
+    },
+    "connected_transport_factors": {
+      "water": {
+        "value": 0.61,
+        "units": "1",
+        "basis": "not_applicable"
+      },
+      "oil": {
+        "value": 0.44,
+        "units": "1",
+        "basis": "not_applicable"
+      }
+    }
+  },
+  "formulation": "synthetic-bicontinuous",
+  "exploratory_consent": true,
+  "assumed_consent": true,
+  "numerics": "explicit"
+}

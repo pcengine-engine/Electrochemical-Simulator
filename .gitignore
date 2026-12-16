@@ -1,0 +1,15 @@
+.runtime/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.sqlite.lock
+*.log
+node_modules/
+dist/

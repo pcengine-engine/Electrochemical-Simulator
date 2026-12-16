@@ -1,0 +1,36 @@
+{
+  "physical_cases": {
+    "6f51d63d37bac812ca5af053254555cf577e8c3ec6d252c8deab6ca8346397fe": "common_reactant_failed",
+    "0caf08edc553d12283edb03f7e058a6bcf306f047b6cbb9b71e8d6ef6cc1979d": "original_sequential_refinement_passed",
+    "49977dd1165f236068ffbbdd5d869d54f2b6b4272a1a8977abc41730c686071e": "extended_execution_permutation_only",
+    "ae49b8b2c14ee6697ff082d014b4478fabbc6c1424200bffb91b3144739b9e06": "extended_execution_permutation_only",
+    "4a877162926b77519ea29d5ed70fae0887c6800346b39c103c49812437cb7a2c": "extended_execution_permutation_only",
+    "af546508f47a93b1ea59943849e2a094a36df09829426316e1a6bad2fc5d919a": "extended_execution_permutation_only",
+    "766c49a935bf6a04ca4e454d482455d22e5180109fcce4f01483bb30c79bc97f": "extended_execution_permutation_only",
+    "cf5a48989dd02b125803116575597f6e74d333330afd9d1a45b1fdc69576f01b": "extended_execution_permutation_only",
+    "941d398246791798651accc2138fdbc8aba006c336289699e989d6d6f0255803": "extended_execution_permutation_only",
+    "e063401e18f386fda66a3a0674418299513908e8890a1e074c9482874cae2904": "extended_execution_permutation_only"
+  },
+  "exact_requests": {
+    "48f44546b28a9a575c59a666fce3269fecba53ebe910b48b4ec963c0eb45ed3b": "original sequential refinement sequence (historical Stage 5D)",
+    "e74bed00a68bf1cc0f66da7dfb7ee3844b4180594e7d4f107cab8ea5a4f13016": "original sequential refinement sequence (historical Stage 5D)",
+    "365fb01db7d6ab49c619bfcf509443383f2300a32d88f08d474a8f5122ceb39c": "original sequential refinement sequence (historical Stage 5D)",
+    "01ad6d435bc14f1675be91254ba0e666c86e866c27913e58d95894e4cff2520f": "original sequential refinement sequence (historical Stage 5D)",
+    "6049fb702377aabc4736c65ef34acecc9f04b8b4e8456f63a0ff72be67ec4201": "original sequential refinement sequence (historical Stage 5D)",
+    "2e10951db720fb47d245bf9e80c1c5672840a7dcbeeaea3c217554f331578a57": "original sequential refinement sequence (historical Stage 5D)",
+    "e93fc6fb3176da7eb240c29d468e9174c7a826e289b6bbf84b8dcf7ce81c5210": "original sequential refinement sequence (historical Stage 5D)",
+    "65d231aba19436ad4c8bbf31f3e309e7e37e0eac1e937570c17cb951e964858a": "original sequential refinement sequence (historical Stage 5D)",
+    "54e9605d68faafafc214ce9f02b36d3343f5bbea940fd8750e27dffef5decc5d": "extended topology execution/permutation only (historical Stage 5D-V)",
+    "7c0358914533d95bf712cd3cdddcafe74fc487c3cc2b220e26ece7413e00ff0c": "extended topology execution/permutation only (historical Stage 5D-V)",
+    "16c9c9e04f2bd03f24bb35f282bda4d3becd891a29a0cb8520ef5824f4b0d3ef": "extended topology execution/permutation only (historical Stage 5D-V)",
+    "b1cb2f12a7d1b20215e76236deae4dabf2e4c8b4ec984582b1773e4e8bc8db87": "extended topology execution/permutation only (historical Stage 5D-V)",
+    "6d447f881f9f5b22b546e21dcc41dd2e156f474b343b7245cd9e028953d2aaad": "extended topology execution/permutation only (historical Stage 5D-V)",
+    "a8b2e331e50c4e58c127934919703980a10bf8b17e981c635665113eeec1212f": "extended topology execution/permutation only (historical Stage 5D-V)",
+    "4f2ed8fdb51198462ebc4c28f57439d5aedfefe026d15fb0f94e52a6cb0bee8a": "extended topology execution/permutation only (historical Stage 5D-V)",
+    "c9ced2f8b6f86f1d834deb21687e7922365cc7289eb949f4de54dd6e01819b3e": "extended topology execution/permutation only (historical Stage 5D-V)",
+    "43e26fdec890f18a929f9a14fa51d2d82b734c79c6de0308a4df96228bba99c5": "extended topology execution/permutation only (historical Stage 5D-V)",
+    "c0ff347c71d95fbd68c1eb0914baa3f4b256eddc03f44773d781ad6ac74b084f": "V4 joint refinement: failed sequence",
+    "bfa9feca18eed43fd6793e2dbf6b0d9295945c9d330d6fa36d9128df92c514b3": "V4 joint refinement: resource blocked",
+    "6db9e30d3bdb19f87721edfb52f2d2c4ff3cafe3e175be445aafac88e8fe167b": "V4 joint refinement: failed sequence"
+  }
+}

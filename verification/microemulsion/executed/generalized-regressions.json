@@ -1,0 +1,52 @@
+{
+  "hypothetical-activity": {
+    "status": "EXECUTED_EXPLORATORY",
+    "refinement": "EMPIRICAL_REFINEMENT_SCREEN_PASS",
+    "job": {
+      "id": "2545a68921dd4d3492b16b6e33745392",
+      "state": "succeeded",
+      "created_at": 1797401646.370236,
+      "finished_at": 1797401731.4451835,
+      "qualification_status": "QUALIFICATION_OPEN",
+      "experimental_validity": "NOT_VALIDATED",
+      "predictive_authorized": false,
+      "configuration_sha256": "20276b113ee83b15fb7618582d2335a3b286e398e545302637423d6b9086ebcc",
+      "source_sha256": "7a89a5dc967d4c5ba61b31e8a2edf072055708ee5cdc15f48fcf943fd1c3d3b8",
+      "request_sha256": "febbff6f0fc7105a0d878505674c598e7b9491195a62d590d48752e34bc42604",
+      "result_sha256": "aa40dc5d37009ae6ad4458f237d858f9ce4e07cc6350a9ac7741bae3a5f401d6",
+      "milestones": [
+        "authorization_rechecked",
+        "worker_finished"
+      ],
+      "attempts": 1,
+      "elapsed_seconds": 15.954147299999931,
+      "worker_cpu_seconds": 8.34375,
+      "failure": null
+    }
+  },
+  "hypothetical-calculated-diffusivity": {
+    "status": "EXECUTED_EXPLORATORY",
+    "refinement": "EMPIRICAL_REFINEMENT_SCREEN_PASS",
+    "job": {
+      "id": "6d860c4704464a149709936d90891772",
+      "state": "succeeded",
+      "created_at": 1797401660.7227082,
+      "finished_at": 1797401749.472862,
+      "qualification_status": "QUALIFICATION_OPEN",
+      "experimental_validity": "NOT_VALIDATED",
+      "predictive_authorized": false,
+      "configuration_sha256": "6c41a888a8ce00e749469503e466156e383ba094bcb06da7c2907f525d262c8d",
+      "source_sha256": "7a89a5dc967d4c5ba61b31e8a2edf072055708ee5cdc15f48fcf943fd1c3d3b8",
+      "request_sha256": "3bbe47f644472096d12a0c0a0ecb52ea57f43c1be44a830c5b1a7153446a41c1",
+      "result_sha256": "c30c95eec6f7d592df6394007b54bc81150de14a3261506348fc691b0f6a5acd",
+      "milestones": [
+        "authorization_rechecked",
+        "worker_finished"
+      ],
+      "attempts": 1,
+      "elapsed_seconds": 14.448896700000205,
+      "worker_cpu_seconds": 6.40625,
+      "failure": null
+    }
+  }
+}

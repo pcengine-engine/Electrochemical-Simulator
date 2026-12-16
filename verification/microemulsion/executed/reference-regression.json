@@ -1,0 +1,21 @@
+{
+  "original-synthetic-reference": {
+    "status": "BOUNDED_INTEGRATION_PASS",
+    "job": {
+      "id": "14a072d3259d47bd918ee12bf71e0aaf",
+      "state": "succeeded",
+      "created_at": 1797401804.634648,
+      "finished_at": 1797401871.2741997,
+      "configuration_sha256": "7a1ffd737377301cb4c1b7c5c9886476a5dc19e03a6afc290a45cad35a9e54b5",
+      "milestones": [
+        "authorization_verified",
+        "solver_completed",
+        "physics_verified",
+        "convergence_verified",
+        "refinement_completed"
+      ],
+      "experimental_validity": "NOT_VALIDATED",
+      "predictive_authorized": false
+    }
+  }
+}

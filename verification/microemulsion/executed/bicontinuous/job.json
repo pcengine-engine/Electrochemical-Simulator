@@ -1,0 +1,21 @@
+{
+  "id": "b2fa06d071d04e5f86234fc125863d69",
+  "state": "succeeded",
+  "created_at": 1797401626.9134524,
+  "finished_at": 1797401655.2960885,
+  "qualification_status": "QUALIFICATION_OPEN",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "configuration_sha256": "d07a6adbd1f6854aa6f96b5f919e300406e78d166056544e8d77189f676a6ee4",
+  "source_sha256": "7a89a5dc967d4c5ba61b31e8a2edf072055708ee5cdc15f48fcf943fd1c3d3b8",
+  "request_sha256": "cc43b873f4aa64641b04ab2db2a031d785ec80cf065221ff199e2724020d5b92",
+  "result_sha256": "6058be8e7728065193aa1f9caa9ad28146e389befb0389d0d9ad62627d6c3c59",
+  "milestones": [
+    "authorization_rechecked",
+    "worker_finished"
+  ],
+  "attempts": 1,
+  "elapsed_seconds": 16.852226399999836,
+  "worker_cpu_seconds": 7.9375,
+  "failure": null
+}

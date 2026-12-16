@@ -1,0 +1,177 @@
+{
+  "model": "stokes_einstein",
+  "inputs": {
+    "schema_version": "1.1",
+    "phase": "bulk",
+    "domain": "homogeneous_liquid",
+    "identity": {
+      "schema_version": "1.1",
+      "chemical_id": "demo_a_oxidized",
+      "source": {
+        "schema_version": "1.1",
+        "source_id": "generalized-demo-assumptions",
+        "locator": "Hypothetical author-declared test inputs",
+        "method": "synthetic configuration for software testing",
+        "version": "1",
+        "date": null,
+        "conditions": {
+          "formulation": "hypothetical-planar-pair-a",
+          "phase": "bulk",
+          "temperature_K": 300.0
+        }
+      },
+      "state": "user_confirmed"
+    },
+    "inputs": {
+      "schema_version": "1.1",
+      "parameters": [
+        {
+          "schema_version": "1.1",
+          "name": "temperature",
+          "quantity": {
+            "schema_version": "1.1",
+            "value": 300.0,
+            "units": "K",
+            "basis": "not_applicable"
+          },
+          "evidence": "assumed",
+          "applicability": "target_conditions",
+          "source": {
+            "schema_version": "1.1",
+            "source_id": "generalized-demo-assumptions",
+            "locator": "Hypothetical author-declared test inputs",
+            "method": "synthetic configuration for software testing",
+            "version": "1",
+            "date": null,
+            "conditions": {
+              "formulation": "hypothetical-planar-pair-a",
+              "phase": "bulk",
+              "temperature_K": 300.0
+            }
+          },
+          "uncertainty": {
+            "schema_version": "1.1",
+            "kind": "unknown",
+            "lower": null,
+            "upper": null,
+            "correlation_group": null
+          },
+          "assumptions": [],
+          "conflicts": [],
+          "limitations": [],
+          "categorical_value": null,
+          "configuration_path": null,
+          "origin": "unspecified",
+          "active": true,
+          "physical_rule": "any",
+          "expected_unit": null,
+          "dependencies": [],
+          "applicability_reason": "not assessed",
+          "chemical_id": null,
+          "dependency_roles": {},
+          "usage": "computational"
+        },
+        {
+          "schema_version": "1.1",
+          "name": "viscosity",
+          "quantity": {
+            "schema_version": "1.1",
+            "value": 1.2,
+            "units": "mPa s",
+            "basis": "not_applicable"
+          },
+          "evidence": "assumed",
+          "applicability": "target_conditions",
+          "source": {
+            "schema_version": "1.1",
+            "source_id": "generalized-demo-assumptions",
+            "locator": "Hypothetical author-declared test inputs",
+            "method": "synthetic configuration for software testing",
+            "version": "1",
+            "date": null,
+            "conditions": {
+              "formulation": "hypothetical-planar-pair-a",
+              "phase": "bulk",
+              "temperature_K": 300.0
+            }
+          },
+          "uncertainty": {
+            "schema_version": "1.1",
+            "kind": "unknown",
+            "lower": null,
+            "upper": null,
+            "correlation_group": null
+          },
+          "assumptions": [],
+          "conflicts": [],
+          "limitations": [],
+          "categorical_value": null,
+          "configuration_path": null,
+          "origin": "unspecified",
+          "active": true,
+          "physical_rule": "any",
+          "expected_unit": null,
+          "dependencies": [],
+          "applicability_reason": "not assessed",
+          "chemical_id": null,
+          "dependency_roles": {},
+          "usage": "computational"
+        },
+        {
+          "schema_version": "1.1",
+          "name": "hydrodynamic_radius",
+          "quantity": {
+            "schema_version": "1.1",
+            "value": 0.65,
+            "units": "nm",
+            "basis": "not_applicable"
+          },
+          "evidence": "assumed",
+          "applicability": "target_conditions",
+          "source": {
+            "schema_version": "1.1",
+            "source_id": "generalized-demo-assumptions",
+            "locator": "Hypothetical author-declared test inputs",
+            "method": "synthetic configuration for software testing",
+            "version": "1",
+            "date": null,
+            "conditions": {
+              "formulation": "hypothetical-planar-pair-a",
+              "phase": "bulk",
+              "temperature_K": 300.0
+            }
+          },
+          "uncertainty": {
+            "schema_version": "1.1",
+            "kind": "unknown",
+            "lower": null,
+            "upper": null,
+            "correlation_group": null
+          },
+          "assumptions": [],
+          "conflicts": [],
+          "limitations": [],
+          "categorical_value": null,
+          "configuration_path": null,
+          "origin": "unspecified",
+          "active": true,
+          "physical_rule": "any",
+          "expected_unit": null,
+          "dependencies": [],
+          "applicability_reason": "not assessed",
+          "chemical_id": "demo_a_oxidized",
+          "dependency_roles": {},
+          "usage": "computational"
+        }
+      ]
+    },
+    "assumptions": [
+      "continuum_hydrodynamics",
+      "dilute_tracer",
+      "homogeneous_newtonian_liquid",
+      "spherical_no_slip_effective_radius",
+      "thermal_equilibrium"
+    ],
+    "interval_justification": null
+  }
+}

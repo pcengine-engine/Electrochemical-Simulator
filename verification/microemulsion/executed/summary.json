@@ -1,0 +1,1514 @@
+{
+  "bicontinuous": {
+    "authorization": "EXPLORATORY_READY",
+    "execution": "EXECUTED_EXPLORATORY",
+    "job": {
+      "id": "b2fa06d071d04e5f86234fc125863d69",
+      "state": "succeeded",
+      "created_at": 1797401626.9134524,
+      "finished_at": 1797401655.2960885,
+      "qualification_status": "QUALIFICATION_OPEN",
+      "experimental_validity": "NOT_VALIDATED",
+      "predictive_authorized": false,
+      "configuration_sha256": "d07a6adbd1f6854aa6f96b5f919e300406e78d166056544e8d77189f676a6ee4",
+      "source_sha256": "7a89a5dc967d4c5ba61b31e8a2edf072055708ee5cdc15f48fcf943fd1c3d3b8",
+      "request_sha256": "cc43b873f4aa64641b04ab2db2a031d785ec80cf065221ff199e2724020d5b92",
+      "result_sha256": "6058be8e7728065193aa1f9caa9ad28146e389befb0389d0d9ad62627d6c3c59",
+      "milestones": [
+        "authorization_rechecked",
+        "worker_finished"
+      ],
+      "attempts": 1,
+      "elapsed_seconds": 16.852226399999836,
+      "worker_cpu_seconds": 7.9375,
+      "failure": null
+    },
+    "physics": {
+      "checks": {
+        "butler_volmer_scaled": true,
+        "charge_from_current_scaled": true,
+        "closed_outer_boundary": true,
+        "cumulative_environment_inventory_scaled": true,
+        "current_from_flux_scaled": true,
+        "current_sign": true,
+        "exchange_cancellation_scaled": true,
+        "faradaic_only": true,
+        "finite": true,
+        "finite_volume_scaled": true,
+        "initial_loading": true,
+        "initial_partition_scaled": true,
+        "linear_solve_scaled": true,
+        "nonnegative": true,
+        "roundoff_inventory_scaled": true,
+        "solver_charge_scaled": true,
+        "surface_boundary_scaled": true,
+        "total_species_inventory_scaled": true
+      },
+      "limit": 2e-08,
+      "metrics": {
+        "butler_volmer_scaled": 6.696542830057529e-16,
+        "charge_from_current_scaled": 6.735711923311943e-17,
+        "cumulative_environment_inventory_scaled": 2.0509978997609455e-14,
+        "current_from_flux_scaled": 0.0,
+        "exchange_cancellation_scaled": 0.0,
+        "finite_volume_scaled": 4.61487465888536e-16,
+        "initial_partition_scaled": 1.2538989454590008e-16,
+        "linear_solve_scaled": 5.224578939412501e-16,
+        "roundoff_inventory_scaled": 0.0,
+        "solver_charge_scaled": 3.437771087976138e-15,
+        "surface_boundary_scaled": 3.761696836377002e-16,
+        "total_species_inventory_scaled": 4.627768772275573e-15
+      },
+      "passed": true
+    },
+    "refinement": "MICROEMULSION_REFINEMENT_SCREEN_PASS",
+    "axis_studies": {
+      "domain": {
+        "levels": [
+          {
+            "differences": {
+              "anodic": 0.0,
+              "cathodic": 0.0,
+              "exchange": 1.3539695722068198e-13,
+              "surface": 0.0,
+              "waveform": 0.0
+            },
+            "factor": 2,
+            "grid_points": 144,
+            "length_m": 0.0009199999999999998,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 6.696542830057527e-16,
+                "charge_from_current_scaled": 3.3678559616559705e-17,
+                "cumulative_environment_inventory_scaled": 1.6100240570365976e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 0.0,
+                "finite_volume_scaled": 4.614874658885358e-16,
+                "initial_partition_scaled": 1.2538989454590003e-16,
+                "linear_solve_scaled": 5.224578939412501e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 1.9089546185636728e-15,
+                "surface_boundary_scaled": 3.7616968363770004e-16,
+                "total_species_inventory_scaled": 3.3055491230539788e-15
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          },
+          {
+            "differences": {
+              "anodic": 0.0,
+              "cathodic": 0.0,
+              "exchange": 2.3838933763738496e-13,
+              "surface": 0.0,
+              "waveform": 0.0
+            },
+            "factor": 4,
+            "grid_points": 288,
+            "length_m": 0.0018399999999999996,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 6.696542830057536e-16,
+                "charge_from_current_scaled": 1.683927980827988e-17,
+                "cumulative_environment_inventory_scaled": 1.2750600467578001e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 0.0,
+                "finite_volume_scaled": 4.614874658885365e-16,
+                "initial_partition_scaled": 1.253898945459002e-16,
+                "linear_solve_scaled": 5.224578939412501e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 9.957966733200112e-16,
+                "surface_boundary_scaled": 3.7616968363770064e-16,
+                "total_species_inventory_scaled": 1.5866635790659123e-15
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          }
+        ],
+        "passed": true
+      },
+      "spatial": {
+        "levels": [
+          {
+            "differences": {
+              "anodic": 0.005439169169185076,
+              "cathodic": 0.00477059833542115,
+              "exchange": 0.006800019439468465,
+              "surface": 0.0012441520983023098,
+              "waveform": 0.01102917556031932
+            },
+            "factor": 2,
+            "grid_points": 144,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 6.696542830057527e-16,
+                "charge_from_current_scaled": 8.980949231082588e-17,
+                "cumulative_environment_inventory_scaled": 5.241829844442154e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 0.0,
+                "finite_volume_scaled": 7.438902435218189e-16,
+                "initial_partition_scaled": 1.2538989454590003e-16,
+                "linear_solve_scaled": 7.836868409118751e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 3.437771087976138e-15,
+                "surface_boundary_scaled": 3.7616968363770004e-16,
+                "total_species_inventory_scaled": 4.733546344213298e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          },
+          {
+            "differences": {
+              "anodic": 0.0012153721468805,
+              "cathodic": 0.0011275387193847575,
+              "exchange": 0.001722292585585138,
+              "surface": 0.0003073154813411373,
+              "waveform": 0.0033357739482163906
+            },
+            "factor": 4,
+            "grid_points": 288,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 5.787726303121156e-16,
+                "charge_from_current_scaled": 1.683927980827988e-16,
+                "cumulative_environment_inventory_scaled": 7.641613440033525e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 0.0,
+                "finite_volume_scaled": 2.04440669356778e-15,
+                "initial_partition_scaled": 1.253898945459002e-16,
+                "linear_solve_scaled": 1.6979881553090628e-15,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 1.2023934935108848e-14,
+                "surface_boundary_scaled": 2.507797890918004e-16,
+                "total_species_inventory_scaled": 5.407878365316318e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          }
+        ],
+        "passed": true
+      },
+      "temporal": {
+        "levels": [
+          {
+            "differences": {
+              "anodic": 0.00033217831234577666,
+              "cathodic": 0.00017274640094910865,
+              "exchange": 0.0008014118774236461,
+              "surface": 0.0002131333872725049,
+              "waveform": 0.0012292897107711869
+            },
+            "factor": 2,
+            "grid_points": 72,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 5.78772630312115e-16,
+                "charge_from_current_scaled": 1.7961898462165184e-16,
+                "cumulative_environment_inventory_scaled": 9.120697540406844e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 0.0,
+                "finite_volume_scaled": 5.535808739514224e-16,
+                "initial_partition_scaled": 1.2538989454590008e-16,
+                "linear_solve_scaled": 5.224578939412501e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 5.759919346921558e-15,
+                "surface_boundary_scaled": 3.761696836377002e-16,
+                "total_species_inventory_scaled": 6.558209460139096e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.005
+          },
+          {
+            "differences": {
+              "anodic": 0.0002031373655457802,
+              "cathodic": 6.143084019516465e-05,
+              "exchange": 0.00040195259296453063,
+              "surface": 0.00010679258767072564,
+              "waveform": 0.000617886633314654
+            },
+            "factor": 4,
+            "grid_points": 72,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 6.074720995837901e-16,
+                "charge_from_current_scaled": 2.918808500101842e-16,
+                "cumulative_environment_inventory_scaled": 3.141884650198577e-13,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 0.0,
+                "finite_volume_scaled": 7.367472645030912e-16,
+                "initial_partition_scaled": 1.2538989454590008e-16,
+                "linear_solve_scaled": 5.224578939412501e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 1.1428936092959131e-14,
+                "surface_boundary_scaled": 2.5077978909180016e-16,
+                "total_species_inventory_scaled": 3.6903150409774633e-13
+              },
+              "passed": true
+            },
+            "time_step_s": 0.0025
+          }
+        ],
+        "passed": true
+      }
+    },
+    "sensitivity": {
+      "area_density": {
+        "differences": {
+          "anodic": 0.015003377787176975,
+          "cathodic": 0.002765693295133098,
+          "exchange": 0.02326138685162692,
+          "surface": 0.00797597776207445,
+          "waveform": 0.004354289612886036
+        },
+        "perturbation": 0.05,
+        "physics": {
+          "checks": {
+            "butler_volmer_scaled": true,
+            "charge_from_current_scaled": true,
+            "closed_outer_boundary": true,
+            "cumulative_environment_inventory_scaled": true,
+            "current_from_flux_scaled": true,
+            "current_sign": true,
+            "exchange_cancellation_scaled": true,
+            "faradaic_only": true,
+            "finite": true,
+            "finite_volume_scaled": true,
+            "initial_loading": true,
+            "initial_partition_scaled": true,
+            "linear_solve_scaled": true,
+            "nonnegative": true,
+            "roundoff_inventory_scaled": true,
+            "solver_charge_scaled": true,
+            "surface_boundary_scaled": true,
+            "total_species_inventory_scaled": true
+          },
+          "limit": 2e-08,
+          "metrics": {
+            "butler_volmer_scaled": 5.835558751907275e-16,
+            "charge_from_current_scaled": 8.980949231082592e-17,
+            "cumulative_environment_inventory_scaled": 1.3999484104048417e-14,
+            "current_from_flux_scaled": 0.0,
+            "exchange_cancellation_scaled": 0.0,
+            "finite_volume_scaled": 4.50007678179866e-16,
+            "initial_partition_scaled": 1.2538989454590008e-16,
+            "linear_solve_scaled": 5.224578939412501e-16,
+            "roundoff_inventory_scaled": 0.0,
+            "solver_charge_scaled": 4.7599907371977295e-15,
+            "surface_boundary_scaled": 2.5077978909180016e-16,
+            "total_species_inventory_scaled": 6.875542175952279e-15
+          },
+          "passed": true
+        },
+        "status": "AUDITED"
+      },
+      "phase_fraction": {
+        "differences": {
+          "anodic": 0.051022152642159035,
+          "cathodic": 0.01767853635590777,
+          "exchange": 0.030366252272669397,
+          "surface": 0.019595057579312843,
+          "waveform": 0.019937554115585378
+        },
+        "perturbation": 0.05,
+        "physics": {
+          "checks": {
+            "butler_volmer_scaled": true,
+            "charge_from_current_scaled": true,
+            "closed_outer_boundary": true,
+            "cumulative_environment_inventory_scaled": true,
+            "current_from_flux_scaled": true,
+            "current_sign": true,
+            "exchange_cancellation_scaled": true,
+            "faradaic_only": true,
+            "finite": true,
+            "finite_volume_scaled": true,
+            "initial_loading": true,
+            "initial_partition_scaled": true,
+            "linear_solve_scaled": true,
+            "nonnegative": true,
+            "roundoff_inventory_scaled": true,
+            "solver_charge_scaled": true,
+            "surface_boundary_scaled": true,
+            "total_species_inventory_scaled": true
+          },
+          "limit": 2e-08,
+          "metrics": {
+            "butler_volmer_scaled": 6.672626605664464e-16,
+            "charge_from_current_scaled": 1.3471423846623882e-16,
+            "cumulative_environment_inventory_scaled": 1.2204943793709134e-13,
+            "current_from_flux_scaled": 0.0,
+            "exchange_cancellation_scaled": 0.0,
+            "finite_volume_scaled": 4.962076578056614e-16,
+            "initial_partition_scaled": 2.024524339022344e-18,
+            "linear_solve_scaled": 5.224578939412501e-16,
+            "roundoff_inventory_scaled": 0.0,
+            "solver_charge_scaled": 4.2972138599701724e-16,
+            "surface_boundary_scaled": 2.5913911539486005e-16,
+            "total_species_inventory_scaled": 1.0022424941099664e-13
+          },
+          "passed": true
+        },
+        "status": "AUDITED"
+      }
+    },
+    "peaks": {
+      "anodic": {
+        "current_A": 2.160868333166556e-06,
+        "index": 636,
+        "potential_V": 0.034999999999999976,
+        "time_s": 6.359999999999999
+      },
+      "cathodic": {
+        "current_A": -5.576122674448071e-06,
+        "index": 209,
+        "potential_V": -0.04124999999999998,
+        "time_s": 2.09
+      }
+    },
+    "charge_C": -1.0483924196192074e-05,
+    "area_density_m2_m3": 28000000.0,
+    "maximum_species_balance_mol": 7.237830359838992e-24
+  },
+  "oil_in_water": {
+    "authorization": "EXPLORATORY_READY",
+    "execution": "EXECUTED_EXPLORATORY",
+    "job": {
+      "id": "d6fbde2d23784fe59d39ab29fe4b5ca2",
+      "state": "succeeded",
+      "created_at": 1797401627.7297177,
+      "finished_at": 1797401686.519783,
+      "qualification_status": "QUALIFICATION_OPEN",
+      "experimental_validity": "NOT_VALIDATED",
+      "predictive_authorized": false,
+      "configuration_sha256": "3cc1ec20ef0f10f733fddb24dbcdce0efa9fc46db57abecb68d094e07c6a8973",
+      "source_sha256": "7a89a5dc967d4c5ba61b31e8a2edf072055708ee5cdc15f48fcf943fd1c3d3b8",
+      "request_sha256": "f82de885bab2043a0620035f7b89c259e22be231cfc8eb190f1140f3506b6d6a",
+      "result_sha256": "5aa31d673f07901422709d9a159e60a396f92218f61ff4356496b32ef2fd7612",
+      "milestones": [
+        "authorization_rechecked",
+        "worker_finished"
+      ],
+      "attempts": 1,
+      "elapsed_seconds": 21.733008100000006,
+      "worker_cpu_seconds": 9.5,
+      "failure": null
+    },
+    "physics": {
+      "checks": {
+        "butler_volmer_scaled": true,
+        "charge_from_current_scaled": true,
+        "closed_outer_boundary": true,
+        "cumulative_environment_inventory_scaled": true,
+        "current_from_flux_scaled": true,
+        "current_sign": true,
+        "exchange_cancellation_scaled": true,
+        "faradaic_only": true,
+        "finite": true,
+        "finite_volume_scaled": true,
+        "initial_loading": true,
+        "initial_partition_scaled": true,
+        "linear_solve_scaled": true,
+        "nonnegative": true,
+        "roundoff_inventory_scaled": true,
+        "solver_charge_scaled": true,
+        "surface_boundary_scaled": true,
+        "total_species_inventory_scaled": true
+      },
+      "limit": 2e-08,
+      "metrics": {
+        "butler_volmer_scaled": 9.898327370678787e-17,
+        "charge_from_current_scaled": 1.908451711605051e-16,
+        "cumulative_environment_inventory_scaled": 2.870660775361989e-14,
+        "current_from_flux_scaled": 0.0,
+        "exchange_cancellation_scaled": 1.6326809185664452e-19,
+        "finite_volume_scaled": 6.193983234811308e-16,
+        "initial_partition_scaled": 1.005731445836907e-17,
+        "linear_solve_scaled": 5.224578939412501e-16,
+        "roundoff_inventory_scaled": 0.0,
+        "solver_charge_scaled": 4.42943582489233e-15,
+        "surface_boundary_scaled": 4.022925783347628e-17,
+        "total_species_inventory_scaled": 2.7898834598575596e-14
+      },
+      "passed": true
+    },
+    "refinement": "MICROEMULSION_REFINEMENT_SCREEN_PASS",
+    "axis_studies": {
+      "domain": {
+        "levels": [
+          {
+            "differences": {
+              "anodic": 0.0,
+              "cathodic": 0.0,
+              "exchange": 4.0073900189649847e-14,
+              "surface": 0.0,
+              "waveform": 0.0
+            },
+            "factor": 2,
+            "grid_points": 144,
+            "length_m": 0.0009199999999999998,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 9.898327370678795e-17,
+                "charge_from_current_scaled": 9.542258558025265e-17,
+                "cumulative_environment_inventory_scaled": 1.9843351438136467e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 1.6326809185664469e-19,
+                "finite_volume_scaled": 6.193983234811314e-16,
+                "initial_partition_scaled": 1.005731445836908e-17,
+                "linear_solve_scaled": 5.224578939412501e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 2.1899262940232616e-15,
+                "surface_boundary_scaled": 4.022925783347632e-17,
+                "total_species_inventory_scaled": 1.903996294879095e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          },
+          {
+            "differences": {
+              "anodic": 0.0,
+              "cathodic": 0.0,
+              "exchange": 3.152858782620909e-14,
+              "surface": 0.0,
+              "waveform": 0.0
+            },
+            "factor": 4,
+            "grid_points": 288,
+            "length_m": 0.0018399999999999996,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 9.898327370678797e-17,
+                "charge_from_current_scaled": 4.771129279012634e-17,
+                "cumulative_environment_inventory_scaled": 1.027807299776898e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 1.632680918566447e-19,
+                "finite_volume_scaled": 6.193983234811315e-16,
+                "initial_partition_scaled": 1.0057314458369081e-17,
+                "linear_solve_scaled": 5.224578939412501e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 8.511788991863996e-16,
+                "surface_boundary_scaled": 4.0229257833476323e-17,
+                "total_species_inventory_scaled": 9.652203439317635e-15
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          }
+        ],
+        "passed": true
+      },
+      "spatial": {
+        "levels": [
+          {
+            "differences": {
+              "anodic": 0.0026604068429599836,
+              "cathodic": 0.0009266610428971811,
+              "exchange": 0.00365113808770131,
+              "surface": 0.0006168427606798049,
+              "waveform": 0.008383018707409777
+            },
+            "factor": 2,
+            "grid_points": 144,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 7.826584432629745e-17,
+                "charge_from_current_scaled": 1.1226186538853254e-16,
+                "cumulative_environment_inventory_scaled": 7.740559770967815e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 1.6326809185664469e-19,
+                "finite_volume_scaled": 1.0367523832896698e-15,
+                "initial_partition_scaled": 1.005731445836908e-17,
+                "linear_solve_scaled": 1.0449157878825001e-15,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 2.930369297587353e-14,
+                "surface_boundary_scaled": 3.017194337510724e-17,
+                "total_species_inventory_scaled": 7.880429109360699e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          },
+          {
+            "differences": {
+              "anodic": 0.0005923157950077362,
+              "cathodic": 0.00021012144051024695,
+              "exchange": 0.000915791288843107,
+              "surface": 0.00015457226140608483,
+              "waveform": 0.0030975072507015075
+            },
+            "factor": 4,
+            "grid_points": 288,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 7.519659552918777e-17,
+                "charge_from_current_scaled": 1.571666115439456e-16,
+                "cumulative_environment_inventory_scaled": 2.1091413244496298e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 1.632680918566447e-19,
+                "finite_volume_scaled": 2.0695506174796866e-15,
+                "initial_partition_scaled": 1.0057314458369081e-17,
+                "linear_solve_scaled": 2.742903943191563e-15,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 1.0048869334084096e-14,
+                "surface_boundary_scaled": 3.017194337510724e-17,
+                "total_species_inventory_scaled": 2.2213290106922777e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          }
+        ],
+        "passed": true
+      },
+      "temporal": {
+        "levels": [
+          {
+            "differences": {
+              "anodic": 7.200516490390996e-06,
+              "cathodic": 0.000220556843878561,
+              "exchange": 0.0007645511450967169,
+              "surface": 0.00011059401442037386,
+              "waveform": 0.0016956236283986945
+            },
+            "factor": 2,
+            "grid_points": 72,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 7.366197113063283e-17,
+                "charge_from_current_scaled": 2.2452373077706484e-16,
+                "cumulative_environment_inventory_scaled": 2.1855566346189353e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 8.163404592832588e-20,
+                "finite_volume_scaled": 8.88280462257536e-16,
+                "initial_partition_scaled": 1.005731445836907e-17,
+                "linear_solve_scaled": 5.224578939412501e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 2.2990094150840417e-14,
+                "surface_boundary_scaled": 4.022925783347628e-17,
+                "total_species_inventory_scaled": 2.7766612633653436e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.005
+          },
+          {
+            "differences": {
+              "anodic": 2.890318003712089e-05,
+              "cathodic": 0.00012036134887793981,
+              "exchange": 0.0003833817539970983,
+              "surface": 5.542271384075607e-05,
+              "waveform": 0.0008731910559852521
+            },
+            "factor": 4,
+            "grid_points": 72,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 7.673121992774254e-17,
+                "charge_from_current_scaled": 2.694284769324778e-16,
+                "cumulative_environment_inventory_scaled": 3.271755662755011e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 4.0817022964166564e-20,
+                "finite_volume_scaled": 1.0260379147615766e-15,
+                "initial_partition_scaled": 1.005731445836907e-17,
+                "linear_solve_scaled": 5.224578939412501e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 2.5006479115903343e-14,
+                "surface_boundary_scaled": 3.017194337510721e-17,
+                "total_species_inventory_scaled": 3.6361040353593785e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.0025
+          }
+        ],
+        "passed": true
+      }
+    },
+    "sensitivity": {
+      "droplet_radius": {
+        "differences": {
+          "anodic": 0.0034496773524649305,
+          "cathodic": 0.0007150876128705352,
+          "exchange": 0.026747774087635737,
+          "surface": 0.003351587291800582,
+          "waveform": 0.0018250306070995749
+        },
+        "perturbation": 0.05,
+        "physics": {
+          "checks": {
+            "butler_volmer_scaled": true,
+            "charge_from_current_scaled": true,
+            "closed_outer_boundary": true,
+            "cumulative_environment_inventory_scaled": true,
+            "current_from_flux_scaled": true,
+            "current_sign": true,
+            "exchange_cancellation_scaled": true,
+            "faradaic_only": true,
+            "finite": true,
+            "finite_volume_scaled": true,
+            "initial_loading": true,
+            "initial_partition_scaled": true,
+            "linear_solve_scaled": true,
+            "nonnegative": true,
+            "roundoff_inventory_scaled": true,
+            "solver_charge_scaled": true,
+            "surface_boundary_scaled": true,
+            "total_species_inventory_scaled": true
+          },
+          "limit": 2e-08,
+          "metrics": {
+            "butler_volmer_scaled": 8.824090291690392e-17,
+            "charge_from_current_scaled": 2.132975442382116e-16,
+            "cumulative_environment_inventory_scaled": 1.1009598331363224e-13,
+            "current_from_flux_scaled": 0.0,
+            "exchange_cancellation_scaled": 8.163404592832588e-20,
+            "finite_volume_scaled": 5.938876841285307e-16,
+            "initial_partition_scaled": 1.005731445836907e-17,
+            "linear_solve_scaled": 6.530723674265626e-16,
+            "roundoff_inventory_scaled": 0.0,
+            "solver_charge_scaled": 3.1733271581318188e-15,
+            "surface_boundary_scaled": 3.017194337510721e-17,
+            "total_species_inventory_scaled": 1.1185978232414671e-13
+          },
+          "passed": true
+        },
+        "status": "AUDITED"
+      },
+      "phase_fraction": {
+        "differences": {
+          "anodic": 0.019643169827205043,
+          "cathodic": 0.0036374860145318433,
+          "exchange": 0.042971174994817035,
+          "surface": 0.004612661730580457,
+          "waveform": 0.00840672860744015
+        },
+        "perturbation": 0.05,
+        "physics": {
+          "checks": {
+            "butler_volmer_scaled": true,
+            "charge_from_current_scaled": true,
+            "closed_outer_boundary": true,
+            "cumulative_environment_inventory_scaled": true,
+            "current_from_flux_scaled": true,
+            "current_sign": true,
+            "exchange_cancellation_scaled": true,
+            "faradaic_only": true,
+            "finite": true,
+            "finite_volume_scaled": true,
+            "initial_loading": true,
+            "initial_partition_scaled": true,
+            "linear_solve_scaled": true,
+            "nonnegative": true,
+            "roundoff_inventory_scaled": true,
+            "solver_charge_scaled": true,
+            "surface_boundary_scaled": true,
+            "total_species_inventory_scaled": true
+          },
+          "limit": 2e-08,
+          "metrics": {
+            "butler_volmer_scaled": 8.217913654261216e-17,
+            "charge_from_current_scaled": 2.6942847693247744e-16,
+            "cumulative_environment_inventory_scaled": 1.489814682186811e-13,
+            "current_from_flux_scaled": 0.0,
+            "exchange_cancellation_scaled": 1.632680918566443e-19,
+            "finite_volume_scaled": 6.46949813981938e-16,
+            "initial_partition_scaled": 1.056018018128751e-17,
+            "linear_solve_scaled": 6.530723674265626e-16,
+            "roundoff_inventory_scaled": 0.0,
+            "solver_charge_scaled": 3.7187427634357256e-15,
+            "surface_boundary_scaled": 3.168054054386253e-17,
+            "total_species_inventory_scaled": 1.4980748625680621e-13
+          },
+          "passed": true
+        },
+        "status": "AUDITED"
+      }
+    },
+    "peaks": {
+      "anodic": {
+        "current_A": 4.5312132283043305e-06,
+        "index": 637,
+        "potential_V": 0.036250000000000004,
+        "time_s": 6.37
+      },
+      "cathodic": {
+        "current_A": -8.027968174136e-06,
+        "index": 207,
+        "potential_V": -0.03874999999999998,
+        "time_s": 2.07
+      }
+    },
+    "charge_C": -1.193069970566644e-05,
+    "area_density_m2_m3": 23047619.047619045,
+    "maximum_species_balance_mol": 4.363377731217221e-23
+  },
+  "water_in_oil": {
+    "authorization": "EXPLORATORY_READY",
+    "execution": "EXECUTED_EXPLORATORY",
+    "job": {
+      "id": "954a4a4e5c6347d7bd5b882bc6e37c88",
+      "state": "succeeded",
+      "created_at": 1797401628.4855165,
+      "finished_at": 1797401708.9038136,
+      "qualification_status": "QUALIFICATION_OPEN",
+      "experimental_validity": "NOT_VALIDATED",
+      "predictive_authorized": false,
+      "configuration_sha256": "6561cf1abbf2bc56dd7f9cbe7b882c6af025bb5429fe2d8228ce83f53111e365",
+      "source_sha256": "7a89a5dc967d4c5ba61b31e8a2edf072055708ee5cdc15f48fcf943fd1c3d3b8",
+      "request_sha256": "6cc6c3ca1cd25edf8f1a3468afaae46b0e650ec972816628bae6b5cece27a22e",
+      "result_sha256": "0c6ac02ca8aaf0c5f8170150bad06cecc105f26f669e6215e616dc1de09ae86a",
+      "milestones": [
+        "authorization_rechecked",
+        "worker_finished"
+      ],
+      "attempts": 1,
+      "elapsed_seconds": 17.460176000000047,
+      "worker_cpu_seconds": 7.4375,
+      "failure": null
+    },
+    "physics": {
+      "checks": {
+        "butler_volmer_scaled": true,
+        "charge_from_current_scaled": true,
+        "closed_outer_boundary": true,
+        "cumulative_environment_inventory_scaled": true,
+        "current_from_flux_scaled": true,
+        "current_sign": true,
+        "exchange_cancellation_scaled": true,
+        "faradaic_only": true,
+        "finite": true,
+        "finite_volume_scaled": true,
+        "initial_loading": true,
+        "initial_partition_scaled": true,
+        "linear_solve_scaled": true,
+        "nonnegative": true,
+        "roundoff_inventory_scaled": true,
+        "solver_charge_scaled": true,
+        "surface_boundary_scaled": true,
+        "total_species_inventory_scaled": true
+      },
+      "limit": 2e-08,
+      "metrics": {
+        "butler_volmer_scaled": 6.752347353641343e-17,
+        "charge_from_current_scaled": 5.613093269426622e-17,
+        "cumulative_environment_inventory_scaled": 7.556246025252103e-14,
+        "current_from_flux_scaled": 0.0,
+        "exchange_cancellation_scaled": 3.265361837133036e-19,
+        "finite_volume_scaled": 7.989932245234359e-16,
+        "initial_partition_scaled": 4.0229257833476286e-17,
+        "linear_solve_scaled": 4.571506571985938e-16,
+        "roundoff_inventory_scaled": 0.0,
+        "solver_charge_scaled": 6.202036542130028e-15,
+        "surface_boundary_scaled": 3.0171943375107216e-17,
+        "total_species_inventory_scaled": 5.315322989870803e-14
+      },
+      "passed": true
+    },
+    "refinement": "MICROEMULSION_REFINEMENT_SCREEN_PASS",
+    "axis_studies": {
+      "domain": {
+        "levels": [
+          {
+            "differences": {
+              "anodic": 0.0,
+              "cathodic": 0.0,
+              "exchange": 5.997246573110589e-13,
+              "surface": 0.0,
+              "waveform": 0.0
+            },
+            "factor": 2,
+            "grid_points": 144,
+            "length_m": 0.0009199999999999998,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 6.752347353641327e-17,
+                "charge_from_current_scaled": 2.8065466347133043e-17,
+                "cumulative_environment_inventory_scaled": 5.6077756686546806e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 3.2653618371330285e-19,
+                "finite_volume_scaled": 7.989932245234339e-16,
+                "initial_partition_scaled": 4.022925783347619e-17,
+                "linear_solve_scaled": 4.571506571985938e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 5.245493264646283e-15,
+                "surface_boundary_scaled": 3.017194337510714e-17,
+                "total_species_inventory_scaled": 3.1072161756707354e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          },
+          {
+            "differences": {
+              "anodic": 0.0,
+              "cathodic": 0.0,
+              "exchange": 1.1798729537451151e-12,
+              "surface": 0.0,
+              "waveform": 0.0
+            },
+            "factor": 4,
+            "grid_points": 288,
+            "length_m": 0.0018399999999999996,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 6.752347353641343e-17,
+                "charge_from_current_scaled": 1.4032733173566555e-17,
+                "cumulative_environment_inventory_scaled": 4.198128188250693e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 3.2653618371330358e-19,
+                "finite_volume_scaled": 7.989932245234358e-16,
+                "initial_partition_scaled": 4.022925783347628e-17,
+                "linear_solve_scaled": 4.571506571985938e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 3.614411369239334e-15,
+                "surface_boundary_scaled": 3.017194337510721e-17,
+                "total_species_inventory_scaled": 1.5734413825736953e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          }
+        ],
+        "passed": true
+      },
+      "spatial": {
+        "levels": [
+          {
+            "differences": {
+              "anodic": 0.006373043217359209,
+              "cathodic": 0.006637667418377569,
+              "exchange": 0.016047282910168475,
+              "surface": 0.0011130238711217135,
+              "waveform": 0.022245757314411228
+            },
+            "factor": 2,
+            "grid_points": 144,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 6.253594424111002e-17,
+                "charge_from_current_scaled": 7.858330577197252e-17,
+                "cumulative_environment_inventory_scaled": 4.207891416138988e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 3.2653618371330285e-19,
+                "finite_volume_scaled": 7.928706710788099e-16,
+                "initial_partition_scaled": 4.022925783347619e-17,
+                "linear_solve_scaled": 5.224578939412501e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 4.214575131893823e-16,
+                "surface_boundary_scaled": 3.017194337510714e-17,
+                "total_species_inventory_scaled": 2.4857729405365882e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          },
+          {
+            "differences": {
+              "anodic": 0.0012391887355067688,
+              "cathodic": 0.0014530704042736708,
+              "exchange": 0.004094557047569384,
+              "surface": 0.00029789642460280807,
+              "waveform": 0.009897846927379803
+            },
+            "factor": 4,
+            "grid_points": 288,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 6.713981743677472e-17,
+                "charge_from_current_scaled": 4.4904746155412985e-17,
+                "cumulative_environment_inventory_scaled": 4.256972945613848e-13,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 3.2653618371330358e-19,
+                "finite_volume_scaled": 1.5553836813280294e-15,
+                "initial_partition_scaled": 4.022925783347628e-17,
+                "linear_solve_scaled": 1.1102230246251563e-15,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 1.3304835220292262e-15,
+                "surface_boundary_scaled": 3.017194337510721e-17,
+                "total_species_inventory_scaled": 4.4598468768244317e-13
+              },
+              "passed": true
+            },
+            "time_step_s": 0.01
+          }
+        ],
+        "passed": true
+      },
+      "temporal": {
+        "levels": [
+          {
+            "differences": {
+              "anodic": 0.0005236059408000315,
+              "cathodic": 0.0003307318723247965,
+              "exchange": 0.0014388963244656707,
+              "surface": 9.157739410086176e-05,
+              "waveform": 0.0016063464972267526
+            },
+            "factor": 2,
+            "grid_points": 72,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 6.426239668948438e-17,
+                "charge_from_current_scaled": 7.858330577197272e-17,
+                "cumulative_environment_inventory_scaled": 2.4295519505742466e-14,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 1.6326809185666633e-19,
+                "finite_volume_scaled": 9.107298248878245e-16,
+                "initial_partition_scaled": 4.0229257833476286e-17,
+                "linear_solve_scaled": 3.9184342045593754e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 4.883948829312254e-15,
+                "surface_boundary_scaled": 3.0171943375107216e-17,
+                "total_species_inventory_scaled": 4.3501026459390405e-14
+              },
+              "passed": true
+            },
+            "time_step_s": 0.005
+          },
+          {
+            "differences": {
+              "anodic": 0.00025598952437977385,
+              "cathodic": 0.0001509152689488369,
+              "exchange": 0.0007251358075858176,
+              "surface": 4.62376694453603e-05,
+              "waveform": 0.0008117963388175211
+            },
+            "factor": 4,
+            "grid_points": 72,
+            "length_m": 0.0004599999999999999,
+            "physics": {
+              "checks": {
+                "butler_volmer_scaled": true,
+                "charge_from_current_scaled": true,
+                "closed_outer_boundary": true,
+                "cumulative_environment_inventory_scaled": true,
+                "current_from_flux_scaled": true,
+                "current_sign": true,
+                "exchange_cancellation_scaled": true,
+                "faradaic_only": true,
+                "finite": true,
+                "finite_volume_scaled": true,
+                "initial_loading": true,
+                "initial_partition_scaled": true,
+                "linear_solve_scaled": true,
+                "nonnegative": true,
+                "roundoff_inventory_scaled": true,
+                "solver_charge_scaled": true,
+                "surface_boundary_scaled": true,
+                "total_species_inventory_scaled": true
+              },
+              "limit": 2e-08,
+              "metrics": {
+                "butler_volmer_scaled": 6.733164548659408e-17,
+                "charge_from_current_scaled": 4.1536890193757006e-16,
+                "cumulative_environment_inventory_scaled": 5.559751601219909e-13,
+                "current_from_flux_scaled": 0.0,
+                "exchange_cancellation_scaled": 8.163404592836216e-20,
+                "finite_volume_scaled": 8.898111006186923e-16,
+                "initial_partition_scaled": 4.0229257833476286e-17,
+                "linear_solve_scaled": 3.9184342045593754e-16,
+                "roundoff_inventory_scaled": 0.0,
+                "solver_charge_scaled": 1.0003418033642104e-14,
+                "surface_boundary_scaled": 3.0171943375107216e-17,
+                "total_species_inventory_scaled": 6.432598593463049e-13
+              },
+              "passed": true
+            },
+            "time_step_s": 0.0025
+          }
+        ],
+        "passed": true
+      }
+    },
+    "sensitivity": {
+      "droplet_radius": {
+        "differences": {
+          "anodic": 0.000807968020157146,
+          "cathodic": 0.003072197378686692,
+          "exchange": 0.010641080251803246,
+          "surface": 0.0008644691293815928,
+          "waveform": 0.001882339400629027
+        },
+        "perturbation": 0.05,
+        "physics": {
+          "checks": {
+            "butler_volmer_scaled": true,
+            "charge_from_current_scaled": true,
+            "closed_outer_boundary": true,
+            "cumulative_environment_inventory_scaled": true,
+            "current_from_flux_scaled": true,
+            "current_sign": true,
+            "exchange_cancellation_scaled": true,
+            "faradaic_only": true,
+            "finite": true,
+            "finite_volume_scaled": true,
+            "initial_loading": true,
+            "initial_partition_scaled": true,
+            "linear_solve_scaled": true,
+            "nonnegative": true,
+            "roundoff_inventory_scaled": true,
+            "solver_charge_scaled": true,
+            "surface_boundary_scaled": true,
+            "total_species_inventory_scaled": true
+          },
+          "limit": 2e-08,
+          "metrics": {
+            "butler_volmer_scaled": 6.061766374291661e-17,
+            "charge_from_current_scaled": 6.735711923311947e-17,
+            "cumulative_environment_inventory_scaled": 4.8493747603484554e-14,
+            "current_from_flux_scaled": 0.0,
+            "exchange_cancellation_scaled": 3.265361837133036e-19,
+            "finite_volume_scaled": 7.806255641895638e-16,
+            "initial_partition_scaled": 4.0229257833476286e-17,
+            "linear_solve_scaled": 4.571506571985938e-16,
+            "roundoff_inventory_scaled": 0.0,
+            "solver_charge_scaled": 6.702000846991942e-15,
+            "surface_boundary_scaled": 3.0171943375107216e-17,
+            "total_species_inventory_scaled": 2.3271065826300035e-14
+          },
+          "passed": true
+        },
+        "status": "AUDITED"
+      },
+      "phase_fraction": {
+        "differences": {
+          "anodic": 0.04863438673212628,
+          "cathodic": 0.05454098359116,
+          "exchange": 0.11124209741341251,
+          "surface": 0.02632803265701948,
+          "waveform": 0.05004355674028525
+        },
+        "perturbation": 0.05,
+        "physics": {
+          "checks": {
+            "butler_volmer_scaled": true,
+            "charge_from_current_scaled": true,
+            "closed_outer_boundary": true,
+            "cumulative_environment_inventory_scaled": true,
+            "current_from_flux_scaled": true,
+            "current_sign": true,
+            "exchange_cancellation_scaled": true,
+            "faradaic_only": true,
+            "finite": true,
+            "finite_volume_scaled": true,
+            "initial_loading": true,
+            "initial_partition_scaled": true,
+            "linear_solve_scaled": true,
+            "nonnegative": true,
+            "roundoff_inventory_scaled": true,
+            "solver_charge_scaled": true,
+            "surface_boundary_scaled": true,
+            "total_species_inventory_scaled": true
+          },
+          "limit": 2e-08,
+          "metrics": {
+            "butler_volmer_scaled": 4.892487216074574e-17,
+            "charge_from_current_scaled": 1.0103567884967901e-16,
+            "cumulative_environment_inventory_scaled": 5.251914614166456e-14,
+            "current_from_flux_scaled": 0.0,
+            "exchange_cancellation_scaled": 3.26536183713303e-19,
+            "finite_volume_scaled": 7.030732205576581e-16,
+            "initial_partition_scaled": 0.0,
+            "linear_solve_scaled": 5.224578939412501e-16,
+            "roundoff_inventory_scaled": 0.0,
+            "solver_charge_scaled": 4.309609669181624e-15,
+            "surface_boundary_scaled": 2.482328068588361e-17,
+            "total_species_inventory_scaled": 6.637542639092383e-14
+          },
+          "passed": true
+        },
+        "status": "AUDITED"
+      }
+    },
+    "peaks": {
+      "anodic": {
+        "current_A": 3.3825056925554894e-06,
+        "index": 610,
+        "potential_V": 0.0025000000000000022,
+        "time_s": 6.1
+      },
+      "cathodic": {
+        "current_A": -4.361955821403784e-06,
+        "index": 236,
+        "potential_V": -0.07499999999999998,
+        "time_s": 2.36
+      }
+    },
+    "charge_C": -4.608582285494801e-06,
+    "area_density_m2_m3": 39652173.91304347,
+    "maximum_species_balance_mol": 8.313165156157928e-23
+  }
+}
