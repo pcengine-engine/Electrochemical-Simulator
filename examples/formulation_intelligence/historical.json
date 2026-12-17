@@ -1,0 +1,395 @@
+{
+  "report": {
+    "version": "formulation-intelligence.v1",
+    "registry_version": "formulation-identities.v1",
+    "registry_sha256": "a37e1040d33d97e7606933b9f0eedc1f84cf425f31d5ad39b07e776fb1aa6153",
+    "request": {
+      "schema_version": "1.1",
+      "objective": "Assess the historical N-methylphthalimide CV formulation",
+      "candidates": [
+        {
+          "schema_version": "1.1",
+          "candidate_id": "historical-nmpi",
+          "ingredients": [
+            {
+              "schema_version": "1.1",
+              "query": "water",
+              "chemical_id": null,
+              "role": "unknown",
+              "additional_roles": [],
+              "confirmed": false,
+              "amount": {
+                "schema_version": "1.1",
+                "value": 80.0,
+                "units": "%",
+                "basis": "unknown"
+              },
+              "density": null
+            },
+            {
+              "schema_version": "1.1",
+              "query": "toluene",
+              "chemical_id": null,
+              "role": "unknown",
+              "additional_roles": [],
+              "confirmed": false,
+              "amount": {
+                "schema_version": "1.1",
+                "value": 5.0,
+                "units": "%",
+                "basis": "unknown"
+              },
+              "density": null
+            },
+            {
+              "schema_version": "1.1",
+              "query": "SLS",
+              "chemical_id": null,
+              "role": "unknown",
+              "additional_roles": [],
+              "confirmed": false,
+              "amount": {
+                "schema_version": "1.1",
+                "value": 15.0,
+                "units": "%",
+                "basis": "unknown"
+              },
+              "density": null
+            },
+            {
+              "schema_version": "1.1",
+              "query": "N-methylphthalimide",
+              "chemical_id": null,
+              "role": "electroactive species",
+              "additional_roles": [],
+              "confirmed": false,
+              "amount": null,
+              "density": null
+            }
+          ],
+          "temperature": null,
+          "preparation": null,
+          "redox_loading": {
+            "schema_version": "1.1",
+            "value": 0.01,
+            "units": "M",
+            "basis": "oil_volume"
+          },
+          "phase": null,
+          "domain": "unknown",
+          "ions": [],
+          "evidence": [],
+          "screens": []
+        }
+      ],
+      "experiment": null,
+      "reaction": null,
+      "policy": {
+        "schema_version": "1.1",
+        "allow_exploratory": false,
+        "required_evidence": [],
+        "uncertainty_mode": "none",
+        "verification_requested": false,
+        "failure_policy": "fail_closed"
+      },
+      "forbidden_chemical_ids": [],
+      "observations": [
+        "Historical report mentions a reduction peak near \u22121.5 V. Reference scale and raw CV were not supplied."
+      ],
+      "version": "formulation-intelligence.v1"
+    },
+    "ranking_policy": {
+      "version": "dilute-planar-ranking.v1",
+      "conductivity": {
+        "weight": 0.5,
+        "scale": 1.0,
+        "units": "S/m",
+        "preference": "higher"
+      },
+      "viscosity": {
+        "weight": 0.5,
+        "scale": 0.01,
+        "units": "Pa s",
+        "preference": "lower"
+      }
+    },
+    "candidates": [
+      {
+        "candidate_id": "historical-nmpi",
+        "context_sha256": "9c0c5c6f928fcb2d22efc8ff25bbf8f6cf7a9cee47c8e241711752cdf5031ec2",
+        "status": "UNRESOLVED",
+        "score": null,
+        "ranking_vector": [],
+        "constituents": [
+          {
+            "input": {
+              "schema_version": "1.1",
+              "query": "water",
+              "chemical_id": null,
+              "role": "unknown",
+              "additional_roles": [],
+              "confirmed": false,
+              "amount": {
+                "schema_version": "1.1",
+                "value": 80.0,
+                "units": "%",
+                "basis": "unknown"
+              },
+              "density": null
+            },
+            "status": "EXACT_MATCH",
+            "confirmation": "user_entered",
+            "matches": [
+              {
+                "canonical_id": "pubchem:962",
+                "name": "Water",
+                "formula": "H2O",
+                "charge": 0,
+                "atoms": [
+                  [
+                    "H",
+                    2
+                  ],
+                  [
+                    "O",
+                    1
+                  ]
+                ],
+                "aliases": [],
+                "roles": [
+                  "solvent",
+                  "cosolvent"
+                ],
+                "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+                "cas": "7732-18-5",
+                "inchikey": null,
+                "confirmation": "registry_confirmed"
+              }
+            ]
+          },
+          {
+            "input": {
+              "schema_version": "1.1",
+              "query": "toluene",
+              "chemical_id": null,
+              "role": "unknown",
+              "additional_roles": [],
+              "confirmed": false,
+              "amount": {
+                "schema_version": "1.1",
+                "value": 5.0,
+                "units": "%",
+                "basis": "unknown"
+              },
+              "density": null
+            },
+            "status": "EXACT_MATCH",
+            "confirmation": "user_entered",
+            "matches": [
+              {
+                "canonical_id": "pubchem:1140",
+                "name": "Toluene",
+                "formula": "C7H8",
+                "charge": 0,
+                "atoms": [
+                  [
+                    "C",
+                    7
+                  ],
+                  [
+                    "H",
+                    8
+                  ]
+                ],
+                "aliases": [
+                  "Methylbenzene"
+                ],
+                "roles": [
+                  "solvent",
+                  "cosolvent"
+                ],
+                "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/1140",
+                "cas": "108-88-3",
+                "inchikey": null,
+                "confirmation": "registry_confirmed"
+              }
+            ]
+          },
+          {
+            "input": {
+              "schema_version": "1.1",
+              "query": "SLS",
+              "chemical_id": null,
+              "role": "unknown",
+              "additional_roles": [],
+              "confirmed": false,
+              "amount": {
+                "schema_version": "1.1",
+                "value": 15.0,
+                "units": "%",
+                "basis": "unknown"
+              },
+              "density": null
+            },
+            "status": "EXACT_MATCH",
+            "confirmation": "user_entered",
+            "matches": [
+              {
+                "canonical_id": "pubchem:3423265",
+                "name": "Sodium dodecyl sulfate",
+                "formula": "C12H25NaO4S",
+                "charge": 0,
+                "atoms": [
+                  [
+                    "C",
+                    12
+                  ],
+                  [
+                    "H",
+                    25
+                  ],
+                  [
+                    "Na",
+                    1
+                  ],
+                  [
+                    "O",
+                    4
+                  ],
+                  [
+                    "S",
+                    1
+                  ]
+                ],
+                "aliases": [
+                  "SDS",
+                  "SLS",
+                  "Sodium lauryl sulfate"
+                ],
+                "roles": [
+                  "surfactant"
+                ],
+                "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/3423265",
+                "cas": "151-21-3",
+                "inchikey": null,
+                "confirmation": "registry_confirmed"
+              }
+            ]
+          },
+          {
+            "input": {
+              "schema_version": "1.1",
+              "query": "N-methylphthalimide",
+              "chemical_id": null,
+              "role": "electroactive species",
+              "additional_roles": [],
+              "confirmed": false,
+              "amount": null,
+              "density": null
+            },
+            "status": "EXACT_MATCH",
+            "confirmation": "user_entered",
+            "matches": [
+              {
+                "canonical_id": "pubchem:11074",
+                "name": "N-Methylphthalimide",
+                "formula": "C9H7NO2",
+                "charge": 0,
+                "atoms": [
+                  [
+                    "C",
+                    9
+                  ],
+                  [
+                    "H",
+                    7
+                  ],
+                  [
+                    "N",
+                    1
+                  ],
+                  [
+                    "O",
+                    2
+                  ]
+                ],
+                "aliases": [
+                  "NMPI"
+                ],
+                "roles": [
+                  "electroactive species"
+                ],
+                "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/11074",
+                "cas": null,
+                "inchikey": null,
+                "confirmation": "registry_confirmed"
+              }
+            ]
+          }
+        ],
+        "parameter_bundle": {
+          "schema_version": "1.1",
+          "parameters": []
+        },
+        "evidence": [],
+        "property_screens": [],
+        "provider_version": "supplied-offline.v1",
+        "missing": [
+          "water: confirm the identity and experimental role",
+          "toluene: confirm the identity and experimental role",
+          "SLS: confirm the identity and experimental role",
+          "N-methylphthalimide: confirm the identity and experimental role",
+          "Identify the solvent",
+          "Supply temperature and preparation details",
+          "water: supply amount and its composition basis",
+          "toluene: supply amount and its composition basis",
+          "SLS: supply amount and its composition basis",
+          "N-methylphthalimide: supply amount and its composition basis",
+          "solubility: supply applicable evidence",
+          "miscibility: supply applicable evidence",
+          "reaction_compatibility: supply applicable evidence",
+          "electrode_stability: supply applicable evidence",
+          "safety_review: supply applicable evidence",
+          "supporting_electrolyte: supply applicable evidence",
+          "Establish a homogeneous bulk electrolyte and verify electrode contact",
+          "Supply electrode, reference and potential program",
+          "Supply an explicit reaction candidate and its evidence"
+        ],
+        "unresolved_properties": [
+          "conductivity",
+          "viscosity",
+          "formal_potential",
+          "oxidized_diffusivity",
+          "reduced_diffusivity",
+          "kinetics",
+          "transfer_coefficient"
+        ],
+        "conflicts": [],
+        "reasons": []
+      }
+    ],
+    "identity_options": {
+      "solvent": [
+        "pubchem:962",
+        "pubchem:1140",
+        "cas:71-23-8",
+        "cas:67-63-0"
+      ],
+      "cosolvent": [
+        "pubchem:962",
+        "pubchem:1140",
+        "cas:71-23-8",
+        "cas:67-63-0"
+      ],
+      "supporting salt": [
+        "pubchem:5234"
+      ]
+    },
+    "experimental_validity": "NOT_VALIDATED",
+    "predictive_authorized": false,
+    "numerical_verification": "NOT_ESTABLISHED",
+    "solver_execution": "NOT_STARTED",
+    "manifest_sha256": "7ad8ffcec13da7401a32287bc7399ce75339fef08dd391d4bfb63eec868eb172"
+  },
+  "bundle_sha256": "01c21e6f947e981a7755802166de088fbee09539fcfaec912458c053364e65a4"
+}

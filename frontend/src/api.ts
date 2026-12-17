@@ -40,7 +40,7 @@ export class ApiError extends Error {
     super('HTTP '+status+' · '+(typeof detail==='string'?detail:JSON.stringify(detail)));
   }
 }
-async function response(path:string, body?:unknown, signal?:AbortSignal) {
+export async function response(path:string, body?:unknown, signal?:AbortSignal) {
   let res:Response;
   try {
     res = await fetch('/api'+path,{method:body===undefined?'GET':'POST',signal,

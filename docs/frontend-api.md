@@ -8,6 +8,7 @@ All upstream requests require exactly one Authorization: Bearer header. Requests
 | --- | --- | --- |
 | GET | /v1/status, /v1/beta/contract, /openapi.json | Health, reference scientific scope, request schemas |
 | GET | /v1/generalized/policy | Current source hash, resource policy and qualification flags |
+| POST | /v1/formulation/review | Review a bundled example or a typed formulation, optionally freeze a selected candidate, and return a replayable evidence bundle. This route does not submit jobs. |
 | POST | /v1/generalized/authorize | GeneralizedRequest from policy.py. Returns status, normalized configuration JSON and digest, scientific-request and source digests, evidence and numerical setup |
 | POST | /v1/generalized/property-screening | PropertyScreeningRequest. Returns conditional diffusivity or resistance evidence for the supplied inputs |
 | POST | /v1/generalized/jobs | GeneralizedRequest plus expected_configuration_sha256, expected_source_sha256, and expected_request_sha256. Returns 202 and job id/state. Identical bound inputs may return an existing job |

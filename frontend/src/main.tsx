@@ -14,6 +14,7 @@ const Reports=lazy(()=>import('./Analysis').then(m=>({default:m.Reports})));
 const Comparisons=lazy(()=>import('./Analysis').then(m=>({default:m.Comparisons})));
 const Uncertainty=lazy(()=>import('./Analysis').then(m=>({default:m.Uncertainty})));
 const Microemulsion=lazy(()=>import('./Microemulsion'));
+const Formulation=lazy(()=>import('./Formulation'));
 const nav=[
   ['overview','Overview','M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z'],
   ['experiment','Experiment builder','M8 3h8 M10 3v7L4 20h16l-6-10V3 M8 15h8'],
@@ -123,6 +124,7 @@ function App(){
       <Boundary key={page}><Suspense fallback={<Empty>Loading workspace…</Empty>}>
         {page==='overview'&&<Overview known={known} job={poll.job} open={open} health={health} contract={contract}/>}
         {page==='microemulsion'&&<Microemulsion/>}
+        {page==='presolver'&&<Formulation/>}
         {(page==='experiment'||page==='presolver')&&<Builder raw={raw} setRaw={setRaw} reviewed={reviewed} setReviewed={setReviewed} onStart={started} presolver={page==='presolver'}/>}
         {(page==='studio'||page==='results'||page==='diagnostics')&&<><ErrorText error={poll.error??(result?.id===id?result.error:undefined)}/><Studio key={id} job={poll.job} result={result?.id===id?result.data:undefined} view={page} id={id} onCancel={poll.refresh}/></>}
         {page==='uncertainty'&&<Uncertainty/>}{page==='comparisons'&&<Comparisons id={id}/>}

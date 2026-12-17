@@ -1,0 +1,2602 @@
+{
+  "report": {
+    "version": "formulation-intelligence.v1",
+    "registry_version": "formulation-identities.v1",
+    "registry_sha256": "a37e1040d33d97e7606933b9f0eedc1f84cf425f31d5ad39b07e776fb1aa6153",
+    "request": {
+      "schema_version": "1.1",
+      "objective": "Replay the closed hypothetical CV benchmark",
+      "candidates": [
+        {
+          "schema_version": "1.1",
+          "candidate_id": "closed-synthetic",
+          "ingredients": [
+            {
+              "schema_version": "1.1",
+              "query": "Water",
+              "chemical_id": "pubchem:962",
+              "role": "solvent",
+              "additional_roles": [],
+              "confirmed": true,
+              "amount": {
+                "schema_version": "1.1",
+                "value": 1.0,
+                "units": "m3",
+                "basis": "total"
+              },
+              "density": null
+            },
+            {
+              "schema_version": "1.1",
+              "query": "Synthetic oxidized sphere",
+              "chemical_id": "synthetic_sphere_ox",
+              "role": "electroactive species",
+              "additional_roles": [],
+              "confirmed": true,
+              "amount": {
+                "schema_version": "1.1",
+                "value": 1e-12,
+                "units": "mol/m3",
+                "basis": "environment_volume"
+              },
+              "density": null
+            }
+          ],
+          "temperature": {
+            "schema_version": "1.1",
+            "value": 300.0,
+            "units": "K",
+            "basis": "not_applicable"
+          },
+          "preparation": "Declared hypothetical benchmark",
+          "redox_loading": {
+            "schema_version": "1.1",
+            "value": 1e-12,
+            "units": "mol/m3",
+            "basis": "environment_volume"
+          },
+          "phase": {
+            "schema_version": "1.1",
+            "morphology": "unknown",
+            "macroscopic_phase_count": 1,
+            "observed_phase_fractions": {},
+            "transport_environment_fractions": {
+              "bulk": 1.0
+            },
+            "electrode_environment": "bulk",
+            "source": {
+              "schema_version": "1.1",
+              "source_id": "closed-synthetic-formulation",
+              "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+              "method": "Constructed compatibility assertions for the closed synthetic fixture",
+              "version": "1",
+              "date": null,
+              "conditions": {}
+            },
+            "assumptions": []
+          },
+          "domain": "homogeneous_liquid",
+          "ions": [],
+          "evidence": [
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "solubility",
+                "quantity": null,
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": "compatible",
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "miscibility",
+                "quantity": null,
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": "compatible",
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "reaction_compatibility",
+                "quantity": null,
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": "compatible",
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "electrode_stability",
+                "quantity": null,
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": "compatible",
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "safety_review",
+                "quantity": null,
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": "compatible",
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "supporting_electrolyte",
+                "quantity": null,
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": "compatible",
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "phase_assessment",
+                "quantity": null,
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": "homogeneous_liquid",
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "conductivity",
+                "quantity": {
+                  "schema_version": "1.1",
+                  "value": 1.0,
+                  "units": "S/m",
+                  "basis": "not_applicable"
+                },
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": null,
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "viscosity",
+                "quantity": {
+                  "schema_version": "1.1",
+                  "value": 0.001,
+                  "units": "Pa s",
+                  "basis": "not_applicable"
+                },
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": null,
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "window_lower",
+                "quantity": {
+                  "schema_version": "1.1",
+                  "value": -0.1,
+                  "units": "V",
+                  "basis": "not_applicable"
+                },
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": null,
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "window_upper",
+                "quantity": {
+                  "schema_version": "1.1",
+                  "value": 0.1,
+                  "units": "V",
+                  "basis": "not_applicable"
+                },
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "closed-synthetic-formulation",
+                  "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                  "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {}
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": null,
+                "configuration_path": null,
+                "origin": "unspecified",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "formal_potential",
+                "quantity": {
+                  "schema_version": "1.1",
+                  "value": 0.0,
+                  "units": "V",
+                  "basis": "not_applicable"
+                },
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "ideal-synthetic-cv.v1",
+                  "locator": "fixed hypothetical benchmark",
+                  "method": "declared ideal assumptions",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {
+                    "formulation": "ideal-synthetic-cv.v1",
+                    "phase": "bulk",
+                    "temperature_K": 300.0
+                  }
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": null,
+                "configuration_path": null,
+                "origin": "supplied",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "kinetics",
+                "quantity": {
+                  "schema_version": "1.1",
+                  "value": 1e-07,
+                  "units": "m/s",
+                  "basis": "not_applicable"
+                },
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "ideal-synthetic-cv.v1",
+                  "locator": "fixed hypothetical benchmark",
+                  "method": "declared ideal assumptions",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {
+                    "formulation": "ideal-synthetic-cv.v1",
+                    "phase": "bulk",
+                    "temperature_K": 300.0
+                  }
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": null,
+                "configuration_path": null,
+                "origin": "supplied",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "transfer_coefficient",
+                "quantity": {
+                  "schema_version": "1.1",
+                  "value": 0.5,
+                  "units": "1",
+                  "basis": "not_applicable"
+                },
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "ideal-synthetic-cv.v1",
+                  "locator": "fixed hypothetical benchmark",
+                  "method": "declared ideal assumptions",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {
+                    "formulation": "ideal-synthetic-cv.v1",
+                    "phase": "bulk",
+                    "temperature_K": 300.0
+                  }
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": null,
+                "configuration_path": null,
+                "origin": "supplied",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": null,
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "oxidized_diffusivity",
+                "quantity": {
+                  "schema_version": "1.1",
+                  "value": 2.197371130248822e-13,
+                  "units": "m2/s",
+                  "basis": "not_applicable"
+                },
+                "evidence": "estimated",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "stokes-einstein.ideal-reference.v1",
+                  "locator": "ideal reference drag mobility",
+                  "method": "Stokes-Einstein",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {
+                    "formulation": "ideal-synthetic-cv.v1",
+                    "phase": "bulk",
+                    "temperature_K": 300.0
+                  }
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "interval",
+                  "lower": 1.8099558345575696e-13,
+                  "upper": 2.721846544053068e-13,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [
+                  "hypothetical continuum sphere only; model discrepancy unknown"
+                ],
+                "categorical_value": null,
+                "configuration_path": null,
+                "origin": "supplied",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": "synthetic_sphere_ox",
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            },
+            {
+              "schema_version": "1.1",
+              "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+              "property": {
+                "schema_version": "1.1",
+                "name": "reduced_diffusivity",
+                "quantity": {
+                  "schema_version": "1.1",
+                  "value": 2.197371130248822e-13,
+                  "units": "m2/s",
+                  "basis": "not_applicable"
+                },
+                "evidence": "assumed",
+                "applicability": "target_conditions",
+                "source": {
+                  "schema_version": "1.1",
+                  "source_id": "ideal-synthetic-cv.v1",
+                  "locator": "fixed hypothetical benchmark",
+                  "method": "declared ideal assumptions",
+                  "version": "1",
+                  "date": null,
+                  "conditions": {
+                    "formulation": "ideal-synthetic-cv.v1",
+                    "phase": "bulk",
+                    "temperature_K": 300.0
+                  }
+                },
+                "uncertainty": {
+                  "schema_version": "1.1",
+                  "kind": "unknown",
+                  "lower": null,
+                  "upper": null,
+                  "correlation_group": null
+                },
+                "assumptions": [],
+                "conflicts": [],
+                "limitations": [],
+                "categorical_value": null,
+                "configuration_path": null,
+                "origin": "supplied",
+                "active": true,
+                "physical_rule": "any",
+                "expected_unit": null,
+                "dependencies": [],
+                "applicability_reason": "not assessed",
+                "chemical_id": "synthetic_sphere_red",
+                "dependency_roles": {},
+                "usage": "computational"
+              },
+              "quality": "hypothetical fixture",
+              "license": "repository-authored synthetic fixture"
+            }
+          ],
+          "screens": []
+        }
+      ],
+      "experiment": {
+        "schema_version": "1.1",
+        "electrode_material": "hypothetical",
+        "geometry": "planar_disk",
+        "reference_electrode": "hypothetical",
+        "start": {
+          "schema_version": "1.1",
+          "value": 0.1,
+          "units": "V",
+          "basis": "not_applicable"
+        },
+        "vertex": {
+          "schema_version": "1.1",
+          "value": -0.1,
+          "units": "V",
+          "basis": "not_applicable"
+        },
+        "end": {
+          "schema_version": "1.1",
+          "value": 0.1,
+          "units": "V",
+          "basis": "not_applicable"
+        },
+        "scan_rate": {
+          "schema_version": "1.1",
+          "value": 0.001,
+          "units": "V/s",
+          "basis": "not_applicable"
+        },
+        "cycles": 1,
+        "geometry_inputs": {},
+        "initial_reduced_fraction": null,
+        "surface_treatment": null,
+        "counter_configuration": null,
+        "compensation": null
+      },
+      "reaction": {
+        "schema_version": "1.1",
+        "reaction_id": "hypothetical_pair",
+        "terms": [
+          {
+            "schema_version": "1.1",
+            "species_id": "synthetic_sphere_ox",
+            "coefficient": -1,
+            "charge": 1,
+            "atoms": {
+              "X": 1
+            }
+          },
+          {
+            "schema_version": "1.1",
+            "species_id": "synthetic_sphere_red",
+            "coefficient": 1,
+            "charge": 0,
+            "atoms": {
+              "X": 1
+            }
+          }
+        ],
+        "electrons": 1,
+        "confirmed": true,
+        "reference_electrode": "hypothetical",
+        "standard_state": "concentration",
+        "activity_convention": "concentration_formal",
+        "source": {
+          "schema_version": "1.1",
+          "source_id": "closed-synthetic-formulation",
+          "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+          "method": "Constructed compatibility assertions for the closed synthetic fixture",
+          "version": "1",
+          "date": null,
+          "conditions": {}
+        },
+        "phase_applicability": "bulk"
+      },
+      "policy": {
+        "schema_version": "1.1",
+        "allow_exploratory": true,
+        "required_evidence": [],
+        "uncertainty_mode": "none",
+        "verification_requested": true,
+        "failure_policy": "fail_closed"
+      },
+      "forbidden_chemical_ids": [],
+      "observations": [],
+      "version": "formulation-intelligence.v1"
+    },
+    "ranking_policy": {
+      "version": "dilute-planar-ranking.v1",
+      "conductivity": {
+        "weight": 0.5,
+        "scale": 1.0,
+        "units": "S/m",
+        "preference": "higher"
+      },
+      "viscosity": {
+        "weight": 0.5,
+        "scale": 0.01,
+        "units": "Pa s",
+        "preference": "lower"
+      }
+    },
+    "candidates": [
+      {
+        "candidate_id": "closed-synthetic",
+        "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+        "status": "READY_FOR_REVIEW",
+        "score": 0.95,
+        "ranking_vector": [
+          {
+            "name": "conductivity",
+            "weight": 0.5,
+            "scale": 1.0,
+            "units": "S/m",
+            "preference": "higher",
+            "source": {
+              "schema_version": "1.1",
+              "source_id": "closed-synthetic-formulation",
+              "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+              "method": "Constructed compatibility assertions for the closed synthetic fixture",
+              "version": "1",
+              "date": null,
+              "conditions": {}
+            },
+            "applicability": "target_conditions",
+            "evidence_class": "assumed",
+            "value": 1.0,
+            "bounds": null,
+            "scored_value": 1.0,
+            "normalized_score": 1.0
+          },
+          {
+            "name": "viscosity",
+            "weight": 0.5,
+            "scale": 0.01,
+            "units": "Pa s",
+            "preference": "lower",
+            "source": {
+              "schema_version": "1.1",
+              "source_id": "closed-synthetic-formulation",
+              "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+              "method": "Constructed compatibility assertions for the closed synthetic fixture",
+              "version": "1",
+              "date": null,
+              "conditions": {}
+            },
+            "applicability": "target_conditions",
+            "evidence_class": "assumed",
+            "value": 0.001,
+            "bounds": null,
+            "scored_value": 0.001,
+            "normalized_score": 0.9
+          }
+        ],
+        "constituents": [
+          {
+            "input": {
+              "schema_version": "1.1",
+              "query": "Water",
+              "chemical_id": "pubchem:962",
+              "role": "solvent",
+              "additional_roles": [],
+              "confirmed": true,
+              "amount": {
+                "schema_version": "1.1",
+                "value": 1.0,
+                "units": "m3",
+                "basis": "total"
+              },
+              "density": null
+            },
+            "status": "EXACT_MATCH",
+            "confirmation": "user_confirmed",
+            "matches": [
+              {
+                "canonical_id": "pubchem:962",
+                "name": "Water",
+                "formula": "H2O",
+                "charge": 0,
+                "atoms": [
+                  [
+                    "H",
+                    2
+                  ],
+                  [
+                    "O",
+                    1
+                  ]
+                ],
+                "aliases": [],
+                "roles": [
+                  "solvent",
+                  "cosolvent"
+                ],
+                "locator": "https://pubchem.ncbi.nlm.nih.gov/compound/962",
+                "cas": "7732-18-5",
+                "inchikey": null,
+                "confirmation": "registry_confirmed"
+              }
+            ]
+          },
+          {
+            "input": {
+              "schema_version": "1.1",
+              "query": "Synthetic oxidized sphere",
+              "chemical_id": "synthetic_sphere_ox",
+              "role": "electroactive species",
+              "additional_roles": [],
+              "confirmed": true,
+              "amount": {
+                "schema_version": "1.1",
+                "value": 1e-12,
+                "units": "mol/m3",
+                "basis": "environment_volume"
+              },
+              "density": null
+            },
+            "status": "EXACT_MATCH",
+            "confirmation": "user_confirmed",
+            "matches": [
+              {
+                "canonical_id": "synthetic_sphere_ox",
+                "name": "Synthetic oxidized sphere",
+                "formula": "X",
+                "charge": 1,
+                "atoms": [
+                  [
+                    "X",
+                    1
+                  ]
+                ],
+                "aliases": [],
+                "roles": [
+                  "electroactive species"
+                ],
+                "locator": "electrochem/orchestration/reference_cv_authorization.py",
+                "cas": null,
+                "inchikey": null,
+                "confirmation": "registry_confirmed"
+              }
+            ]
+          }
+        ],
+        "parameter_bundle": {
+          "schema_version": "1.1",
+          "parameters": [
+            {
+              "schema_version": "1.1",
+              "name": "conductivity",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 1.0,
+                "units": "S/m",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "electrode_stability",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "formal_potential",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 0.0,
+                "units": "V",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "ideal-synthetic-cv.v1",
+                "locator": "fixed hypothetical benchmark",
+                "method": "declared ideal assumptions",
+                "version": "1",
+                "date": null,
+                "conditions": {
+                  "formulation": "ideal-synthetic-cv.v1",
+                  "phase": "bulk",
+                  "temperature_K": 300.0
+                }
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "supplied",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "kinetics",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 1e-07,
+                "units": "m/s",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "ideal-synthetic-cv.v1",
+                "locator": "fixed hypothetical benchmark",
+                "method": "declared ideal assumptions",
+                "version": "1",
+                "date": null,
+                "conditions": {
+                  "formulation": "ideal-synthetic-cv.v1",
+                  "phase": "bulk",
+                  "temperature_K": 300.0
+                }
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "supplied",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "miscibility",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "oxidized_diffusivity",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 2.197371130248822e-13,
+                "units": "m2/s",
+                "basis": "not_applicable"
+              },
+              "evidence": "estimated",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "stokes-einstein.ideal-reference.v1",
+                "locator": "ideal reference drag mobility",
+                "method": "Stokes-Einstein",
+                "version": "1",
+                "date": null,
+                "conditions": {
+                  "formulation": "ideal-synthetic-cv.v1",
+                  "phase": "bulk",
+                  "temperature_K": 300.0
+                }
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "interval",
+                "lower": 1.8099558345575696e-13,
+                "upper": 2.721846544053068e-13,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [
+                "hypothetical continuum sphere only; model discrepancy unknown"
+              ],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "supplied",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": "synthetic_sphere_ox",
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "phase_assessment",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "homogeneous_liquid",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "reaction_compatibility",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "reduced_diffusivity",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 2.197371130248822e-13,
+                "units": "m2/s",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "ideal-synthetic-cv.v1",
+                "locator": "fixed hypothetical benchmark",
+                "method": "declared ideal assumptions",
+                "version": "1",
+                "date": null,
+                "conditions": {
+                  "formulation": "ideal-synthetic-cv.v1",
+                  "phase": "bulk",
+                  "temperature_K": 300.0
+                }
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "supplied",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": "synthetic_sphere_red",
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "safety_review",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "solubility",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "supporting_electrolyte",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "transfer_coefficient",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 0.5,
+                "units": "1",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "ideal-synthetic-cv.v1",
+                "locator": "fixed hypothetical benchmark",
+                "method": "declared ideal assumptions",
+                "version": "1",
+                "date": null,
+                "conditions": {
+                  "formulation": "ideal-synthetic-cv.v1",
+                  "phase": "bulk",
+                  "temperature_K": 300.0
+                }
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "supplied",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "viscosity",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 0.001,
+                "units": "Pa s",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "window_lower",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": -0.1,
+                "units": "V",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            {
+              "schema_version": "1.1",
+              "name": "window_upper",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 0.1,
+                "units": "V",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "miscibility",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "02057f21bf234de6395dedd387485f16c13fd3a698708a6db4b675a9fda66a24",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "electrode_stability",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "06e0a5c94bf9f0da5647ef18e0d48a0c6b12841f71bde8eb45185adaee2f6f13",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "kinetics",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 1e-07,
+                "units": "m/s",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "ideal-synthetic-cv.v1",
+                "locator": "fixed hypothetical benchmark",
+                "method": "declared ideal assumptions",
+                "version": "1",
+                "date": null,
+                "conditions": {
+                  "formulation": "ideal-synthetic-cv.v1",
+                  "phase": "bulk",
+                  "temperature_K": 300.0
+                }
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "supplied",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "1005172501bb9570d08e3063f0a6e4c737c70134f6ebd922b1406c7cc390e9ce",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "supporting_electrolyte",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "2d83e928c5101748f87c5456cac4f5bb1eafe769a0ee05817248a63b65954130",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "window_lower",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": -0.1,
+                "units": "V",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "4253fa93f021bda4900574b66ede8481bfa063d176659812603edfe5378ab0d0",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "reduced_diffusivity",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 2.197371130248822e-13,
+                "units": "m2/s",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "ideal-synthetic-cv.v1",
+                "locator": "fixed hypothetical benchmark",
+                "method": "declared ideal assumptions",
+                "version": "1",
+                "date": null,
+                "conditions": {
+                  "formulation": "ideal-synthetic-cv.v1",
+                  "phase": "bulk",
+                  "temperature_K": 300.0
+                }
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "supplied",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": "synthetic_sphere_red",
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "510345e5aada0b064126ede7e143f8804b9cfe4a04a0090e4aedd67e9249650e",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "reaction_compatibility",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "5b8925d4c0b35d5890b887565ff6fe3e68f783d6ce0f2e6201106e40084d8d8f",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "safety_review",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "6c973fd25924a89d6fc931172d5a2cce4d8c5a27e51fcbd3a31e3f750d6ce496",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "oxidized_diffusivity",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 2.197371130248822e-13,
+                "units": "m2/s",
+                "basis": "not_applicable"
+              },
+              "evidence": "estimated",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "stokes-einstein.ideal-reference.v1",
+                "locator": "ideal reference drag mobility",
+                "method": "Stokes-Einstein",
+                "version": "1",
+                "date": null,
+                "conditions": {
+                  "formulation": "ideal-synthetic-cv.v1",
+                  "phase": "bulk",
+                  "temperature_K": 300.0
+                }
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "interval",
+                "lower": 1.8099558345575696e-13,
+                "upper": 2.721846544053068e-13,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [
+                "hypothetical continuum sphere only; model discrepancy unknown"
+              ],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "supplied",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": "synthetic_sphere_ox",
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "871601f68399413e9e134dc0f009907abd4ee37d3de26a1fe9174efa1d9cd3dc",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "phase_assessment",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "homogeneous_liquid",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "9adc6b903a8adad2e651a840aee06309c44038b77cf18ccb13c201f87a2cc0ca",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "formal_potential",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 0.0,
+                "units": "V",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "ideal-synthetic-cv.v1",
+                "locator": "fixed hypothetical benchmark",
+                "method": "declared ideal assumptions",
+                "version": "1",
+                "date": null,
+                "conditions": {
+                  "formulation": "ideal-synthetic-cv.v1",
+                  "phase": "bulk",
+                  "temperature_K": 300.0
+                }
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "supplied",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "c7bbb80ca19584e5353259fee8b079870359a274a81c64d13c29c878ea7b3dae",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "viscosity",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 0.001,
+                "units": "Pa s",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "d4dd7abbc8e4ec17887b2f0d14a911043879e912dfde303803dc5bf0b40aa8ae",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "transfer_coefficient",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 0.5,
+                "units": "1",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "ideal-synthetic-cv.v1",
+                "locator": "fixed hypothetical benchmark",
+                "method": "declared ideal assumptions",
+                "version": "1",
+                "date": null,
+                "conditions": {
+                  "formulation": "ideal-synthetic-cv.v1",
+                  "phase": "bulk",
+                  "temperature_K": 300.0
+                }
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "supplied",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "e1532f51d5c68e9ce9224a03ccb6fb594c25d776dc84d50832b257ae4cb0c0bc",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "solubility",
+              "quantity": null,
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": "compatible",
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "e524576f2f51fbb28f17f034eb97919fad35ade1fd772ed0cfcac7e1763efa07",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "window_upper",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 0.1,
+                "units": "V",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "f524cd7297eddeec5462bb50c2c8262213f37845869b8ee3ba85421f50fef011",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          },
+          {
+            "schema_version": "1.1",
+            "context_sha256": "fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1",
+            "property": {
+              "schema_version": "1.1",
+              "name": "conductivity",
+              "quantity": {
+                "schema_version": "1.1",
+                "value": 1.0,
+                "units": "S/m",
+                "basis": "not_applicable"
+              },
+              "evidence": "assumed",
+              "applicability": "target_conditions",
+              "source": {
+                "schema_version": "1.1",
+                "source_id": "closed-synthetic-formulation",
+                "locator": "electrochem/presolver/formulation_intelligence/examples.py",
+                "method": "Constructed compatibility assertions for the closed synthetic fixture",
+                "version": "1",
+                "date": null,
+                "conditions": {}
+              },
+              "uncertainty": {
+                "schema_version": "1.1",
+                "kind": "unknown",
+                "lower": null,
+                "upper": null,
+                "correlation_group": null
+              },
+              "assumptions": [],
+              "conflicts": [],
+              "limitations": [],
+              "categorical_value": null,
+              "configuration_path": null,
+              "origin": "unspecified",
+              "active": true,
+              "physical_rule": "any",
+              "expected_unit": null,
+              "dependencies": [],
+              "applicability_reason": "not assessed",
+              "chemical_id": null,
+              "dependency_roles": {},
+              "usage": "computational"
+            },
+            "quality": "hypothetical fixture",
+            "license": "repository-authored synthetic fixture",
+            "content_sha256": "f86d21ffe8714f7aa2516e19bbb7a602e31ed21a2062a82ae40c6e2aee8d0ef7",
+            "decision": "MATCHED",
+            "contradictory_conditions": []
+          }
+        ],
+        "property_screens": [],
+        "provider_version": "supplied-offline.v1",
+        "missing": [],
+        "unresolved_properties": [],
+        "conflicts": [],
+        "reasons": []
+      }
+    ],
+    "identity_options": {
+      "solvent": [
+        "pubchem:962",
+        "pubchem:1140",
+        "cas:71-23-8",
+        "cas:67-63-0"
+      ],
+      "cosolvent": [
+        "pubchem:962",
+        "pubchem:1140",
+        "cas:71-23-8",
+        "cas:67-63-0"
+      ],
+      "supporting salt": [
+        "pubchem:5234"
+      ]
+    },
+    "experimental_validity": "NOT_VALIDATED",
+    "predictive_authorized": false,
+    "numerical_verification": "NOT_ESTABLISHED",
+    "solver_execution": "NOT_STARTED",
+    "manifest_sha256": "b3c4caa72bec3d6b003f1b55fdabb1cac221eb6aefceeae3fa360ee6c6165dbc"
+  },
+  "selection": {
+    "snapshot_json": "{\"assumed_consent\":true,\"candidate_id\":\"closed-synthetic\",\"consent\":true,\"report\":{\"candidates\":[{\"candidate_id\":\"closed-synthetic\",\"conflicts\":[],\"constituents\":[{\"confirmation\":\"user_confirmed\",\"input\":{\"additional_roles\":[],\"amount\":{\"basis\":\"total\",\"schema_version\":\"1.1\",\"units\":\"m3\",\"value\":1.0},\"chemical_id\":\"pubchem:962\",\"confirmed\":true,\"density\":null,\"query\":\"Water\",\"role\":\"solvent\",\"schema_version\":\"1.1\"},\"matches\":[{\"aliases\":[],\"atoms\":[[\"H\",2],[\"O\",1]],\"canonical_id\":\"pubchem:962\",\"cas\":\"7732-18-5\",\"charge\":0,\"confirmation\":\"registry_confirmed\",\"formula\":\"H2O\",\"inchikey\":null,\"locator\":\"https://pubchem.ncbi.nlm.nih.gov/compound/962\",\"name\":\"Water\",\"roles\":[\"solvent\",\"cosolvent\"]}],\"status\":\"EXACT_MATCH\"},{\"confirmation\":\"user_confirmed\",\"input\":{\"additional_roles\":[],\"amount\":{\"basis\":\"environment_volume\",\"schema_version\":\"1.1\",\"units\":\"mol/m3\",\"value\":1e-12},\"chemical_id\":\"synthetic_sphere_ox\",\"confirmed\":true,\"density\":null,\"query\":\"Synthetic oxidized sphere\",\"role\":\"electroactive species\",\"schema_version\":\"1.1\"},\"matches\":[{\"aliases\":[],\"atoms\":[[\"X\",1]],\"canonical_id\":\"synthetic_sphere_ox\",\"cas\":null,\"charge\":1,\"confirmation\":\"registry_confirmed\",\"formula\":\"X\",\"inchikey\":null,\"locator\":\"electrochem/orchestration/reference_cv_authorization.py\",\"name\":\"Synthetic oxidized sphere\",\"roles\":[\"electroactive species\"]}],\"status\":\"EXACT_MATCH\"}],\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"evidence\":[{\"content_sha256\":\"02057f21bf234de6395dedd387485f16c13fd3a698708a6db4b675a9fda66a24\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"miscibility\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"06e0a5c94bf9f0da5647ef18e0d48a0c6b12841f71bde8eb45185adaee2f6f13\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"electrode_stability\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"1005172501bb9570d08e3063f0a6e4c737c70134f6ebd922b1406c7cc390e9ce\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"kinetics\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"m/s\",\"value\":1e-07},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"2d83e928c5101748f87c5456cac4f5bb1eafe769a0ee05817248a63b65954130\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"supporting_electrolyte\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"4253fa93f021bda4900574b66ede8481bfa063d176659812603edfe5378ab0d0\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"window_lower\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":-0.1},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"510345e5aada0b064126ede7e143f8804b9cfe4a04a0090e4aedd67e9249650e\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":\"synthetic_sphere_red\",\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"reduced_diffusivity\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"m2/s\",\"value\":2.197371130248822e-13},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"5b8925d4c0b35d5890b887565ff6fe3e68f783d6ce0f2e6201106e40084d8d8f\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"reaction_compatibility\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"6c973fd25924a89d6fc931172d5a2cce4d8c5a27e51fcbd3a31e3f750d6ce496\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"safety_review\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"871601f68399413e9e134dc0f009907abd4ee37d3de26a1fe9174efa1d9cd3dc\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":\"synthetic_sphere_ox\",\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"estimated\",\"expected_unit\":null,\"limitations\":[\"hypothetical continuum sphere only; model discrepancy unknown\"],\"name\":\"oxidized_diffusivity\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"m2/s\",\"value\":2.197371130248822e-13},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"ideal reference drag mobility\",\"method\":\"Stokes-Einstein\",\"schema_version\":\"1.1\",\"source_id\":\"stokes-einstein.ideal-reference.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"interval\",\"lower\":1.8099558345575696e-13,\"schema_version\":\"1.1\",\"upper\":2.721846544053068e-13},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"9adc6b903a8adad2e651a840aee06309c44038b77cf18ccb13c201f87a2cc0ca\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"homogeneous_liquid\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"phase_assessment\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"c7bbb80ca19584e5353259fee8b079870359a274a81c64d13c29c878ea7b3dae\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"formal_potential\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":0.0},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"d4dd7abbc8e4ec17887b2f0d14a911043879e912dfde303803dc5bf0b40aa8ae\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"viscosity\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"Pa s\",\"value\":0.001},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"e1532f51d5c68e9ce9224a03ccb6fb594c25d776dc84d50832b257ae4cb0c0bc\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"transfer_coefficient\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"1\",\"value\":0.5},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"e524576f2f51fbb28f17f034eb97919fad35ade1fd772ed0cfcac7e1763efa07\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"solubility\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"f524cd7297eddeec5462bb50c2c8262213f37845869b8ee3ba85421f50fef011\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"window_upper\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":0.1},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"content_sha256\":\"f86d21ffe8714f7aa2516e19bbb7a602e31ed21a2062a82ae40c6e2aee8d0ef7\",\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"contradictory_conditions\":[],\"decision\":\"MATCHED\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"conductivity\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"S/m\",\"value\":1.0},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"}],\"missing\":[],\"parameter_bundle\":{\"parameters\":[{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"conductivity\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"S/m\",\"value\":1.0},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"electrode_stability\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"formal_potential\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":0.0},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"kinetics\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"m/s\",\"value\":1e-07},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"miscibility\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":\"synthetic_sphere_ox\",\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"estimated\",\"expected_unit\":null,\"limitations\":[\"hypothetical continuum sphere only; model discrepancy unknown\"],\"name\":\"oxidized_diffusivity\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"m2/s\",\"value\":2.197371130248822e-13},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"ideal reference drag mobility\",\"method\":\"Stokes-Einstein\",\"schema_version\":\"1.1\",\"source_id\":\"stokes-einstein.ideal-reference.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"interval\",\"lower\":1.8099558345575696e-13,\"schema_version\":\"1.1\",\"upper\":2.721846544053068e-13},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"homogeneous_liquid\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"phase_assessment\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"reaction_compatibility\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":\"synthetic_sphere_red\",\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"reduced_diffusivity\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"m2/s\",\"value\":2.197371130248822e-13},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"safety_review\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"solubility\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"supporting_electrolyte\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"transfer_coefficient\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"1\",\"value\":0.5},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"viscosity\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"Pa s\",\"value\":0.001},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"window_lower\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":-0.1},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"window_upper\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":0.1},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"}],\"schema_version\":\"1.1\"},\"property_screens\":[],\"provider_version\":\"supplied-offline.v1\",\"ranking_vector\":[{\"applicability\":\"target_conditions\",\"bounds\":null,\"evidence_class\":\"assumed\",\"name\":\"conductivity\",\"normalized_score\":1.0,\"preference\":\"higher\",\"scale\":1.0,\"scored_value\":1.0,\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"units\":\"S/m\",\"value\":1.0,\"weight\":0.5},{\"applicability\":\"target_conditions\",\"bounds\":null,\"evidence_class\":\"assumed\",\"name\":\"viscosity\",\"normalized_score\":0.9,\"preference\":\"lower\",\"scale\":0.01,\"scored_value\":0.001,\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"units\":\"Pa s\",\"value\":0.001,\"weight\":0.5}],\"reasons\":[],\"score\":0.95,\"status\":\"READY_FOR_REVIEW\",\"unresolved_properties\":[]}],\"experimental_validity\":\"NOT_VALIDATED\",\"identity_options\":{\"cosolvent\":[\"pubchem:962\",\"pubchem:1140\",\"cas:71-23-8\",\"cas:67-63-0\"],\"solvent\":[\"pubchem:962\",\"pubchem:1140\",\"cas:71-23-8\",\"cas:67-63-0\"],\"supporting salt\":[\"pubchem:5234\"]},\"manifest_sha256\":\"b3c4caa72bec3d6b003f1b55fdabb1cac221eb6aefceeae3fa360ee6c6165dbc\",\"numerical_verification\":\"NOT_ESTABLISHED\",\"predictive_authorized\":false,\"ranking_policy\":{\"conductivity\":{\"preference\":\"higher\",\"scale\":1.0,\"units\":\"S/m\",\"weight\":0.5},\"version\":\"dilute-planar-ranking.v1\",\"viscosity\":{\"preference\":\"lower\",\"scale\":0.01,\"units\":\"Pa s\",\"weight\":0.5}},\"registry_sha256\":\"a37e1040d33d97e7606933b9f0eedc1f84cf425f31d5ad39b07e776fb1aa6153\",\"registry_version\":\"formulation-identities.v1\",\"request\":{\"candidates\":[{\"candidate_id\":\"closed-synthetic\",\"domain\":\"homogeneous_liquid\",\"evidence\":[{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"solubility\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"miscibility\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"reaction_compatibility\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"electrode_stability\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"safety_review\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"compatible\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"supporting_electrolyte\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":\"homogeneous_liquid\",\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"phase_assessment\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":null,\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"conductivity\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"S/m\",\"value\":1.0},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"viscosity\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"Pa s\",\"value\":0.001},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"window_lower\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":-0.1},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"window_upper\",\"origin\":\"unspecified\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":0.1},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"formal_potential\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":0.0},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"kinetics\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"m/s\",\"value\":1e-07},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":null,\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"transfer_coefficient\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"1\",\"value\":0.5},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":\"synthetic_sphere_ox\",\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"estimated\",\"expected_unit\":null,\"limitations\":[\"hypothetical continuum sphere only; model discrepancy unknown\"],\"name\":\"oxidized_diffusivity\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"m2/s\",\"value\":2.197371130248822e-13},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"ideal reference drag mobility\",\"method\":\"Stokes-Einstein\",\"schema_version\":\"1.1\",\"source_id\":\"stokes-einstein.ideal-reference.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"interval\",\"lower\":1.8099558345575696e-13,\"schema_version\":\"1.1\",\"upper\":2.721846544053068e-13},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"},{\"context_sha256\":\"fe7662b00e3e8cb1e84bafc5112a99718e75043507625f86af5c868087fb9fd1\",\"license\":\"repository-authored synthetic fixture\",\"property\":{\"active\":true,\"applicability\":\"target_conditions\",\"applicability_reason\":\"not assessed\",\"assumptions\":[],\"categorical_value\":null,\"chemical_id\":\"synthetic_sphere_red\",\"configuration_path\":null,\"conflicts\":[],\"dependencies\":[],\"dependency_roles\":{},\"evidence\":\"assumed\",\"expected_unit\":null,\"limitations\":[],\"name\":\"reduced_diffusivity\",\"origin\":\"supplied\",\"physical_rule\":\"any\",\"quantity\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"m2/s\",\"value\":2.197371130248822e-13},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{\"formulation\":\"ideal-synthetic-cv.v1\",\"phase\":\"bulk\",\"temperature_K\":300.0},\"date\":null,\"locator\":\"fixed hypothetical benchmark\",\"method\":\"declared ideal assumptions\",\"schema_version\":\"1.1\",\"source_id\":\"ideal-synthetic-cv.v1\",\"version\":\"1\"},\"uncertainty\":{\"correlation_group\":null,\"kind\":\"unknown\",\"lower\":null,\"schema_version\":\"1.1\",\"upper\":null},\"usage\":\"computational\"},\"quality\":\"hypothetical fixture\",\"schema_version\":\"1.1\"}],\"ingredients\":[{\"additional_roles\":[],\"amount\":{\"basis\":\"total\",\"schema_version\":\"1.1\",\"units\":\"m3\",\"value\":1.0},\"chemical_id\":\"pubchem:962\",\"confirmed\":true,\"density\":null,\"query\":\"Water\",\"role\":\"solvent\",\"schema_version\":\"1.1\"},{\"additional_roles\":[],\"amount\":{\"basis\":\"environment_volume\",\"schema_version\":\"1.1\",\"units\":\"mol/m3\",\"value\":1e-12},\"chemical_id\":\"synthetic_sphere_ox\",\"confirmed\":true,\"density\":null,\"query\":\"Synthetic oxidized sphere\",\"role\":\"electroactive species\",\"schema_version\":\"1.1\"}],\"ions\":[],\"phase\":{\"assumptions\":[],\"electrode_environment\":\"bulk\",\"macroscopic_phase_count\":1,\"morphology\":\"unknown\",\"observed_phase_fractions\":{},\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"transport_environment_fractions\":{\"bulk\":1.0}},\"preparation\":\"Declared hypothetical benchmark\",\"redox_loading\":{\"basis\":\"environment_volume\",\"schema_version\":\"1.1\",\"units\":\"mol/m3\",\"value\":1e-12},\"schema_version\":\"1.1\",\"screens\":[],\"temperature\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"K\",\"value\":300.0}}],\"experiment\":{\"compensation\":null,\"counter_configuration\":null,\"cycles\":1,\"electrode_material\":\"hypothetical\",\"end\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":0.1},\"geometry\":\"planar_disk\",\"geometry_inputs\":{},\"initial_reduced_fraction\":null,\"reference_electrode\":\"hypothetical\",\"scan_rate\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V/s\",\"value\":0.001},\"schema_version\":\"1.1\",\"start\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":0.1},\"surface_treatment\":null,\"vertex\":{\"basis\":\"not_applicable\",\"schema_version\":\"1.1\",\"units\":\"V\",\"value\":-0.1}},\"forbidden_chemical_ids\":[],\"objective\":\"Replay the closed hypothetical CV benchmark\",\"observations\":[],\"policy\":{\"allow_exploratory\":true,\"failure_policy\":\"fail_closed\",\"required_evidence\":[],\"schema_version\":\"1.1\",\"uncertainty_mode\":\"none\",\"verification_requested\":true},\"reaction\":{\"activity_convention\":\"concentration_formal\",\"confirmed\":true,\"electrons\":1,\"phase_applicability\":\"bulk\",\"reaction_id\":\"hypothetical_pair\",\"reference_electrode\":\"hypothetical\",\"schema_version\":\"1.1\",\"source\":{\"conditions\":{},\"date\":null,\"locator\":\"electrochem/presolver/formulation_intelligence/examples.py\",\"method\":\"Constructed compatibility assertions for the closed synthetic fixture\",\"schema_version\":\"1.1\",\"source_id\":\"closed-synthetic-formulation\",\"version\":\"1\"},\"standard_state\":\"concentration\",\"terms\":[{\"atoms\":{\"X\":1},\"charge\":1,\"coefficient\":-1,\"schema_version\":\"1.1\",\"species_id\":\"synthetic_sphere_ox\"},{\"atoms\":{\"X\":1},\"charge\":0,\"coefficient\":1,\"schema_version\":\"1.1\",\"species_id\":\"synthetic_sphere_red\"}]},\"schema_version\":\"1.1\",\"version\":\"formulation-intelligence.v1\"},\"solver_execution\":\"NOT_STARTED\",\"version\":\"formulation-intelligence.v1\"},\"version\":\"formulation-intelligence.v1\"}",
+    "sha256": "68e51d255b030c7dfb39d0b54a957c75dd2372420d3bd3332ded7eed4e7aeeb5"
+  },
+  "handoff": {
+    "version": "formulation-intelligence.v1",
+    "status": "EXPLORATORY_READY",
+    "selection_sha256": "68e51d255b030c7dfb39d0b54a957c75dd2372420d3bd3332ded7eed4e7aeeb5",
+    "route": "cv.single_pair.1",
+    "raw": "{\"area\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"A\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"m2\", \"value\": 1e-06}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"assumptions\": [\"closed_outer_boundary\", \"concentration_formal_potential\", \"constant_diffusivity\", \"homogeneous_liquid\", \"no_side_reactions\", \"planar_1d\", \"supporting_electrolyte_no_migration\", \"zero_resistance_and_capacitance\"], \"cycles\": 1, \"end\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"end\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"V\", \"value\": 0.1}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"grid_points\": 100, \"length\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"L\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"m\", \"value\": 0.0001}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"model_version\": \"cv.single_pair.1\", \"reaction\": {\"activity_convention\": \"concentration_formal\", \"electrons\": 1, \"kinetic_model\": \"concentration_bv\", \"potential\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"E0\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"V\", \"value\": 0.0}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"potential_kind\": \"formal\", \"rate_constant\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"k0\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"m/s\", \"value\": 1e-07}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"reaction_id\": \"hypothetical_pair\", \"reference_electrode\": \"hypothetical\", \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"stoichiometry\": {\"synthetic_sphere_ox\": -1, \"synthetic_sphere_red\": 1}, \"transfer_coefficient\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"alpha\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"1\", \"value\": 0.5}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}}, \"scan_rate\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"scan\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"V/s\", \"value\": 0.001}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"schema_version\": \"1.1\", \"species\": [{\"atoms\": null, \"charge\": 1, \"diffusivity\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": \"synthetic_sphere_ox\", \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"estimated\", \"expected_unit\": null, \"limitations\": [\"hypothetical continuum sphere only; model discrepancy unknown\"], \"name\": \"D_ox\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"m2/s\", \"value\": 2.197371130248822e-13}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"ideal reference drag mobility\", \"method\": \"Stokes-Einstein\", \"schema_version\": \"1.1\", \"source_id\": \"stokes-einstein.ideal-reference.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"interval\", \"lower\": 1.8099558345575696e-13, \"schema_version\": \"1.1\", \"upper\": 2.721846544053068e-13}, \"usage\": \"computational\"}, \"identity_source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"identity_state\": \"user_confirmed\", \"initial_concentration\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": \"synthetic_sphere_ox\", \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"c_ox\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"environment_volume\", \"schema_version\": \"1.1\", \"units\": \"mol/m3\", \"value\": 1e-12}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"phase\": \"bulk\", \"schema_version\": \"1.1\", \"species_id\": \"synthetic_sphere_ox\"}, {\"atoms\": null, \"charge\": 0, \"diffusivity\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": \"synthetic_sphere_red\", \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"D_red\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"m2/s\", \"value\": 2.197371130248822e-13}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"identity_source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"identity_state\": \"user_confirmed\", \"initial_concentration\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": \"synthetic_sphere_red\", \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"c_red\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"environment_volume\", \"schema_version\": \"1.1\", \"units\": \"mol/m3\", \"value\": 0.0}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"phase\": \"bulk\", \"schema_version\": \"1.1\", \"species_id\": \"synthetic_sphere_red\"}], \"start\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"start\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"V\", \"value\": 0.1}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"temperature\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"T\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"K\", \"value\": 300.0}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"time_step\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"dt\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"s\", \"value\": 0.1}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}, \"vertex\": {\"active\": true, \"applicability\": \"target_conditions\", \"applicability_reason\": \"not assessed\", \"assumptions\": [], \"categorical_value\": null, \"chemical_id\": null, \"configuration_path\": null, \"conflicts\": [], \"dependencies\": [], \"dependency_roles\": {}, \"evidence\": \"assumed\", \"expected_unit\": null, \"limitations\": [], \"name\": \"vertex\", \"origin\": \"supplied\", \"physical_rule\": \"any\", \"quantity\": {\"basis\": \"not_applicable\", \"schema_version\": \"1.1\", \"units\": \"V\", \"value\": -0.1}, \"schema_version\": \"1.1\", \"source\": {\"conditions\": {\"formulation\": \"ideal-synthetic-cv.v1\", \"phase\": \"bulk\", \"temperature_K\": 300.0}, \"date\": null, \"locator\": \"fixed hypothetical benchmark\", \"method\": \"declared ideal assumptions\", \"schema_version\": \"1.1\", \"source_id\": \"ideal-synthetic-cv.v1\", \"version\": \"1\"}, \"uncertainty\": {\"correlation_group\": null, \"kind\": \"unknown\", \"lower\": null, \"schema_version\": \"1.1\", \"upper\": null}, \"usage\": \"computational\"}}",
+    "expected_sha256": "7a1ffd737377301cb4c1b7c5c9886476a5dc19e03a6afc290a45cad35a9e54b5",
+    "exploratory_consent": true,
+    "assumed_consent": true,
+    "experimental_validity": "NOT_VALIDATED",
+    "predictive_authorized": false,
+    "solver_execution": "NOT_STARTED",
+    "numerical_verification": "NOT_ESTABLISHED"
+  },
+  "bundle_sha256": "fce94f2c929fae00864a0760db403b4b7c66b5c95fda932cf5d7779c99fba795"
+}

@@ -5,6 +5,7 @@ import streamlit as st
 import httpx
 from electrochem.frontend_client import Backend
 from electrochem.guided_input import fields, edit, review_key, eligible, evidence_rows
+from electrochem.workbench.formulation import panel as formulation_panel
 
 beta = os.environ.get('PHYSIMESH_BETA_WORKBENCH') == '1'
 
@@ -21,6 +22,7 @@ if beta:
     from electrochem.beta.workbench import project_panel, uncertainty_panel, result_panels
     st.caption('Electrochemical Beta 0.1 · Internal release candidate')
 st.caption('Scientific decisions and numerical calculations are performed by the authenticated backend.')
+formulation_panel(st)
 try:
     with Backend(os.environ.get('PHYSIMESH_API_TOKEN',''),int(os.environ.get('PHYSIMESH_API_PORT','8000'))) as api:
         st.caption(api.status()['scope'])

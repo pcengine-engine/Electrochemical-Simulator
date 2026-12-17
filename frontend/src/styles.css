@@ -13,3 +13,9 @@ body{margin:0;min-width:340px}button,input,select,textarea{font:inherit}button,.
 
 .milestones{list-style:disc;margin:10px 0 12px 18px;color:#9ab3c0;font-size:12px;line-height:1.65}.milestones li::marker{color:var(--accent)}
 .guided-group{margin-top:16px;padding:10px 12px;border:1px solid var(--border);border-radius:6px}.guided-group legend{font-weight:650;font-size:13px;padding:0 5px;color:#c6dce6}.field-error{color:#f6adb5;font-size:12px}.guided-preview{margin-top:16px}.guided-preview h3{font-weight:650}.advanced-entry{margin:15px 0}.color-ramp{display:inline-block;width:95px;height:8px;border-radius:3px}
+
+.formulation-table{overflow-x:auto}
+.formulation-table table{border-collapse:collapse;width:100%;text-align:left;font-size:13px}
+.formulation-table th,.formulation-table td{padding:8px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+.formulation-table thead th{color:var(--muted);font-weight:600}
+.formulation-review .stack{gap:10px}
