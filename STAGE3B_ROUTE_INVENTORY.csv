@@ -1,0 +1,1383 @@
+route,boundary,resistance,background,partition,path,classification,usage,origin,value,dependencies
+legacy,cell_center,manual,False,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+legacy,cell_center,manual,False,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+legacy,cell_center,manual,False,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+legacy,cell_center,manual,False,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+legacy,cell_center,manual,False,direct,/electrolyte/redox_accessible_fraction,physical,computational,supplied,1.0,{}
+legacy,cell_center,manual,False,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+legacy,cell_center,manual,False,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,computational,defaulted,0.0,{}
+legacy,cell_center,manual,False,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,computational,defaulted,0.0,{}
+legacy,cell_center,manual,False,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.0,{}
+legacy,cell_center,manual,False,direct,/electrolyte/background/cathodic_onset_V,physical,inactive,supplied,-1.8,{}
+legacy,cell_center,manual,False,direct,/electrolyte/background/cathodic_slope_V,physical,validation_only,supplied,0.1,{}
+legacy,cell_center,manual,False,direct,/electrolyte/conductivity_S_m,physical,validation_only,supplied,1.0,{}
+legacy,cell_center,manual,False,direct,/electrolyte/conductivity_model/mode,physical,inactive,defaulted,measured,{}
+legacy,cell_center,manual,False,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,manual,False,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,manual,False,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,manual,False,direct,/effective/conductivity,physical,validation_only,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+legacy,cell_center,manual,False,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+legacy,cell_center,manual,False,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+legacy,cell_center,manual,False,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+legacy,cell_center,manual,False,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+legacy,cell_center,manual,False,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+legacy,cell_center,manual,False,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+legacy,cell_center,manual,False,direct,/electrode/double_layer_capacitance_F_m2,physical,validation_only,supplied,0.0,{}
+legacy,cell_center,manual,False,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+legacy,cell_center,manual,False,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+legacy,cell_center,manual,False,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+legacy,cell_center,manual,False,direct,/cell/electrode_spacing_mm,physical,validation_only,supplied,3.0,{}
+legacy,cell_center,manual,False,direct,/cell/resistance_geometry_factor,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,manual,False,direct,/cell/resistance_mode,physical,computational,supplied,manual,{}
+legacy,cell_center,manual,False,direct,/cell/uncompensated_resistance_ohm,physical,computational,supplied,0.0,{}
+legacy,cell_center,manual,False,direct,/effective/resistance,physical,computational,effective,0.0,{'/cell/uncompensated_resistance_ohm': 'computational'}
+legacy,cell_center,manual,False,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+legacy,cell_center,manual,False,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+legacy,cell_center,manual,False,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+legacy,cell_center,manual,False,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+legacy,cell_center,manual,False,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+legacy,cell_center,manual,False,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+legacy,cell_center,manual,False,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+legacy,cell_center,manual,False,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+legacy,cell_center,manual,False,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+legacy,cell_center,manual,False,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+legacy,cell_center,manual,False,direct,/redox/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+legacy,cell_center,manual,False,direct,/redox/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+legacy,cell_center,manual,False,direct,/transport/mode,physical,computational,supplied,legacy,{}
+legacy,cell_center,manual,False,direct,/transport/reference_environment,physical,inactive,supplied,bulk,{}
+legacy,cell_center,manual,False,direct,/transport/electrode_environment,physical,inactive,supplied,bulk,{}
+legacy,cell_center,manual,False,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+legacy,cell_center,manual,False,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+legacy,cell_center,manual,False,direct,/numerics/mesh_kind,numerical,validation_only,defaulted,uniform,{}
+legacy,cell_center,manual,False,direct,/numerics/electrode_boundary,numerical,validation_only,supplied,cell_center,{}
+legacy,cell_center,manual,False,direct,/numerics/potential_root_tolerance_V,numerical,validation_only,supplied,1e-13,{}
+legacy,cell_center,manual,False,direct,/numerics/potential_root_rtol,numerical,validation_only,defaulted,8.881784197001252e-16,{}
+legacy,cell_center,manual,False,direct,/numerics/positivity_tolerance_mol_m3,numerical,inactive,defaulted,,{}
+legacy,cell_center,manual,False,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+legacy,cell_center,manual,False,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+legacy,cell_center,manual,False,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+legacy,cell_center,manual,False,direct,/transport/environments/0/name,physical,inactive,supplied,bulk,{}
+legacy,cell_center,manual,False,direct,/transport/environments/0/fraction,physical,inactive,supplied,1.0,{}
+legacy,cell_center,manual,False,direct,/transport/environments/0/partition_oxidized,physical,inactive,supplied,1.0,{}
+legacy,cell_center,manual,False,direct,/transport/environments/0/partition_reduced,physical,inactive,supplied,1.0,{}
+legacy,cell_center,manual,False,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,inactive,supplied,1e-09,{}
+legacy,cell_center,manual,False,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,inactive,supplied,1e-09,{}
+legacy,cell_center,manual,False,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+legacy,cell_center,manual,False,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+legacy,cell_center,manual,True,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+legacy,cell_center,manual,True,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+legacy,cell_center,manual,True,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+legacy,cell_center,manual,True,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+legacy,cell_center,manual,True,direct,/electrolyte/redox_accessible_fraction,physical,computational,supplied,1.0,{}
+legacy,cell_center,manual,True,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+legacy,cell_center,manual,True,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,computational,defaulted,0.0,{}
+legacy,cell_center,manual,True,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,computational,defaulted,0.0,{}
+legacy,cell_center,manual,True,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.001,{}
+legacy,cell_center,manual,True,direct,/electrolyte/background/cathodic_onset_V,physical,computational,supplied,-1.8,{}
+legacy,cell_center,manual,True,direct,/electrolyte/background/cathodic_slope_V,physical,computational,supplied,0.1,{}
+legacy,cell_center,manual,True,direct,/effective/background_slope,physical,computational,effective,0.1,{'/electrolyte/background/cathodic_slope_V': 'computational'}
+legacy,cell_center,manual,True,direct,/electrolyte/conductivity_S_m,physical,validation_only,supplied,1.0,{}
+legacy,cell_center,manual,True,direct,/electrolyte/conductivity_model/mode,physical,inactive,defaulted,measured,{}
+legacy,cell_center,manual,True,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,manual,True,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,manual,True,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,manual,True,direct,/effective/conductivity,physical,validation_only,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+legacy,cell_center,manual,True,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+legacy,cell_center,manual,True,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+legacy,cell_center,manual,True,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+legacy,cell_center,manual,True,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+legacy,cell_center,manual,True,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+legacy,cell_center,manual,True,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+legacy,cell_center,manual,True,direct,/electrode/double_layer_capacitance_F_m2,physical,validation_only,supplied,0.0,{}
+legacy,cell_center,manual,True,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+legacy,cell_center,manual,True,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+legacy,cell_center,manual,True,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+legacy,cell_center,manual,True,direct,/cell/electrode_spacing_mm,physical,validation_only,supplied,3.0,{}
+legacy,cell_center,manual,True,direct,/cell/resistance_geometry_factor,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,manual,True,direct,/cell/resistance_mode,physical,computational,supplied,manual,{}
+legacy,cell_center,manual,True,direct,/cell/uncompensated_resistance_ohm,physical,computational,supplied,0.0,{}
+legacy,cell_center,manual,True,direct,/effective/resistance,physical,computational,effective,0.0,{'/cell/uncompensated_resistance_ohm': 'computational'}
+legacy,cell_center,manual,True,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+legacy,cell_center,manual,True,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+legacy,cell_center,manual,True,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+legacy,cell_center,manual,True,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+legacy,cell_center,manual,True,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+legacy,cell_center,manual,True,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+legacy,cell_center,manual,True,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+legacy,cell_center,manual,True,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+legacy,cell_center,manual,True,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+legacy,cell_center,manual,True,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+legacy,cell_center,manual,True,direct,/redox/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+legacy,cell_center,manual,True,direct,/redox/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+legacy,cell_center,manual,True,direct,/transport/mode,physical,computational,supplied,legacy,{}
+legacy,cell_center,manual,True,direct,/transport/reference_environment,physical,inactive,supplied,bulk,{}
+legacy,cell_center,manual,True,direct,/transport/electrode_environment,physical,inactive,supplied,bulk,{}
+legacy,cell_center,manual,True,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+legacy,cell_center,manual,True,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+legacy,cell_center,manual,True,direct,/numerics/mesh_kind,numerical,validation_only,defaulted,uniform,{}
+legacy,cell_center,manual,True,direct,/numerics/electrode_boundary,numerical,validation_only,supplied,cell_center,{}
+legacy,cell_center,manual,True,direct,/numerics/potential_root_tolerance_V,numerical,validation_only,supplied,1e-13,{}
+legacy,cell_center,manual,True,direct,/numerics/potential_root_rtol,numerical,validation_only,defaulted,8.881784197001252e-16,{}
+legacy,cell_center,manual,True,direct,/numerics/positivity_tolerance_mol_m3,numerical,inactive,defaulted,,{}
+legacy,cell_center,manual,True,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+legacy,cell_center,manual,True,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+legacy,cell_center,manual,True,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+legacy,cell_center,manual,True,direct,/transport/environments/0/name,physical,inactive,supplied,bulk,{}
+legacy,cell_center,manual,True,direct,/transport/environments/0/fraction,physical,inactive,supplied,1.0,{}
+legacy,cell_center,manual,True,direct,/transport/environments/0/partition_oxidized,physical,inactive,supplied,1.0,{}
+legacy,cell_center,manual,True,direct,/transport/environments/0/partition_reduced,physical,inactive,supplied,1.0,{}
+legacy,cell_center,manual,True,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,inactive,supplied,1e-09,{}
+legacy,cell_center,manual,True,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,inactive,supplied,1e-09,{}
+legacy,cell_center,manual,True,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+legacy,cell_center,manual,True,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+legacy,cell_center,conductivity,False,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+legacy,cell_center,conductivity,False,direct,/electrolyte/redox_accessible_fraction,physical,computational,supplied,1.0,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,computational,defaulted,0.0,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,computational,defaulted,0.0,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.0,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/background/cathodic_onset_V,physical,inactive,supplied,-1.8,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/background/cathodic_slope_V,physical,validation_only,supplied,0.1,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/conductivity_S_m,physical,computational,supplied,1.0,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/conductivity_model/mode,physical,computational,defaulted,measured,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,conductivity,False,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,conductivity,False,direct,/effective/conductivity,physical,computational,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+legacy,cell_center,conductivity,False,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+legacy,cell_center,conductivity,False,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+legacy,cell_center,conductivity,False,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+legacy,cell_center,conductivity,False,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+legacy,cell_center,conductivity,False,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+legacy,cell_center,conductivity,False,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+legacy,cell_center,conductivity,False,direct,/electrode/double_layer_capacitance_F_m2,physical,validation_only,supplied,0.0,{}
+legacy,cell_center,conductivity,False,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+legacy,cell_center,conductivity,False,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+legacy,cell_center,conductivity,False,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+legacy,cell_center,conductivity,False,direct,/cell/electrode_spacing_mm,physical,computational,supplied,3.0,{}
+legacy,cell_center,conductivity,False,direct,/cell/resistance_geometry_factor,physical,computational,defaulted,1.0,{}
+legacy,cell_center,conductivity,False,direct,/cell/resistance_mode,physical,computational,supplied,conductivity,{}
+legacy,cell_center,conductivity,False,direct,/cell/uncompensated_resistance_ohm,physical,validation_only,supplied,0.0,{}
+legacy,cell_center,conductivity,False,direct,/effective/resistance,physical,computational,effective,424.4131815783876,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}"
+legacy,cell_center,conductivity,False,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+legacy,cell_center,conductivity,False,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+legacy,cell_center,conductivity,False,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+legacy,cell_center,conductivity,False,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+legacy,cell_center,conductivity,False,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+legacy,cell_center,conductivity,False,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+legacy,cell_center,conductivity,False,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+legacy,cell_center,conductivity,False,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+legacy,cell_center,conductivity,False,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+legacy,cell_center,conductivity,False,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+legacy,cell_center,conductivity,False,direct,/redox/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+legacy,cell_center,conductivity,False,direct,/redox/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+legacy,cell_center,conductivity,False,direct,/transport/mode,physical,computational,supplied,legacy,{}
+legacy,cell_center,conductivity,False,direct,/transport/reference_environment,physical,inactive,supplied,bulk,{}
+legacy,cell_center,conductivity,False,direct,/transport/electrode_environment,physical,inactive,supplied,bulk,{}
+legacy,cell_center,conductivity,False,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+legacy,cell_center,conductivity,False,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+legacy,cell_center,conductivity,False,direct,/numerics/mesh_kind,numerical,validation_only,defaulted,uniform,{}
+legacy,cell_center,conductivity,False,direct,/numerics/electrode_boundary,numerical,validation_only,supplied,cell_center,{}
+legacy,cell_center,conductivity,False,direct,/numerics/potential_root_tolerance_V,numerical,validation_only,supplied,1e-13,{}
+legacy,cell_center,conductivity,False,direct,/numerics/potential_root_rtol,numerical,validation_only,defaulted,8.881784197001252e-16,{}
+legacy,cell_center,conductivity,False,direct,/numerics/positivity_tolerance_mol_m3,numerical,inactive,defaulted,,{}
+legacy,cell_center,conductivity,False,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+legacy,cell_center,conductivity,False,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+legacy,cell_center,conductivity,False,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+legacy,cell_center,conductivity,False,direct,/transport/environments/0/name,physical,inactive,supplied,bulk,{}
+legacy,cell_center,conductivity,False,direct,/transport/environments/0/fraction,physical,inactive,supplied,1.0,{}
+legacy,cell_center,conductivity,False,direct,/transport/environments/0/partition_oxidized,physical,inactive,supplied,1.0,{}
+legacy,cell_center,conductivity,False,direct,/transport/environments/0/partition_reduced,physical,inactive,supplied,1.0,{}
+legacy,cell_center,conductivity,False,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,inactive,supplied,1e-09,{}
+legacy,cell_center,conductivity,False,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,inactive,supplied,1e-09,{}
+legacy,cell_center,conductivity,False,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+legacy,cell_center,conductivity,False,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+legacy,cell_center,conductivity,True,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+legacy,cell_center,conductivity,True,direct,/electrolyte/redox_accessible_fraction,physical,computational,supplied,1.0,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,computational,defaulted,0.0,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,computational,defaulted,0.0,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.001,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/background/cathodic_onset_V,physical,computational,supplied,-1.8,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/background/cathodic_slope_V,physical,computational,supplied,0.1,{}
+legacy,cell_center,conductivity,True,direct,/effective/background_slope,physical,computational,effective,0.1,{'/electrolyte/background/cathodic_slope_V': 'computational'}
+legacy,cell_center,conductivity,True,direct,/electrolyte/conductivity_S_m,physical,computational,supplied,1.0,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/conductivity_model/mode,physical,computational,defaulted,measured,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,conductivity,True,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+legacy,cell_center,conductivity,True,direct,/effective/conductivity,physical,computational,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+legacy,cell_center,conductivity,True,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+legacy,cell_center,conductivity,True,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+legacy,cell_center,conductivity,True,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+legacy,cell_center,conductivity,True,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+legacy,cell_center,conductivity,True,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+legacy,cell_center,conductivity,True,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+legacy,cell_center,conductivity,True,direct,/electrode/double_layer_capacitance_F_m2,physical,validation_only,supplied,0.0,{}
+legacy,cell_center,conductivity,True,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+legacy,cell_center,conductivity,True,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+legacy,cell_center,conductivity,True,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+legacy,cell_center,conductivity,True,direct,/cell/electrode_spacing_mm,physical,computational,supplied,3.0,{}
+legacy,cell_center,conductivity,True,direct,/cell/resistance_geometry_factor,physical,computational,defaulted,1.0,{}
+legacy,cell_center,conductivity,True,direct,/cell/resistance_mode,physical,computational,supplied,conductivity,{}
+legacy,cell_center,conductivity,True,direct,/cell/uncompensated_resistance_ohm,physical,validation_only,supplied,0.0,{}
+legacy,cell_center,conductivity,True,direct,/effective/resistance,physical,computational,effective,424.4131815783876,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}"
+legacy,cell_center,conductivity,True,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+legacy,cell_center,conductivity,True,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+legacy,cell_center,conductivity,True,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+legacy,cell_center,conductivity,True,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+legacy,cell_center,conductivity,True,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+legacy,cell_center,conductivity,True,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+legacy,cell_center,conductivity,True,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+legacy,cell_center,conductivity,True,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+legacy,cell_center,conductivity,True,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+legacy,cell_center,conductivity,True,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+legacy,cell_center,conductivity,True,direct,/redox/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+legacy,cell_center,conductivity,True,direct,/redox/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+legacy,cell_center,conductivity,True,direct,/transport/mode,physical,computational,supplied,legacy,{}
+legacy,cell_center,conductivity,True,direct,/transport/reference_environment,physical,inactive,supplied,bulk,{}
+legacy,cell_center,conductivity,True,direct,/transport/electrode_environment,physical,inactive,supplied,bulk,{}
+legacy,cell_center,conductivity,True,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+legacy,cell_center,conductivity,True,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+legacy,cell_center,conductivity,True,direct,/numerics/mesh_kind,numerical,validation_only,defaulted,uniform,{}
+legacy,cell_center,conductivity,True,direct,/numerics/electrode_boundary,numerical,validation_only,supplied,cell_center,{}
+legacy,cell_center,conductivity,True,direct,/numerics/potential_root_tolerance_V,numerical,validation_only,supplied,1e-13,{}
+legacy,cell_center,conductivity,True,direct,/numerics/potential_root_rtol,numerical,validation_only,defaulted,8.881784197001252e-16,{}
+legacy,cell_center,conductivity,True,direct,/numerics/positivity_tolerance_mol_m3,numerical,inactive,defaulted,,{}
+legacy,cell_center,conductivity,True,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+legacy,cell_center,conductivity,True,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+legacy,cell_center,conductivity,True,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+legacy,cell_center,conductivity,True,direct,/transport/environments/0/name,physical,inactive,supplied,bulk,{}
+legacy,cell_center,conductivity,True,direct,/transport/environments/0/fraction,physical,inactive,supplied,1.0,{}
+legacy,cell_center,conductivity,True,direct,/transport/environments/0/partition_oxidized,physical,inactive,supplied,1.0,{}
+legacy,cell_center,conductivity,True,direct,/transport/environments/0/partition_reduced,physical,inactive,supplied,1.0,{}
+legacy,cell_center,conductivity,True,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,inactive,supplied,1e-09,{}
+legacy,cell_center,conductivity,True,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,inactive,supplied,1e-09,{}
+legacy,cell_center,conductivity,True,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+legacy,cell_center,conductivity,True,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,manual,False,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/background/cathodic_onset_V,physical,inactive,supplied,-1.8,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/background/cathodic_slope_V,physical,validation_only,supplied,0.1,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/conductivity_S_m,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/conductivity_model/mode,physical,inactive,defaulted,measured,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/effective/conductivity,physical,validation_only,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,cell_center,manual,False,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,cell_center,manual,False,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,cell_center,manual,False,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,cell_center,manual,False,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,cell_center,manual,False,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,cell_center,manual,False,direct,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,cell_center,manual,False,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,cell_center,manual,False,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,cell_center,manual,False,direct,/cell/electrode_spacing_mm,physical,validation_only,supplied,3.0,{}
+phase_resolved,cell_center,manual,False,direct,/cell/resistance_geometry_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/cell/resistance_mode,physical,computational,supplied,manual,{}
+phase_resolved,cell_center,manual,False,direct,/cell/uncompensated_resistance_ohm,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,direct,/effective/resistance,physical,computational,effective,0.0,{'/cell/uncompensated_resistance_ohm': 'computational'}
+phase_resolved,cell_center,manual,False,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,manual,False,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,cell_center,manual,False,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,manual,False,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,manual,False,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,cell_center,manual,False,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,cell_center,manual,False,direct,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,manual,False,direct,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,manual,False,direct,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,cell_center,manual,False,direct,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,False,direct,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,False,direct,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,False,direct,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,manual,False,direct,/transport/environments/0/partition_oxidized,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/configured': 'computational'}"
+phase_resolved,cell_center,manual,False,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,manual,False,direct,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,direct,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,cell_center,manual,False,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,cell_center,manual,False,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,cell_center,manual,False,direct,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,cell_center,manual,False,direct,/numerics/electrode_boundary,numerical,computational,supplied,cell_center,{}
+phase_resolved,cell_center,manual,False,direct,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,cell_center,manual,False,direct,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,cell_center,manual,False,direct,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,cell_center,manual,False,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,cell_center,manual,False,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,cell_center,manual,False,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,cell_center,manual,False,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,cell_center,manual,False,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/background/cathodic_onset_V,physical,inactive,supplied,-1.8,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/background/cathodic_slope_V,physical,validation_only,supplied,0.1,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/conductivity_S_m,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/conductivity_model/mode,physical,inactive,defaulted,measured,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/effective/conductivity,physical,validation_only,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cell/electrode_spacing_mm,physical,validation_only,supplied,3.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cell/resistance_geometry_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cell/resistance_mode,physical,computational,supplied,manual,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cell/uncompensated_resistance_ohm,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/effective/resistance,physical,computational,effective,0.0,{'/cell/uncompensated_resistance_ohm': 'computational'}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/mode,physical,computational,supplied,transfer_free_energy,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_g_standard_J_mol,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_reference,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_target,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/charge,physical,computational,defaulted,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_phi_V,physical,computational,defaulted,0.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/electrolyte/temperature_K': 'computational', '/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/charge': 'computational', 'environment/bulk/oxidized/partition/delta_g_standard_J_mol': 'computational', 'environment/bulk/oxidized/partition/delta_phi_V': 'computational', 'environment/bulk/oxidized/partition/gamma_reference': 'computational', 'environment/bulk/oxidized/partition/gamma_target': 'computational', 'environment/bulk/oxidized/partition/mode': 'contextual'}"
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,cell_center,manual,False,transfer_free_energy,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/numerics/electrode_boundary,numerical,computational,supplied,cell_center,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,cell_center,manual,False,transfer_free_energy,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,manual,True,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/background/cathodic_onset_V,physical,computational,supplied,-1.8,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/background/cathodic_slope_V,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,manual,True,direct,/effective/background_slope,physical,computational,effective,0.1,{'/electrolyte/background/cathodic_slope_V': 'computational'}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/conductivity_S_m,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/conductivity_model/mode,physical,inactive,defaulted,measured,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/effective/conductivity,physical,validation_only,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,cell_center,manual,True,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,cell_center,manual,True,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,cell_center,manual,True,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,cell_center,manual,True,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,cell_center,manual,True,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,cell_center,manual,True,direct,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,cell_center,manual,True,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,cell_center,manual,True,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,cell_center,manual,True,direct,/cell/electrode_spacing_mm,physical,validation_only,supplied,3.0,{}
+phase_resolved,cell_center,manual,True,direct,/cell/resistance_geometry_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/cell/resistance_mode,physical,computational,supplied,manual,{}
+phase_resolved,cell_center,manual,True,direct,/cell/uncompensated_resistance_ohm,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,direct,/effective/resistance,physical,computational,effective,0.0,{'/cell/uncompensated_resistance_ohm': 'computational'}
+phase_resolved,cell_center,manual,True,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,manual,True,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,cell_center,manual,True,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,manual,True,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,manual,True,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,cell_center,manual,True,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,cell_center,manual,True,direct,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,manual,True,direct,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,manual,True,direct,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,cell_center,manual,True,direct,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,True,direct,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,True,direct,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,True,direct,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,manual,True,direct,/transport/environments/0/partition_oxidized,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/configured': 'computational'}"
+phase_resolved,cell_center,manual,True,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,manual,True,direct,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,direct,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,cell_center,manual,True,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,cell_center,manual,True,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,cell_center,manual,True,direct,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,cell_center,manual,True,direct,/numerics/electrode_boundary,numerical,computational,supplied,cell_center,{}
+phase_resolved,cell_center,manual,True,direct,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,cell_center,manual,True,direct,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,cell_center,manual,True,direct,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,cell_center,manual,True,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,cell_center,manual,True,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,cell_center,manual,True,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,cell_center,manual,True,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,cell_center,manual,True,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/background/cathodic_onset_V,physical,computational,supplied,-1.8,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/background/cathodic_slope_V,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/effective/background_slope,physical,computational,effective,0.1,{'/electrolyte/background/cathodic_slope_V': 'computational'}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/conductivity_S_m,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/conductivity_model/mode,physical,inactive,defaulted,measured,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/effective/conductivity,physical,validation_only,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cell/electrode_spacing_mm,physical,validation_only,supplied,3.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cell/resistance_geometry_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cell/resistance_mode,physical,computational,supplied,manual,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cell/uncompensated_resistance_ohm,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/effective/resistance,physical,computational,effective,0.0,{'/cell/uncompensated_resistance_ohm': 'computational'}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/mode,physical,computational,supplied,transfer_free_energy,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_g_standard_J_mol,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_reference,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_target,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/charge,physical,computational,defaulted,0.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_phi_V,physical,computational,defaulted,0.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/electrolyte/temperature_K': 'computational', '/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/charge': 'computational', 'environment/bulk/oxidized/partition/delta_g_standard_J_mol': 'computational', 'environment/bulk/oxidized/partition/delta_phi_V': 'computational', 'environment/bulk/oxidized/partition/gamma_reference': 'computational', 'environment/bulk/oxidized/partition/gamma_target': 'computational', 'environment/bulk/oxidized/partition/mode': 'contextual'}"
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,cell_center,manual,True,transfer_free_energy,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/numerics/electrode_boundary,numerical,computational,supplied,cell_center,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,cell_center,manual,True,transfer_free_energy,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,conductivity,False,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/background/cathodic_onset_V,physical,inactive,supplied,-1.8,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/background/cathodic_slope_V,physical,validation_only,supplied,0.1,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/conductivity_S_m,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/conductivity_model/mode,physical,computational,defaulted,measured,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/effective/conductivity,physical,computational,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,cell_center,conductivity,False,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,cell_center,conductivity,False,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,cell_center,conductivity,False,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,cell_center,conductivity,False,direct,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,cell_center,conductivity,False,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/cell/electrode_spacing_mm,physical,computational,supplied,3.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/cell/resistance_geometry_factor,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/cell/resistance_mode,physical,computational,supplied,conductivity,{}
+phase_resolved,cell_center,conductivity,False,direct,/cell/uncompensated_resistance_ohm,physical,validation_only,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/effective/resistance,physical,computational,effective,424.4131815783876,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}"
+phase_resolved,cell_center,conductivity,False,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,conductivity,False,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,cell_center,conductivity,False,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,conductivity,False,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,conductivity,False,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,cell_center,conductivity,False,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,cell_center,conductivity,False,direct,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,False,direct,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,False,direct,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,cell_center,conductivity,False,direct,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,False,direct,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,False,direct,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,False,direct,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,False,direct,/transport/environments/0/partition_oxidized,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/configured': 'computational'}"
+phase_resolved,cell_center,conductivity,False,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,False,direct,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,direct,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,cell_center,conductivity,False,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,cell_center,conductivity,False,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,cell_center,conductivity,False,direct,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,cell_center,conductivity,False,direct,/numerics/electrode_boundary,numerical,computational,supplied,cell_center,{}
+phase_resolved,cell_center,conductivity,False,direct,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,cell_center,conductivity,False,direct,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,cell_center,conductivity,False,direct,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,cell_center,conductivity,False,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,cell_center,conductivity,False,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,cell_center,conductivity,False,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,cell_center,conductivity,False,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,cell_center,conductivity,False,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/background/cathodic_onset_V,physical,inactive,supplied,-1.8,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/background/cathodic_slope_V,physical,validation_only,supplied,0.1,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/conductivity_S_m,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/conductivity_model/mode,physical,computational,defaulted,measured,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/effective/conductivity,physical,computational,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cell/electrode_spacing_mm,physical,computational,supplied,3.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cell/resistance_geometry_factor,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cell/resistance_mode,physical,computational,supplied,conductivity,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cell/uncompensated_resistance_ohm,physical,validation_only,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/effective/resistance,physical,computational,effective,424.4131815783876,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}"
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/mode,physical,computational,supplied,transfer_free_energy,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_g_standard_J_mol,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_reference,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_target,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/charge,physical,computational,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_phi_V,physical,computational,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/electrolyte/temperature_K': 'computational', '/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/charge': 'computational', 'environment/bulk/oxidized/partition/delta_g_standard_J_mol': 'computational', 'environment/bulk/oxidized/partition/delta_phi_V': 'computational', 'environment/bulk/oxidized/partition/gamma_reference': 'computational', 'environment/bulk/oxidized/partition/gamma_target': 'computational', 'environment/bulk/oxidized/partition/mode': 'contextual'}"
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/numerics/electrode_boundary,numerical,computational,supplied,cell_center,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,cell_center,conductivity,False,transfer_free_energy,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,conductivity,True,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/background/cathodic_onset_V,physical,computational,supplied,-1.8,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/background/cathodic_slope_V,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,conductivity,True,direct,/effective/background_slope,physical,computational,effective,0.1,{'/electrolyte/background/cathodic_slope_V': 'computational'}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/conductivity_S_m,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/conductivity_model/mode,physical,computational,defaulted,measured,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/effective/conductivity,physical,computational,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,cell_center,conductivity,True,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,cell_center,conductivity,True,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,cell_center,conductivity,True,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,cell_center,conductivity,True,direct,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,cell_center,conductivity,True,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/cell/electrode_spacing_mm,physical,computational,supplied,3.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/cell/resistance_geometry_factor,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/cell/resistance_mode,physical,computational,supplied,conductivity,{}
+phase_resolved,cell_center,conductivity,True,direct,/cell/uncompensated_resistance_ohm,physical,validation_only,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/effective/resistance,physical,computational,effective,424.4131815783876,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}"
+phase_resolved,cell_center,conductivity,True,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,conductivity,True,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,cell_center,conductivity,True,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,conductivity,True,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,conductivity,True,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,cell_center,conductivity,True,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,cell_center,conductivity,True,direct,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,True,direct,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,True,direct,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,cell_center,conductivity,True,direct,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,True,direct,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,True,direct,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,True,direct,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,True,direct,/transport/environments/0/partition_oxidized,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/configured': 'computational'}"
+phase_resolved,cell_center,conductivity,True,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,True,direct,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,direct,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,cell_center,conductivity,True,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,cell_center,conductivity,True,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,cell_center,conductivity,True,direct,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,cell_center,conductivity,True,direct,/numerics/electrode_boundary,numerical,computational,supplied,cell_center,{}
+phase_resolved,cell_center,conductivity,True,direct,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,cell_center,conductivity,True,direct,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,cell_center,conductivity,True,direct,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,cell_center,conductivity,True,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,cell_center,conductivity,True,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,cell_center,conductivity,True,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,cell_center,conductivity,True,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,cell_center,conductivity,True,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.001,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/background/cathodic_onset_V,physical,computational,supplied,-1.8,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/background/cathodic_slope_V,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/effective/background_slope,physical,computational,effective,0.1,{'/electrolyte/background/cathodic_slope_V': 'computational'}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/conductivity_S_m,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/conductivity_model/mode,physical,computational,defaulted,measured,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/effective/conductivity,physical,computational,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cell/electrode_spacing_mm,physical,computational,supplied,3.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cell/resistance_geometry_factor,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cell/resistance_mode,physical,computational,supplied,conductivity,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cell/uncompensated_resistance_ohm,physical,validation_only,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/effective/resistance,physical,computational,effective,424.4131815783876,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}"
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/mode,physical,computational,supplied,transfer_free_energy,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_g_standard_J_mol,physical,computational,supplied,0.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_reference,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_target,physical,computational,defaulted,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/charge,physical,computational,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_phi_V,physical,computational,defaulted,0.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/electrolyte/temperature_K': 'computational', '/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/charge': 'computational', 'environment/bulk/oxidized/partition/delta_g_standard_J_mol': 'computational', 'environment/bulk/oxidized/partition/delta_phi_V': 'computational', 'environment/bulk/oxidized/partition/gamma_reference': 'computational', 'environment/bulk/oxidized/partition/gamma_target': 'computational', 'environment/bulk/oxidized/partition/mode': 'contextual'}"
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/numerics/electrode_boundary,numerical,computational,supplied,cell_center,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,cell_center,conductivity,True,transfer_free_energy,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,manual,False,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/background/cathodic_onset_V,physical,inactive,supplied,-1.8,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/background/cathodic_slope_V,physical,validation_only,supplied,0.1,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/conductivity_S_m,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/conductivity_model/mode,physical,inactive,defaulted,measured,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/effective/conductivity,physical,validation_only,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,linear_face,manual,False,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,linear_face,manual,False,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,linear_face,manual,False,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,linear_face,manual,False,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,linear_face,manual,False,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,linear_face,manual,False,direct,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,linear_face,manual,False,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,linear_face,manual,False,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,linear_face,manual,False,direct,/cell/electrode_spacing_mm,physical,validation_only,supplied,3.0,{}
+phase_resolved,linear_face,manual,False,direct,/cell/resistance_geometry_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/cell/resistance_mode,physical,computational,supplied,manual,{}
+phase_resolved,linear_face,manual,False,direct,/cell/uncompensated_resistance_ohm,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,direct,/effective/resistance,physical,computational,effective,0.0,{'/cell/uncompensated_resistance_ohm': 'computational'}
+phase_resolved,linear_face,manual,False,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,manual,False,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,linear_face,manual,False,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,manual,False,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,manual,False,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,linear_face,manual,False,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,linear_face,manual,False,direct,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,manual,False,direct,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,manual,False,direct,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,linear_face,manual,False,direct,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,False,direct,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,False,direct,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,False,direct,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,manual,False,direct,/transport/environments/0/partition_oxidized,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/configured': 'computational'}"
+phase_resolved,linear_face,manual,False,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,manual,False,direct,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,direct,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,linear_face,manual,False,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,linear_face,manual,False,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,linear_face,manual,False,direct,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,linear_face,manual,False,direct,/numerics/electrode_boundary,numerical,computational,supplied,linear_face,{}
+phase_resolved,linear_face,manual,False,direct,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,linear_face,manual,False,direct,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,linear_face,manual,False,direct,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,linear_face,manual,False,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,linear_face,manual,False,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,linear_face,manual,False,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,linear_face,manual,False,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,linear_face,manual,False,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/background/cathodic_onset_V,physical,inactive,supplied,-1.8,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/background/cathodic_slope_V,physical,validation_only,supplied,0.1,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/conductivity_S_m,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/conductivity_model/mode,physical,inactive,defaulted,measured,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/effective/conductivity,physical,validation_only,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cell/electrode_spacing_mm,physical,validation_only,supplied,3.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cell/resistance_geometry_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cell/resistance_mode,physical,computational,supplied,manual,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cell/uncompensated_resistance_ohm,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/effective/resistance,physical,computational,effective,0.0,{'/cell/uncompensated_resistance_ohm': 'computational'}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/mode,physical,computational,supplied,transfer_free_energy,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_g_standard_J_mol,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_reference,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_target,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/charge,physical,computational,defaulted,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_phi_V,physical,computational,defaulted,0.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/electrolyte/temperature_K': 'computational', '/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/charge': 'computational', 'environment/bulk/oxidized/partition/delta_g_standard_J_mol': 'computational', 'environment/bulk/oxidized/partition/delta_phi_V': 'computational', 'environment/bulk/oxidized/partition/gamma_reference': 'computational', 'environment/bulk/oxidized/partition/gamma_target': 'computational', 'environment/bulk/oxidized/partition/mode': 'contextual'}"
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,linear_face,manual,False,transfer_free_energy,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/numerics/electrode_boundary,numerical,computational,supplied,linear_face,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,linear_face,manual,False,transfer_free_energy,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,manual,True,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/background/cathodic_onset_V,physical,computational,supplied,-1.8,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/background/cathodic_slope_V,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,manual,True,direct,/effective/background_slope,physical,computational,effective,0.1,{'/electrolyte/background/cathodic_slope_V': 'computational'}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/conductivity_S_m,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/conductivity_model/mode,physical,inactive,defaulted,measured,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/effective/conductivity,physical,validation_only,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,linear_face,manual,True,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,linear_face,manual,True,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,linear_face,manual,True,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,linear_face,manual,True,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,linear_face,manual,True,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,linear_face,manual,True,direct,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,linear_face,manual,True,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,linear_face,manual,True,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,linear_face,manual,True,direct,/cell/electrode_spacing_mm,physical,validation_only,supplied,3.0,{}
+phase_resolved,linear_face,manual,True,direct,/cell/resistance_geometry_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/cell/resistance_mode,physical,computational,supplied,manual,{}
+phase_resolved,linear_face,manual,True,direct,/cell/uncompensated_resistance_ohm,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,direct,/effective/resistance,physical,computational,effective,0.0,{'/cell/uncompensated_resistance_ohm': 'computational'}
+phase_resolved,linear_face,manual,True,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,manual,True,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,linear_face,manual,True,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,manual,True,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,manual,True,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,linear_face,manual,True,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,linear_face,manual,True,direct,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,manual,True,direct,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,manual,True,direct,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,linear_face,manual,True,direct,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,True,direct,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,True,direct,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,True,direct,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,manual,True,direct,/transport/environments/0/partition_oxidized,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/configured': 'computational'}"
+phase_resolved,linear_face,manual,True,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,manual,True,direct,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,direct,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,linear_face,manual,True,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,linear_face,manual,True,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,linear_face,manual,True,direct,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,linear_face,manual,True,direct,/numerics/electrode_boundary,numerical,computational,supplied,linear_face,{}
+phase_resolved,linear_face,manual,True,direct,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,linear_face,manual,True,direct,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,linear_face,manual,True,direct,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,linear_face,manual,True,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,linear_face,manual,True,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,linear_face,manual,True,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,linear_face,manual,True,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,linear_face,manual,True,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/background/cathodic_onset_V,physical,computational,supplied,-1.8,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/background/cathodic_slope_V,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/effective/background_slope,physical,computational,effective,0.1,{'/electrolyte/background/cathodic_slope_V': 'computational'}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/conductivity_S_m,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/conductivity_model/mode,physical,inactive,defaulted,measured,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/effective/conductivity,physical,validation_only,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cell/electrode_spacing_mm,physical,validation_only,supplied,3.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cell/resistance_geometry_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cell/resistance_mode,physical,computational,supplied,manual,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cell/uncompensated_resistance_ohm,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/effective/resistance,physical,computational,effective,0.0,{'/cell/uncompensated_resistance_ohm': 'computational'}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/mode,physical,computational,supplied,transfer_free_energy,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_g_standard_J_mol,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_reference,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_target,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/charge,physical,computational,defaulted,0.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_phi_V,physical,computational,defaulted,0.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/electrolyte/temperature_K': 'computational', '/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/charge': 'computational', 'environment/bulk/oxidized/partition/delta_g_standard_J_mol': 'computational', 'environment/bulk/oxidized/partition/delta_phi_V': 'computational', 'environment/bulk/oxidized/partition/gamma_reference': 'computational', 'environment/bulk/oxidized/partition/gamma_target': 'computational', 'environment/bulk/oxidized/partition/mode': 'contextual'}"
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,linear_face,manual,True,transfer_free_energy,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/numerics/electrode_boundary,numerical,computational,supplied,linear_face,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,linear_face,manual,True,transfer_free_energy,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,conductivity,False,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/background/cathodic_onset_V,physical,inactive,supplied,-1.8,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/background/cathodic_slope_V,physical,validation_only,supplied,0.1,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/conductivity_S_m,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/conductivity_model/mode,physical,computational,defaulted,measured,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/effective/conductivity,physical,computational,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,linear_face,conductivity,False,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,linear_face,conductivity,False,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,linear_face,conductivity,False,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,linear_face,conductivity,False,direct,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,linear_face,conductivity,False,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/cell/electrode_spacing_mm,physical,computational,supplied,3.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/cell/resistance_geometry_factor,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/cell/resistance_mode,physical,computational,supplied,conductivity,{}
+phase_resolved,linear_face,conductivity,False,direct,/cell/uncompensated_resistance_ohm,physical,validation_only,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/effective/resistance,physical,computational,effective,424.4131815783876,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}"
+phase_resolved,linear_face,conductivity,False,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,conductivity,False,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,linear_face,conductivity,False,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,conductivity,False,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,conductivity,False,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,linear_face,conductivity,False,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,linear_face,conductivity,False,direct,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,False,direct,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,False,direct,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,linear_face,conductivity,False,direct,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,False,direct,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,False,direct,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,False,direct,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,False,direct,/transport/environments/0/partition_oxidized,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/configured': 'computational'}"
+phase_resolved,linear_face,conductivity,False,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,False,direct,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,direct,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,linear_face,conductivity,False,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,linear_face,conductivity,False,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,linear_face,conductivity,False,direct,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,linear_face,conductivity,False,direct,/numerics/electrode_boundary,numerical,computational,supplied,linear_face,{}
+phase_resolved,linear_face,conductivity,False,direct,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,linear_face,conductivity,False,direct,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,linear_face,conductivity,False,direct,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,linear_face,conductivity,False,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,linear_face,conductivity,False,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,linear_face,conductivity,False,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,linear_face,conductivity,False,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,linear_face,conductivity,False,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/background/cathodic_onset_V,physical,inactive,supplied,-1.8,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/background/cathodic_slope_V,physical,validation_only,supplied,0.1,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/conductivity_S_m,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/conductivity_model/mode,physical,computational,defaulted,measured,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/effective/conductivity,physical,computational,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cell/electrode_spacing_mm,physical,computational,supplied,3.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cell/resistance_geometry_factor,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cell/resistance_mode,physical,computational,supplied,conductivity,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cell/uncompensated_resistance_ohm,physical,validation_only,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/effective/resistance,physical,computational,effective,424.4131815783876,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}"
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/mode,physical,computational,supplied,transfer_free_energy,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_g_standard_J_mol,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_reference,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_target,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/charge,physical,computational,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_phi_V,physical,computational,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/electrolyte/temperature_K': 'computational', '/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/charge': 'computational', 'environment/bulk/oxidized/partition/delta_g_standard_J_mol': 'computational', 'environment/bulk/oxidized/partition/delta_phi_V': 'computational', 'environment/bulk/oxidized/partition/gamma_reference': 'computational', 'environment/bulk/oxidized/partition/gamma_target': 'computational', 'environment/bulk/oxidized/partition/mode': 'contextual'}"
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/numerics/electrode_boundary,numerical,computational,supplied,linear_face,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,linear_face,conductivity,False,transfer_free_energy,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,conductivity,True,direct,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/background/cathodic_onset_V,physical,computational,supplied,-1.8,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/background/cathodic_slope_V,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,conductivity,True,direct,/effective/background_slope,physical,computational,effective,0.1,{'/electrolyte/background/cathodic_slope_V': 'computational'}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/conductivity_S_m,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/conductivity_model/mode,physical,computational,defaulted,measured,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/effective/conductivity,physical,computational,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,linear_face,conductivity,True,direct,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,linear_face,conductivity,True,direct,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,linear_face,conductivity,True,direct,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,linear_face,conductivity,True,direct,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,linear_face,conductivity,True,direct,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/cell/electrode_spacing_mm,physical,computational,supplied,3.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/cell/resistance_geometry_factor,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/cell/resistance_mode,physical,computational,supplied,conductivity,{}
+phase_resolved,linear_face,conductivity,True,direct,/cell/uncompensated_resistance_ohm,physical,validation_only,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/effective/resistance,physical,computational,effective,424.4131815783876,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}"
+phase_resolved,linear_face,conductivity,True,direct,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,conductivity,True,direct,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,linear_face,conductivity,True,direct,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,conductivity,True,direct,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,conductivity,True,direct,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,linear_face,conductivity,True,direct,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,linear_face,conductivity,True,direct,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,True,direct,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,True,direct,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,linear_face,conductivity,True,direct,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,True,direct,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,True,direct,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,True,direct,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,True,direct,/transport/environments/0/partition_oxidized,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/configured': 'computational'}"
+phase_resolved,linear_face,conductivity,True,direct,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,True,direct,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,direct,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,linear_face,conductivity,True,direct,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,linear_face,conductivity,True,direct,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,linear_face,conductivity,True,direct,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,linear_face,conductivity,True,direct,/numerics/electrode_boundary,numerical,computational,supplied,linear_face,{}
+phase_resolved,linear_face,conductivity,True,direct,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,linear_face,conductivity,True,direct,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,linear_face,conductivity,True,direct,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,linear_face,conductivity,True,direct,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,linear_face,conductivity,True,direct,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,linear_face,conductivity,True,direct,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,linear_face,conductivity,True,direct,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,linear_face,conductivity,True,direct,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/type,physical,computational,supplied,conventional,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/temperature_K,physical,computational,supplied,298.15,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/redox_concentration_M,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/effective/concentration,physical,computational,effective,1.0,{'/electrolyte/redox_concentration_M': 'computational'}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/redox_accessible_fraction,physical,validation_only,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/chemical_loss_rate_s,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/partition/accessible_to_reservoir_forward_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/partition/reservoir_to_accessible_reverse_s,physical,validation_only,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/background/cathodic_scale_A_m2,physical,computational,supplied,0.001,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/background/cathodic_onset_V,physical,computational,supplied,-1.8,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/background/cathodic_slope_V,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/effective/background_slope,physical,computational,effective,0.1,{'/electrolyte/background/cathodic_slope_V': 'computational'}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/conductivity_S_m,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/conductivity_model/mode,physical,computational,defaulted,measured,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/conductivity_model/conducting_fraction,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/conductivity_model/tortuosity,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrolyte/conductivity_model/correlation_factor,physical,inactive,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/effective/conductivity,physical,computational,effective,1.0,{'/electrolyte/conductivity_S_m': 'computational'}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrode/geometry,physical,computational,supplied,planar_disk,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrode/radius_mm,physical,computational,supplied,1.5,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/effective/area,physical,computational,effective,7.068583470577034e-06,{'/electrode/radius_mm': 'computational'}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrode/kinetic_active_fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrode/electron_transfer_k0_m_s,physical,computational,supplied,0.01,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrode/transfer_coefficient,physical,computational,supplied,0.5,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrode/double_layer_capacitance_F_m2,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/effective/kinetic_rate,physical,computational,effective,0.01,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}"
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cell/electrolyte_volume_mL,physical,validation_only,supplied,20.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cell/diffusion_domain_um,physical,computational,supplied,600.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cell/electrode_spacing_mm,physical,computational,supplied,3.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cell/resistance_geometry_factor,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cell/resistance_mode,physical,computational,supplied,conductivity,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cell/uncompensated_resistance_ohm,physical,validation_only,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/effective/resistance,physical,computational,effective,424.4131815783876,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}"
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cv/start_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cv/vertex_V,physical,computational,supplied,-0.25,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cv/end_V,physical,computational,supplied,0.25,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cv/scan_rate_V_s,physical,computational,supplied,0.1,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cv/cycles,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/redox/electrons,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/redox/formal_potential_V,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/redox/initial_state,physical,computational,supplied,oxidized,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/redox/initial_reduced_fraction,physical,inactive,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/effective/initial_reduced_fraction,physical,computational,effective,0.0,{'/redox/initial_state': 'computational'}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/redox/diffusion_oxidized_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/redox/diffusion_reduced_m2_s,physical,validation_only,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/mode,physical,computational,supplied,phase_resolved,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/reference_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/electrode_environment,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/name,physical,computational,supplied,bulk,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/fraction,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/diffusion_oxidized_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/mode,physical,computational,supplied,transfer_free_energy,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_g_standard_J_mol,physical,computational,supplied,0.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_reference,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/gamma_target,physical,computational,defaulted,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/charge,physical,computational,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/partition_oxidized/delta_phi_V,physical,computational,defaulted,0.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/effective/environment~1bulk~1oxidized~1partition,physical,computational,effective,1.0,"{'/electrolyte/temperature_K': 'computational', '/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/charge': 'computational', 'environment/bulk/oxidized/partition/delta_g_standard_J_mol': 'computational', 'environment/bulk/oxidized/partition/delta_phi_V': 'computational', 'environment/bulk/oxidized/partition/gamma_reference': 'computational', 'environment/bulk/oxidized/partition/gamma_target': 'computational', 'environment/bulk/oxidized/partition/mode': 'contextual'}"
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/diffusion_reduced_m2_s,physical,computational,supplied,1e-09,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/transport/environments/0/partition_reduced,physical,computational,supplied,1.0,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/effective/environment~1bulk~1reduced~1partition,physical,computational,effective,1.0,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}"
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/numerics/grid_points,numerical,computational,supplied,240,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/numerics/time_step_s,numerical,computational,supplied,0.01,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/numerics/mesh_kind,numerical,computational,defaulted,uniform,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/numerics/electrode_boundary,numerical,computational,supplied,linear_face,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/numerics/potential_root_tolerance_V,numerical,computational,supplied,1e-13,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/numerics/potential_root_rtol,numerical,computational,defaulted,8.881784197001252e-16,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/numerics/positivity_tolerance_mol_m3,numerical,computational,defaulted,,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/name,context,contextual,supplied,MVP 0.3 Alpha independent planar reference (illustrative physical inputs),{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/electrode/material,context,contextual,supplied,glassy_carbon,{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/cv/reference_electrode,context,contextual,supplied,configured theoretical reference (no conversion),{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/parameter_provenance/status,context,contextual,supplied,"illustrative physical inputs, no experimental calibration",{}
+phase_resolved,linear_face,conductivity,True,transfer_free_energy,/parameter_provenance/purpose,context,contextual,supplied,Independent numerical verification of planar reversible limit; not Peng or NMPI fit,{}

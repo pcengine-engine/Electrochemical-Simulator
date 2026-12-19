@@ -1,0 +1,15 @@
+{
+  "parent_sha256": "8c49ab524c74fe2e630833346335e3df7b888043972370e8f6b1411987a3471a",
+  "regression": {
+    "passed": 874,
+    "failed": 3,
+    "skipped": 5,
+    "outstanding": 0
+  },
+  "extended_passed": 2,
+  "full_timeout": "attempt interrupted; no completed evidence",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "verdict": "EXTENDED_QUALIFICATION_PARTIAL",
+  "source_changes": "new test only"
+}

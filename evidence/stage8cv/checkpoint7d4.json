@@ -1,0 +1,22 @@
+{
+  "stage": "7D4",
+  "parent_sha256": "05294b8ae2c9196a8078eff581f9dfe23ee878c144297e4b1c52fc9d39f85579",
+  "status": "BOUNDED_REFINEMENT_PASS",
+  "tests": 16,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "limitations": [
+    "fixed synthetic candidate set",
+    "no hard memory cap",
+    "no full regression",
+    "equilibrium and limiting cases outstanding",
+    "retry branch not exercised by actual reference"
+  ],
+  "files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/refinement.py": "5813bc6cfefedd79dbf1a047252fd968f77f21e47fb63f97ccda57e5c3d60693",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7d4.py": "701cabee1ea6c406e9102d167a41535c09aebc4c38ee2565bafaf1d9a849ec7f",
+    "d4.xml": "872255c72e3194daa38eb1e023265d91ded05c58f15b98a7754db2eb37379ff7",
+    "d4.log": "b79e0adda65372b3bb9bae2b4f4e858c7f9e034700fd06b23b824acc2fec4d8b",
+    "refinement.json": "524b4e0a6feea3fe7bf5bbbb17b6c9dfc988517b926547dd38f7903652b0dd60"
+  }
+}

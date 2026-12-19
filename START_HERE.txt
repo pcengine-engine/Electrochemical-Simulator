@@ -1,0 +1,35 @@
+PHYSIMESH MVP 0.3 Alpha (0.3.0a2)
+Frontend and backend source package
+
+Git revision ed962da988d554086376fc2a82a4a6ddce57438d
+Branch codex/mvp03-scientific-validation
+
+The frontend is app.py, which runs with Streamlit. The simulation backend
+is electrochem/ together with qualification_workflow.py. verify.py, run.py
+and inference_cli.py provide command-line entry points.
+The app, solver, requirements, configurations, tests and saved test fixtures
+are taken from the source revision above.
+
+To launch the full workbench (Python 3.12 recommended)
+1. Extract this ZIP and open a terminal in the extracted folder.
+2. Create an environment with: python -m venv .venv
+3. Install and launch on macOS/Linux:
+       .venv/bin/python -m pip install -r requirements-lock.txt
+       .venv/bin/python -m streamlit run app.py
+   On Windows, use .venv\Scripts\python.exe in place of .venv/bin/python.
+4. Open the address printed by Streamlit in a browser.
+
+To start the same workbench with TC001 loaded, use:
+       .venv/bin/python -m streamlit run prototype/launch_tc001.py
+
+prototype/physimesh-tc001.html is the narrower TC001 chat preview source.
+The full workbench accepts editable electrolyte, electrode and planar geometry
+inputs within the scope described in README_MVP03.md. Running the full workbench
+on iPad requires access to an instance running on a computer or server.
+
+The source package includes historical audit scripts, example inputs, benchmark
+figure data and the test fixtures. Large simulation histories and full Git
+history are separate from this code package. Scripts that process the full
+historical evidence expect that evidence in their documented directories.
+
+SOURCE_MANIFEST.json records the provenance and SHA-256 of each payload.

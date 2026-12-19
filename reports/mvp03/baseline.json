@@ -1,0 +1,104 @@
+{
+  "base_commit": "b1770c2c196a432d722f7a84bd537b862d22466f",
+  "branch": "codex/mvp03-numerical-verification-alpha",
+  "python": "3.12.14",
+  "dependencies": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.67.0",
+    "pytest": "9.2.0",
+    "pyyaml": "6.0.3"
+  },
+  "source_sha256": {
+    "electrochem/analysis.py": "817de95cffaf8d99de10b13a4b36e4af45b1db7556a9953a1b2820a379c60d69",
+    "electrochem/__init__.py": "9fe25f5235d0edbf6682b5219c314363b6ab08465b176e6dbc1571407913711f",
+    "electrochem/inference.py": "18e451f60545a5f0270a8b8c6d8a4d0d597caa67bd2d2ebac30ec8798713009b",
+    "electrochem/multiphase.py": "b90c0b64ed856ad7bf138d550d9dbf64263db57589358da1c5db0f198af7ea81",
+    "electrochem/report.py": "7d05d74e164edc678ed3676ac2bf12ddd7a0de7953fff2b5421c7d8584ae4299",
+    "electrochem/model.py": "46b145b5cb0cfb7da050135b6603821e3fa57941b8ef6dc3ae72df3104096f12",
+    "electrochem/constitutive.py": "5df34651f9529a83668797e0da630f6f53e288109efb1fc3ff35d440a07ca03e"
+  },
+  "reference_archive_sha256": "efd7925f5f70c22e4d5ced71588d556e5653fbe1ba3f786429866af14f8b47ce",
+  "baseline_tests": "...................................................                      [100%]\n51 passed in 31.55s\n",
+  "cases": {
+    "conventional": {
+      "config": "examples/conventional.yaml",
+      "seconds": 0.3080740310033434,
+      "diagnostics": {
+        "cathodic_peak_A": -1.6991902836632807e-05,
+        "reverse_anodic_peak_A": 1.3912031387972179e-05,
+        "anodic_peak_A": 1.3912031387972179e-05,
+        "cathodic_peak_potential_V": -1.3399999999999999,
+        "anodic_peak_potential_V": -1.2599999999999998,
+        "peak_separation_V": 0.08000000000000007,
+        "cathodic_detected": true,
+        "anodic_detected": true,
+        "cathodic_peak_resolved": true,
+        "anodic_peak_resolved": true,
+        "cathodic_extremum_at_endpoint": false,
+        "anodic_extremum_at_endpoint": false,
+        "first_cycle_end_index": 560,
+        "current_series": "current_A",
+        "detection_threshold_A": 1e-08,
+        "peak_ratio_if_detected": 0.8187447587082043,
+        "warning": "First-cycle discrete extrema include background. Endpoint extrema are not resolved peaks; separation is omitted unless both peaks are interior and above threshold. No baseline subtraction or uncertainty estimation is applied."
+      },
+      "source_status": "Illustrative physical inputs"
+    },
+    "microemulsion": {
+      "config": "examples/nmpi_mvp02.yaml",
+      "seconds": 0.24864357099795598,
+      "diagnostics": {
+        "cathodic_peak_A": -1.056963382787925e-06,
+        "reverse_anodic_peak_A": 8.694519840852648e-07,
+        "anodic_peak_A": 8.694519840852648e-07,
+        "cathodic_peak_potential_V": -1.6025,
+        "anodic_peak_potential_V": -1.4249999999999998,
+        "peak_separation_V": 0.1775000000000002,
+        "cathodic_detected": true,
+        "anodic_detected": true,
+        "cathodic_peak_resolved": true,
+        "anodic_peak_resolved": true,
+        "cathodic_extremum_at_endpoint": false,
+        "anodic_extremum_at_endpoint": false,
+        "first_cycle_end_index": 1200,
+        "current_series": "current_A",
+        "detection_threshold_A": 1e-08,
+        "peak_ratio_if_detected": 0.822594233862609,
+        "warning": "First-cycle discrete extrema include background. Endpoint extrema are not resolved peaks; separation is omitted unless both peaks are interior and above threshold. No baseline subtraction or uncertainty estimation is applied."
+      },
+      "source_status": "Illustrative physical inputs"
+    },
+    "Peng_A_conditional": {
+      "config": "benchmarks/peng2021/case_A.json",
+      "seconds": 0.8502198039968789,
+      "diagnostics": {
+        "cathodic_peak_A": -2.353935595328672e-05,
+        "reverse_anodic_peak_A": 1.0032263572420228e-05,
+        "anodic_peak_A": 3.0415057868979397e-05,
+        "cathodic_peak_potential_V": 0.26099999999999995,
+        "anodic_peak_potential_V": 0.34049999999999997,
+        "peak_separation_V": 0.07950000000000002,
+        "cathodic_detected": true,
+        "anodic_detected": true,
+        "cathodic_peak_resolved": true,
+        "anodic_peak_resolved": true,
+        "cathodic_extremum_at_endpoint": false,
+        "anodic_extremum_at_endpoint": false,
+        "first_cycle_end_index": 4000,
+        "current_series": "current_A",
+        "detection_threshold_A": 1e-08,
+        "peak_ratio_if_detected": 1.2920938843584906,
+        "warning": "First-cycle discrete extrema include background. Endpoint extrema are not resolved peaks; separation is omitted unless both peaks are interior and above threshold. No baseline subtraction or uncertainty estimation is applied."
+      },
+      "source_status": "Conditional external validation only"
+    }
+  },
+  "github_source_status": "No configured remote; connected repository search returned no PHYSIMESH repository; local commit preserved",
+  "discrepancies": [
+    "Handoff describes pre-face/pre-initial-state baseline; current code already has both",
+    "Current code has coupled phase amounts and detailed-balance exchange, absent from old reference",
+    "Independent temporal/domain/tolerance/GCI and deterministic optimiser not implemented in previous release"
+  ]
+}

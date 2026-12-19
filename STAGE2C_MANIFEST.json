@@ -1,0 +1,29 @@
+{
+  "parent_archive": "236fce1caeb7297d1fbd6982ff695df68964f04c42f844e23378eddea8f5d807",
+  "changed": {
+    "tests/test_stage2c.py": "063e5b166ccac5ea745e2814d33f78f57f5f15a7c3d690861dedbb526741ff4b",
+    "electrochem/domain/coverage.py": "bb619cb52809f84cb3f85f66c99f12052db5b3456d80c91f1366916659160f85",
+    "electrochem/domain/field_audit.py": "b1dd939d50ec3dfc4b97ea94488deeac93825b47668f936f6b9e682a8b1e833a",
+    "electrochem/domain/schemas.py": "04f78847c7e769924279af3d37e85f3750ffbe6e8d2615c78da5d9c54dc665dd",
+    "electrochem/domain/adapters.py": "d363583ea8adf648951be4011ea92fa9363b25039fe5ad5231cbeb7d9440745f"
+  },
+  "solver": {
+    "electrochem/constitutive.py": "5df34651f9529a83668797e0da630f6f53e288109efb1fc3ff35d440a07ca03e",
+    "electrochem/inference.py": "18e451f60545a5f0270a8b8c6d8a4d0d597caa67bd2d2ebac30ec8798713009b",
+    "electrochem/numerical.py": "3fecd7d389921162e9e9fc21aac35a11be5052aaf5d4684785c7454948e77bd7",
+    "electrochem/verification.py": "d8cabc9ce651f8897fff2f833c86c1ab9fdf1072ee981a3f5dfa75ec2c405aa7",
+    "electrochem/analysis.py": "817de95cffaf8d99de10b13a4b36e4af45b1db7556a9953a1b2820a379c60d69",
+    "electrochem/alpha.py": "7ae914e249fc02b020ee37cabb06c80421a8d2a7914780c14752a10a302fcdf1",
+    "electrochem/peaks.py": "eb4c3e179ec03e1fa99f0cb0736ad5379ffe57edcd85ea86fc144c9f96a63072",
+    "electrochem/report.py": "1c0dca04fe295d0ee953f7a9b3c478c4e3b5431c1ce08ff150af05bee5ab8a0d",
+    "electrochem/registry.py": "1d1a82f38fa9adeb46984f6e19f8e5c2b6b7443239ec43d4e876afbbaa5c2b8c",
+    "electrochem/convergence.py": "0f048c5b7212f05f0bb92db0c744ca40e61e78ab8b4957d30f5060c9fa56eeaf",
+    "electrochem/model.py": "caa5ff9e39c414f62ce25ab91277d5fc5cf102168af5606c45d2f67d8c914b34",
+    "electrochem/__init__.py": "4a0b162a944becc67231c51044955dd29d74fd82571ca8f374b76af5493c5593",
+    "electrochem/optimisation.py": "b11c2a74e603fca9c6e59788d9db63004f02b08f7e3d0a86c780c3fd56275bd2",
+    "electrochem/multiphase.py": "d20d179f1ba57c23f26ac78556d7ad538b34019d10cf3a13569220dc3fb5c569"
+  },
+  "coverage_rows": 337,
+  "test_log": "02e5a72bbd3cc2b098b3fcea2f30cba1bdbad9c97daef347d72dbecf63a09a3c",
+  "status": "partial closure"
+}

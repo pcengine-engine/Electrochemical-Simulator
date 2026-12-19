@@ -1,0 +1,26 @@
+{
+  "stage": "7B",
+  "status": "BOUNDED_INCREMENT_PASSED",
+  "next": "7C",
+  "parent_archive_sha256": "391e405135add6b6e3c719faa1d974ca4806bc40144b4a7a25e78ff767aa098a",
+  "parent_entries_preserved": 554,
+  "new_source_files": {
+    "source/PHYSIMESH_MVP03_SOURCE/STAGE7B_README.md": "dfa1132937093a5aa3ce994968060fa2c3619144465ffd08b1547a572a325613",
+    "source/PHYSIMESH_MVP03_SOURCE/STAGE7B_PLAN.md": "58b0191f6fa6595e235ec3f8c05ba0aa8b934902b1bfe5089d7917721ba5446a",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7b.py": "882410e36fa7ed07b6593101db76b2637c880e66daae4ff59757563903f1c11d",
+    "source/PHYSIMESH_MVP03_SOURCE/examples/stage7b/formal.json": "b73d0a92e39ada48b78a5dcffec73601e13183659ab401b4b54d381a51ff60c1",
+    "source/PHYSIMESH_MVP03_SOURCE/examples/stage7b/activity.json": "23f5154948ba66663ebfb320166db2da627357568235ea9cd6831be85159ef91",
+    "source/PHYSIMESH_MVP03_SOURCE/examples/stage7b/incomplete.json": "2b7b44cf0c72c55e67bc5f0fab301292aa93a5e56e1ff01c3010d1a7b840dbae",
+    "source/PHYSIMESH_MVP03_SOURCE/examples/stage7b/rejected.json": "31a0129571fe6f081c59ab30eb5946ae6d06ed45bb015ad2baf90bf26b79cda1",
+    "source/PHYSIMESH_MVP03_SOURCE/examples/stage7b/ambiguous.txt": "d5f0b86f9e37adf682c9d8d77fc94db8b2fcc0f4cbac8c0d59e14aa149aec43e",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/interpretation.py": "c1a3e15a5991350a321d902cd846d2faf6d17d53114c274ae2523cb55c974dab"
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q tests/test_stage7b.py tests/test_stage7a.py --junitxml=../../stage7b_tests.xml",
+  "passed": 39,
+  "failed": 0,
+  "skipped": 0,
+  "full_regression": "NOT_RUN",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false
+}

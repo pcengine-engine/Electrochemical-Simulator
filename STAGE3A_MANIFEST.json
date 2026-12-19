@@ -1,0 +1,16 @@
+{
+  "parent_archive_sha256": "33e3b819de025975407b90fe339c7894fec448b63feccfd93db1ff06152f97e7",
+  "parent_bounded_patch_sha256": "49e7d1c100e87504b53f46b83385af474a7757309faddd28539b2071d2e77cb8",
+  "changed_parent_python_files": [
+    "electrochem/domain/coverage.py",
+    "electrochem/domain/schemas.py"
+  ],
+  "new_files": {
+    "electrochem/presolver/__init__.py": "20524a1bc4ecedcb47f8ff5023efaa8f3b487d9f9d5914af9824390e78700792",
+    "electrochem/presolver/contracts.py": "13d6f845d498de98016e6006409103294ff31e1eac4f3e982b50e6f5e8a6ea32",
+    "tests/test_stage3a.py": "1a988ee1c7691ba55caf1b9185cd493b64b96ef929d1ae7fd8af594cb0340481"
+  },
+  "python": "3.13.5",
+  "tests": "10 passed in 18.15s",
+  "resolver_enabled": false
+}

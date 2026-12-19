@@ -24,8 +24,8 @@ try{
   await page.getByText('No generalized runs yet.',{exact:false}).waitFor();
   await screenshot('overview');
   await page.getByRole('link',{name:'Create experiment'}).click();
-  await page.getByRole('button',{name:'Prepare experiment'}).click();
-  await page.getByText('Complete these inputs').waitFor();
+  assert.equal(await page.getByRole('button',{name:'Evaluate',exact:true}).isDisabled(),true);
+  await page.getByText('Advanced',{exact:true}).click();
   await page.getByRole('button',{name:'Formal potential',exact:true}).click();
   await page.getByLabel('Initial oxidized concentration').fill('1 mM');
   await page.getByRole('checkbox',{name:'No reduced species initially'}).check();

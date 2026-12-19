@@ -1,0 +1,17 @@
+tests/test_stage5c.py::test_equilibrium
+tests/test_stage5c.py::test_refinement[mesh]
+tests/test_stage5c.py::test_refinement[time]
+tests/test_stage5c.py::test_reject[assumptions]
+tests/test_stage5c.py::test_reject[atoms]
+tests/test_stage5c.py::test_reject[charge]
+tests/test_stage5c.py::test_reject[duplicate_reaction]
+tests/test_stage5c.py::test_reject[grid]
+tests/test_stage5c.py::test_reject[missing_gamma]
+tests/test_stage5c.py::test_reject[phase]
+tests/test_stage5c.py::test_reject[reference]
+tests/test_stage5c.py::test_reject[shared]
+tests/test_stage5c.py::test_reject[standard]
+tests/test_stage5c.py::test_reject[version]
+tests/test_stage5c.py::test_single
+tests/test_stage5c.py::test_superposition[False]
+tests/test_stage5c.py::test_superposition[True]

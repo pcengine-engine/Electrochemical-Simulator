@@ -1,0 +1,13 @@
+{
+  "surface_mol_m3": 8.215234048591924e-13,
+  "surface_activities": 9.161508357502512e-16,
+  "reaction_flux_mol_m2_s": 8.074638031233157e-17,
+  "reaction_current_A": 9.43179260050442e-17,
+  "current_A": 1.1216622045778259e-16,
+  "species_flux_mol_m2_s": 8.074638031233157e-17,
+  "inventory_mol": 6.844919568876304e-23,
+  "reaction_extent_mol": 5.942775713310658e-23,
+  "reaction_charge_C": 1.146543797403421e-17,
+  "faradaic_charge_C": 1.4711268227912688e-17,
+  "ionic_charge_change_C": 1.54227759036063e-17
+}

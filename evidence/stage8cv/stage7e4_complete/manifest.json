@@ -1,0 +1,12 @@
+{
+  "parent_sha256": "eb01a6a8542d92dd622849d55df79b97565307ab271f50f9137da3f05f782813",
+  "fresh_tests": 7,
+  "regression_log": ".                                                                        [100%]\n1 passed in 23.33s\n",
+  "limitations": [
+    "single triangular cycle only",
+    "typed new metrics and comparison only",
+    "same optimized configuration tested",
+    "full regression outstanding"
+  ],
+  "initial_timeout": true
+}

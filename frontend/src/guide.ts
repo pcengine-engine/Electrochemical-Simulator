@@ -1,4 +1,4 @@
-import type {Experiment} from './api';
+import type {Experiment,PropertyProfile} from './api';
 
 type Source={schema_version:string;source_id:string;locator:string;method:string;version:string;conditions:Record<string,unknown>};
 type Quantity={schema_version:string;value:number;units:string;basis:string};
@@ -8,13 +8,16 @@ type Configuration={species:Species[];reaction:{reaction_id:string;reference_ele
 
 const units={
   concentration:{M:1000,mM:1,uM:.001,'mol/m3':1},
-  distance:{mm:.001,cm:.01,m:1,um:1e-6},
+  distance:{mm:.001,cm:.01,m:1,um:1e-6,nm:1e-9,'Å':1e-10},
   area:{'mm2':1e-6,'cm2':1e-4,'m2':1},
   potential:{V:1,mV:.001},
   rate:{'V/s':1,'mV/s':.001},
   diffusivity:{'m2/s':1,'cm2/s':1e-4},
   kinetic:{'m/s':1,'cm/s':.01},
   temperature:{K:1},
+  viscosity:{Pas:1,mPas:.001,cP:.001},
+  conductivity:{'S/m':1,'mS/cm':.1},
+  energy:{'J/mol':1,'kJ/mol':1000},
   coefficient:{'':1,'1':1}
 } as const;
 type Kind=keyof typeof units;
@@ -52,6 +55,12 @@ export const fields={
   scan:['Scan rate','e.g. 50 mV/s'],
   citation:['Source citation or DOI','Source for the declared setup or model inputs'],
   temperature:['Temperature','e.g. 298.15 K'],
+  electrolyteConcentration:['Supporting electrolyte concentration','e.g. 0.1 M'],
+  redoxDirection:['Identified species undergoes','Oxidation or reduction'],
+  viscosity:['Solution viscosity','e.g. 0.001 Pa s'],
+  radius:['Effective molecular radius','e.g. 0.3 nm'],
+  conductivity:['Conductivity (screening)','e.g. 1 S/m'],
+  redoxFreeEnergy:['Reduction free energy vs reference (optional)','e.g. −20 kJ/mol'],
   oxD:['Oxidized diffusivity','e.g. 1e-9 m²/s'],
   redD:['Reduced diffusivity','e.g. 1e-9 m²/s'],
   formal:['Formal potential','e.g. −0.55 V'],
@@ -59,7 +68,7 @@ export const fields={
   alpha:['Transfer coefficient','e.g. 0.5']
 } as const;
 export type Field=keyof typeof fields;
-export type Guide={values:Partial<Record<Field,string>>;zero:boolean;confirm:boolean;pair:boolean;disk:boolean;sample:boolean};
+export type Guide={values:Partial<Record<Field,string>>;zero:boolean;confirm:boolean;pair:boolean;disk:boolean;sample:boolean;evaluated?:boolean;automatic?:{profile:PropertyProfile;applied:Partial<Record<Field,string>>}};
 type Issue={field:Field|'confirm'|'pair';message:string};
 const present=(p:Parameter|undefined)=>p?.quantity?String(p.quantity.value)+' '+p.quantity.units:'';
 
@@ -71,7 +80,7 @@ export function seed(input:Experiment,sample=false):Guide {
   const red=c.species?.find(s=>c.reaction?.stoichiometry?.[s.species_id]===1);
   const profile=catalogue.find(p=>ox?.species_id===p.slug+'_neutral');
   const source=ox?.identity_source?.conditions;
-  return {sample,confirm:false,pair:false,zero:false,disk:false,values:{
+  return {sample,evaluated:true,confirm:false,pair:false,zero:false,disk:false,values:{
     compound:sample?'Hypothetical reference pair':profile?.name??(input.formulation_context?'':input.formulation),
     solvent:component?.[0]?.name??String(context?.guided_solvent??source?.solvent??''),
     electrolyte:component?.[1]?.name??String(context?.guided_electrolyte??source?.supporting_electrolyte??''),
@@ -95,13 +104,14 @@ export function prepare(guide:Guide,base:Experiment) {
     return value??0;
   }
   const profile=findCompound(text('compound'));
-  if(base.stokes_einstein?.length&&!profile)
+  const autoPair=guide.automatic?.profile.pair;
+  if(base.stokes_einstein?.length&&!profile&&!autoPair)
     fail('compound','This draft has a source-bound diffusivity estimate. Use Advanced → Structured fields to preserve its composition and estimate inputs.');
   const keepPair=!profile&&!guide.sample&&text('compound')===base.formulation;
-  if(!profile&&!guide.sample&&!keepPair)fail('compound','Enter Lawsone or Juglone, or import a supported redox pair in Advanced.');
-  if(profile&&!guide.pair)fail('pair','Confirm the proposed one-electron pair for your conditions.');
+  if(!profile&&!autoPair&&!guide.sample&&!keepPair)fail('compound','Confirm the compound identity below, then import its supported redox pair in Advanced.');
+  if((profile||autoPair)&&!guide.pair)fail('pair','Confirm the proposed one-electron pair for your conditions.');
   if(!text('solvent'))fail('solvent','Enter the solvent.');
-  else if(profile&&!['acetonitrile','acn','mecn','ch3cn','ch₃cn'].includes(normalize(text('solvent'))))
+  else if(profile&&!autoPair&&!['acetonitrile','acn','mecn','ch3cn','ch₃cn'].includes(normalize(text('solvent'))))
     fail('solvent','This catalogue pair is for an exploratory acetonitrile model. Import a source-backed pair for another medium.');
   if(!text('electrolyte')||parseQuantity(text('electrolyte'),'concentration')!==undefined||
     /^(?:[\d.e+\-]+\s*\S+\s+)?supporting electrolyte$/i.test(text('electrolyte')))
@@ -128,6 +138,9 @@ export function prepare(guide:Guide,base:Experiment) {
   const formal=read('formal','potential',()=>true,'a formal potential with units');
   const kinetic=read('kinetic','kinetic',v=>v>0,'a positive rate constant with units');
   const alpha=read('alpha','coefficient',v=>v>0&&v<1,'a transfer coefficient between 0 and 1');
+  for(const [field,kind,label] of [['electrolyteConcentration','concentration','a positive electrolyte concentration'],['viscosity','viscosity','a positive viscosity'],['radius','distance','a positive molecular radius'],['conductivity','conductivity','a positive conductivity'],['redoxFreeEnergy','energy','a reaction free energy']] as const) {
+    if(text(field))read(field,kind,value=>field==='redoxFreeEnergy'||value>0,label+' with units');
+  }
   const preview=[['oxidized','Oxidized concentration',text('oxidized'),ox,'mol/m³'],
     ['reduced','Reduced concentration',guide.zero?'No reduced species initially':text('reduced'),red,'mol/m³'],
     ['area','Electrode area',guide.disk&&!text('area')?'Calculated from disk diameter':text('area'),area,'m²'],
@@ -141,7 +154,7 @@ export function prepare(guide:Guide,base:Experiment) {
   if(issues.length)return {issues,preview};
   const result=structuredClone(base);
   const c=result.configuration as unknown as Configuration;
-  const formulation=profile?profile.slug+'-guided':base.formulation;
+  const formulation=autoPair?autoPair.reduced+'-guided':profile?profile.slug+'-guided':base.formulation;
   if(!Array.isArray(c.species)||c.species.length!==2||!c.reaction?.stoichiometry) {
     fail('compound','Import a valid two-species request before using guided preparation.');
     return {issues,preview};
@@ -152,21 +165,26 @@ export function prepare(guide:Guide,base:Experiment) {
     return {issues,preview};
   }
   const conditions={formulation,phase:'bulk',temperature_K:temperature,electrode_material:text('material'),
-    solvent:text('solvent'),supporting_electrolyte:text('electrolyte'),...(text('buffer')?{buffer:text('buffer')}:{}),...(ph!==undefined?{ph}:{})};
+    solvent:text('solvent'),supporting_electrolyte:text('electrolyte'),...(text('electrolyteConcentration')?{supporting_electrolyte_concentration:text('electrolyteConcentration')}:{}),...(text('buffer')?{buffer:text('buffer')}:{}),...(ph!==undefined?{ph}:{})};
   const source:Source={schema_version:'1.1',source_id:'guided-user-inputs',locator:text('citation')||'Guided experiment entries',
     method:'User-declared values for exploratory execution',version:'1',conditions};
   function assign(p:Parameter,value:number,units:string,basis='not_applicable',method=source.method) {
-    Object.assign(p,{quantity:{schema_version:'1.1',value,units,basis},evidence:'assumed',applicability:'target_conditions',
-      source:{...source,method},applicability_reason:'Declared for this experiment',limitations:['User-declared input; citation is not independently verified']});
+    const mapping:Record<string,Field>={D_ox:'oxD',D_red:'redD',c_ox:'oxidized',c_red:'reduced',E0:'formal',k0:'kinetic',alpha:'alpha',T:'temperature',A:'area',start:'start',vertex:'vertex',scan:'scan'};
+    const field=mapping[p.name];
+    const automatic=field&&!(field==='reduced'&&guide.zero)&&guide.automatic?.applied[field]===text(field)?guide.automatic?.profile.fields[field]:undefined;
+    Object.assign(p,{quantity:{schema_version:'1.1',value,units,basis},evidence:automatic?.evidence==='literature'?'literature':'assumed',origin:'supplied',applicability:'target_conditions',
+      uncertainty:{schema_version:'1.1',kind:'unknown',lower:null,upper:null,correlation_group:null},
+      source:automatic?{...source,source_id:guide.automatic!.profile.version,locator:automatic.locator,method:automatic.method,conditions:{...conditions,screening_evidence:automatic.evidence,property_context:guide.automatic!.profile.context}}:{...source,method},
+      applicability_reason:automatic?'Exploratory source-linked proposal for the reviewed context':'Declared for this experiment',limitations:automatic?.limitations??['User-declared input; citation is not independently verified']});
   }
   const [oxidized,reduced]=pair as [Species,Species];
-  if(profile){
-    const identitySource={...source,source_id:profile.slug+'-profile',locator:profile.locator,method:'Candidate one-electron redox pair confirmed by user'};
+  if(profile||autoPair){
+    const identitySource={...source,source_id:autoPair?guide.automatic!.profile.version:profile!.slug+'-profile',locator:autoPair?.locator??profile!.locator,method:autoPair?.evidence==='assumed'?'Hypothetical electron-only charge-state pair accepted by user':'Candidate one-electron redox pair confirmed by user'};
     [oxidized,reduced].forEach((s,i)=>{
-      Object.assign(s,{species_id:profile.slug+(i?'_radical_anion':'_neutral'),phase:'bulk',charge:-i,identity_state:'user_confirmed',identity_source:identitySource,atoms:{C:10,H:6,O:3}});
+      Object.assign(s,{species_id:autoPair?(i?autoPair.reduced:autoPair.oxidized):profile!.slug+(i?'_radical_anion':'_neutral'),phase:'bulk',charge:autoPair?autoPair.charges[i]:-i,identity_state:'user_confirmed',identity_source:identitySource,atoms:autoPair?.atoms??{C:10,H:6,O:3}});
       s.diffusivity.chemical_id=s.initial_concentration.chemical_id=s.species_id;
     });
-    Object.assign(c.reaction,{reaction_id:profile.slug+'_first_reduction',electrons:1,stoichiometry:{[oxidized.species_id]:-1,[reduced.species_id]:1},source:identitySource});
+    Object.assign(c.reaction,{reaction_id:autoPair?autoPair.reduced+'_one_electron':profile!.slug+'_first_reduction',electrons:1,stoichiometry:{[oxidized.species_id]:-1,[reduced.species_id]:1},source:identitySource});
     Object.assign(c.reaction,{potential_kind:'formal',activity_convention:'concentration_formal',kinetic_model:'concentration_bv'});
     for(const key of ['model_version','standard_state','standard_concentration','activity_coefficients','quotient','waveform_reference'])delete c[key];
     c.assumptions=['closed_outer_boundary','concentration_formal_potential','constant_diffusivity','homogeneous_liquid','no_side_reactions','planar_1d','supporting_electrolyte_no_migration','zero_resistance_and_capacitance'];

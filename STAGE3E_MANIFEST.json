@@ -1,0 +1,14 @@
+{
+  "parent_sha256": "6e3a96ea25fb89e6486645232d772494588c198022e5ada2711bf4baced81a2e",
+  "changed_existing": [
+    "electrochem/domain/schemas.py"
+  ],
+  "files": {
+    "electrochem/presolver/stokes_einstein.py": "ed0ef1d832639676b6370de2d7359a81eadc8ddd66c8a5ffbbcf455e8d20a48c",
+    "electrochem/domain/schemas.py": "d179d115201c835acd55594481164e6263653df11d3b27b9ae14acd919b009d4",
+    "tests/test_stage3e.py": "975e76deb977e61acfc9f817b27970d52d1f02ee232d18144ad371b672bb5d96"
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "tests": "41 passed; 28 Stage3E, 12 Stage3D, 1 Alpha parity",
+  "limitations": "No approved structured-liquid validation registry; all such requests refused. Conditional input bounds only, no model uncertainty."
+}

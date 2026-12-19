@@ -1,0 +1,25 @@
+{
+  "stage": 2,
+  "parent_manifest_sha256": "cb059d87477b5e4973b1d1df6dcf71a3104c1e2fd76c2175917027a93c25e0ac",
+  "new_file_hashes": {
+    "electrochem/domain/__init__.py": "9e8b1b211e3f474fe4b68977ca10f046a47d705a80e12c196fc0d0e62b9c170b",
+    "electrochem/domain/adapters.py": "3ee7b8e191ee4d945c9f603713b7ac0eadc09e2f5e66b736e007b4c8d505f0ae",
+    "electrochem/domain/schemas.py": "1f3ac4d126fce9ec6982f8c40a3118561c9c0b359b9937fe8a03e6f7324f068a",
+    "tests/test_stage2_schemas.py": "bc0a0710149d319a8109f7b93efa2eebbaedf08a71c6197532883b420def0e92",
+    "STAGE2_README.md": "517d5165d43295c20e9506f10b3b01e5975b0cffd279948182ad8cd169cca080"
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "PyYAML": "6.0.3",
+    "pytest": "9.0.2"
+  },
+  "streamlit": null,
+  "locked_python_3_12": "ENVIRONMENT_BLOCKED",
+  "test_log_sha256": "e067409b7b94c5ce4b2daa7fdad08369d8dedbcec4a5fff4984209d133baf902",
+  "test_xml_sha256": "008e96c0b2fc571407f623371c36fb042df03c056425b78f50f63790be1f397a",
+  "scope": "additive schema compatibility increment; no solver changes"
+}

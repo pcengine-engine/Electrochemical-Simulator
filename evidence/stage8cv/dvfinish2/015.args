@@ -1,0 +1,1 @@
+["tests/test_mvp03_acceptance.py::test_A04_analytic_refinement", "tests/test_mvp03_acceptance.py::test_A05_face_flux_both_signs", "tests/test_mvp03_acceptance.py::test_A06_BV_equilibrium"]

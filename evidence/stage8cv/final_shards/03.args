@@ -1,0 +1,7 @@
+tests/test_equation_audit.py::test_fast_exchange_diffusion_limit
+tests/test_equation_audit.py::test_ferrocene_initialization_and_face_boundary
+tests/test_equation_audit.py::test_first_cycle_and_endpoint_detection
+tests/test_equation_audit.py::test_initial_state_legacy_and_invalid_face
+tests/test_equation_audit.py::test_mass_based_ferrocene_ui_connection
+tests/test_equation_audit.py::test_mass_basis_is_not_volume_basis
+tests/test_equation_audit.py::test_transfer_electrochemical_potential_balance

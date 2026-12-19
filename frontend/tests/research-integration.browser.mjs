@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright-core';
+import {mkdir} from 'node:fs/promises';
+import {join} from 'node:path';
+const base=process.env.PHYSIMESH_TEST_URL??'http://127.0.0.1:5174';
+const out=process.env.PHYSIMESH_SCREENSHOTS;
+if(out)await mkdir(out,{recursive:true});
+const browser=await chromium.launch({executablePath:process.env.PHYSIMESH_BROWSER,headless:true});
+try {
+ const page=await browser.newPage({viewport:{width:1450,height:1000},acceptDownloads:true});
+ const errors=[]; page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base+'/#formulation'); await page.getByText('Local API connected',{exact:true}).waitFor();
+ await page.getByLabel('Chemical name or identifier').fill('propanol');await page.getByRole('button',{name:'Recognize',exact:true}).click();
+ await page.getByText('AMBIGUOUS',{exact:false}).first().waitFor();
+ await page.getByRole('button',{name:'Historical NMPI'}).click();await page.getByRole('button',{name:'Review formulation'}).click();
+ await page.getByText('UNRESOLVED',{exact:true}).first().waitFor({timeout:60000});
+ await page.getByRole('button',{name:'Synthetic reference',exact:true}).click();await page.getByRole('button',{name:'Review formulation'}).click();
+ await page.getByText('READY_FOR_REVIEW',{exact:true}).first().waitFor({timeout:60000});
+ await page.getByLabel('Confirm reviewed candidate').check();await page.getByLabel('Accept hypothetical inputs').check();await page.getByRole('button',{name:'Freeze selection'}).click();
+ await page.getByLabel('Consent to independent reference numerical qualification').waitFor({timeout:60000});
+ if(out)await page.screenshot({path:join(out,'formulation.png'),fullPage:true});
+ const download=page.waitForEvent('download'); await page.getByRole('button',{name:'Download JSON'}).last().click(); assert.equal((await download).suggestedFilename(),'formulation-evidence.json');
+ await page.getByRole('link',{name:'Held-out validation',exact:true}).click();
+ await page.getByRole('button',{name:'Load synthetic example'}).click();await page.getByRole('button',{name:'Run held-out validation'}).click();
+ await page.getByRole('heading',{name:'Held-out results'}).waitFor({timeout:320000});
+ await page.getByLabel('Current (A) versus Potential (V)',{exact:true}).waitFor();
+ if(out)await page.screenshot({path:join(out,'heldout.png'),fullPage:true});
+ const archive=page.waitForEvent('download'); await page.getByRole('button',{name:'Download replay bundle'}).click();assert.equal((await archive).suggestedFilename(),'physimesh-heldout.zip');
+ assert.deepEqual(errors,[]); console.log('Combined browser: identity, historical refusal, synthetic freeze, evidence download, held-out execution, plots, ZIP passed');
+} finally {await browser.close();}

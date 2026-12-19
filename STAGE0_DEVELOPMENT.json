@@ -1,0 +1,19 @@
+{
+  "original_manifest": "unchanged historical attribution",
+  "changed_files_sha256": {
+    "electrochem/report.py": "1c0dca04fe295d0ee953f7a9b3c478c4e3b5431c1ce08ff150af05bee5ab8a0d",
+    "tests/test_alpha_qualification.py": "85e466189c1dce1c6e0db29d08fa2471d0db2405a2f25b8cc9e39b216b4fe739",
+    "tests/test_app.py": "8836673d593d57977067c95d2ed1ce5fd5786d37c805c76f89dc62aa1f194db8",
+    "tests/test_equation_audit.py": "f3c06f9cf56b4f8b0b51620b9791bc759a65d8faab54aa834767d5f43c0bd421",
+    "tests/test_mvp03_integration.py": "37f4d0024d1a5b9130080fea1d05336cf13606c43670dbb6f0abaed2c78fabbb",
+    "tests/test_optional_frontend_metadata.py": "39c22209d873c2c786b84f4cb7abd7a759a5d9df463f5a19f459d5af1d029352"
+  },
+  "tests": {
+    "passed": 96,
+    "failed": 3,
+    "skipped": 5,
+    "deselected": 1
+  },
+  "blocker": "archived verification reference source hash no longer matches after report change; regenerate reference before qualification",
+  "physics_changed": false
+}

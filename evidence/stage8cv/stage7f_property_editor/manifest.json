@@ -1,0 +1,17 @@
+{
+  "parent_sha256": "e6dadb5e77f67573da003c78b907a8036a89a2d78996e0689b1260d4d84744f0",
+  "passed": 34,
+  "new_tests": 11,
+  "modified": [
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/formulation_ui.py"
+  ],
+  "added": [
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/property_editor.py",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/property_editor_ui.py",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7f_property_editor.py"
+  ],
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "browser_tested": false,
+  "verdict": "BOUNDED_PROPERTY_EDITOR_PASS"
+}

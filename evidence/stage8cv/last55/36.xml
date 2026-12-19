@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="4.323" timestamp="2026-12-03T15:29:53.139523+00:00" hostname="54483383c834"><testcase classname="tests.test_stage5ev" name="test_reference[merge]" time="3.708"><failure message="FileNotFoundError: [Errno 2] No such file or directory: '../fresh/merge_reference.json'">top = 'merge'
+
+    @pytest.mark.parametrize('top',['chain','merge'])
+    def test_reference(top):
+     q=case(top); o=run_activity_network(q); ref=reference(q,o['time_s'],o['potential_V']); metrics={}
+     for k,v in ref.items():
+      metrics[k]=float(np.max(abs(v-o[k]))); np.testing.assert_allclose(v,o[k],rtol=1e-8,atol=1e-12 if k in ('surface_mol_m3','surface_activities') else 1e-15)
+     audit(effective_request(q),o)
+&gt;    Path('../fresh/'+top+'_reference.json').write_text(json.dumps(metrics,indent=2)); np.savez_compressed('../fresh/'+top+'_reference.npz',**ref)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_stage5ev.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/pathlib/_local.py:557: in write_text
+    return PathBase.write_text(self, data, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:651: in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('../fresh/merge_reference.json'), mode = 'w', buffering = -1
+encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+&gt;       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '../fresh/merge_reference.json'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError</failure></testcase></testsuite></testsuites>

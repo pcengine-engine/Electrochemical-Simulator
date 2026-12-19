@@ -1,0 +1,16 @@
+{
+  "parent_sha256": "e004abcbf61b267c0bcdd208f47d1808930863959fb38c1f936f05bb3bf69d5e",
+  "verdict": "CLOSURE_CANDIDATE_WITH_OPEN_GATES",
+  "passed": 54,
+  "failed": 0,
+  "full_regression": "not run",
+  "browser": "blocked: Streamlit unavailable",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "limitations": [
+    "six additional providers exposed through typed JSON screening only",
+    "no independent applicability qualification",
+    "combined live suite timed out; monitor suite rerun passed",
+    "no frontend acceptance certificate"
+  ]
+}

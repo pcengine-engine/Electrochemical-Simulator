@@ -1,0 +1,19 @@
+{
+  "parent_sha256": "90bd15ac8855e76b87dafcc520cb0a2647512ec850e58b836a97e4cd26bdcaac",
+  "changed_parent_files": [],
+  "new_tests_passed": 11,
+  "regression_passed": 11,
+  "production_qualified_routes": [],
+  "blockers": {
+    "B01": "open: inherited inventory not exhaustive",
+    "B02": "open: review trust not authenticated",
+    "B03": "partial: unknown basis rejected in matching inputs",
+    "B04": "open: semantic dependency validation incomplete"
+  },
+  "new_files": {
+    "electrochem/presolver/matching.py": "b11f942dc4f16b52c9ca5c83e783a385e990b6a75bd4691c7faf1bdbc0c9fcc4",
+    "tests/test_stage3b.py": "5d39579f9841029309c5ca384b93e25f006fe3fb0309aef6eb9781ded72d65b0",
+    "STAGE3B_ROUTE_INVENTORY.csv": "22d5c121eaadc10d556a6f10485cfa908f6a9f95809c31c43a430929db277091",
+    "STAGE3B_READ_AUDIT.txt": "ed19b79a8c581451f7ea47c34e7f8b3e5293fb28d1041e24eeed504b76ce9f9a"
+  }
+}

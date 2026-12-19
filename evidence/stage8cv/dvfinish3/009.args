@@ -1,0 +1,1 @@
+["tests/test_stage5d.py::test_reduction[2]", "tests/test_stage5d.py::test_refinement[domain]", "tests/test_stage5d.py::test_refinement[mesh]"]

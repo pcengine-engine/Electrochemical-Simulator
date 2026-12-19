@@ -1,0 +1,20 @@
+{
+  "parent_sha256": "cae5cf80f95db59820045a1469a9e7c000e52525d24b4f430af50402fb0a8b3a",
+  "status": "BOUNDED_SCIENTIFIC_STORAGE_PASS",
+  "fresh_passed": 6,
+  "full_regression": "outstanding; combined run timed out",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/integrated_qualification.py": "080e34135937c3d9be2e9efc77569f23c2ae1a95c4125ba9b530a062de481f29",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/persistent_jobs.py": "358cbd444ad339fd21b313a23325fc394b240e54cb7636347c0f63613f55322c",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/scientific_results.py": "9a3045ef1325df892b11a48aaa58d19dab403ec12721a6b586ef0d807a097390",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/results_app.py": "64647f47fe8ef1c08a2e26c69287bea6763bdc3115ab551c401d9fefefd4075d",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7e3.py": "539d22d8c33aab8ac4a34ef8b84b041b8746259b883007adce2ab9ba24de62ff",
+    "e3.xml": "4b15c3ece7485da5cc0d931701e811fe040fdaeea5ed76e834701118273fdba2",
+    "e3.log": "28315a742d9c3ad07c01de2c79bb30be603aa850361b97af5541c3056746ef1c",
+    "persistence.xml": "563cd73c30fa86cb3e22682c909b2e1774a0f54ba5d6b2b3c07e15cb487d184c",
+    "persistence.log": "9cdeaad014d7224467dafe5510ea7f5a226f51f83ebbaf1f0f8ef61ad9dd553e",
+    "reg.log": "fba037695f9d42ee23be4b63a5ec614a28819573c737b9a7f5e0a3cfff7659bd"
+  }
+}

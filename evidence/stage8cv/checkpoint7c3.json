@@ -1,0 +1,20 @@
+{
+  "stage": "7C3",
+  "status": "BOUNDED_INCREMENT_PASSED_STAGE_OPEN",
+  "parent_sha256": "1f5783c0fde420cb6e5e531583d794fc76d3db7bb07825a28d68b6510e1a2a33",
+  "parent_entries_preserved": 580,
+  "new_files": {
+    "source/PHYSIMESH_MVP03_SOURCE/STAGE7C3_PLAN.md": "5d083c5075cdb7d7472d042d0e24650ecdaa799d43aa451ed9ac738e597515b1",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/binding.py": "2bcf620b5c46ff121872b27f48f6f41cfd100041c751f4131d30614b3b2c335f",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7c3.py": "c954f3608b9fb01d826fb9d79dbd89b823d1ce11b0e3444e15210d84d1f7056e",
+    "stage7c3.log": "21190362a923ed8688b1e9278bea9ac0934574422a8acadeb48e9e570eb8ac45",
+    "stage7c3.xml": "fe3333c4971029500071a15a2458fe5d1e63230ac8b4abc02f6e9364277a3019"
+  },
+  "passed": 86,
+  "failed": 0,
+  "skipped": 0,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "next": "production evidence applicability remains unresolved; no solver assignment",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q tests/test_stage7c3.py tests/test_stage7c2.py tests/test_stage7c.py tests/test_stage7b.py tests/test_stage7a.py tests/test_stage3e.py --junitxml=../../stage7c3.xml"
+}

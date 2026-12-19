@@ -1,0 +1,14 @@
+{
+  "parent_sha256": "88f6b7ec02edca4f31669e126879bbbc8b6d6c0f76d8448f8953e07351fee508",
+  "verdict": "PARTIAL_INTEGRATION_PASS",
+  "browser_qualified": false,
+  "full_regression": false,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "tests": 36,
+  "limitations": [
+    "Streamlit unavailable",
+    "Remaining property providers not integrated",
+    "Browser and full regression pending"
+  ]
+}

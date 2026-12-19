@@ -1,0 +1,1 @@
+["tests/test_coupled_transport.py::test_detailed_balance[reduced-3]", "tests/test_coupled_transport.py::test_export_phase_units_and_implicit_ec", "tests/test_coupled_transport.py::test_one_environment_reduces_to_legacy"]

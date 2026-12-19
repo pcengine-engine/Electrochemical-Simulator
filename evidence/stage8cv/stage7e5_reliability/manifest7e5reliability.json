@@ -1,0 +1,35 @@
+{
+  "parent_sha256": "ffe60f93bd5577047230b1c0ddc407765cdeb8f8711cdce84388b830e70e4981",
+  "changed": [
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/persistent_jobs.py",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/integrated_qualification.py"
+  ],
+  "added": [
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/worker_guard.py",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7e5_fencing.py"
+  ],
+  "fresh_tests": {
+    "fencing": 7,
+    "live": 4
+  },
+  "verdict": "BOUNDED_RELIABILITY_PASS_WITH_LIMITATIONS",
+  "limitations": [
+    "Linux single server only",
+    "timeout test uses shortened test-only limit",
+    "concurrency test at Store layer",
+    "export stress and full regression outstanding",
+    "no OS power-loss test"
+  ],
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "hashes": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/persistent_jobs.py": "8387d9f620bf3be59bd0b309971dc4445fa745d431a600d894c09ce7f05ff4d2",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/integrated_qualification.py": "f3a5fcd945b9b5be1b0feaeb04872775a73277649ed086b7e61fc5f2808ac4a6",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/worker_guard.py": "6e9cadab96a9a23ef447b67e0072044a7eb2038dea67427b50f9903074c2f98b",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7e5_fencing.py": "9066f973193c7207585317f594707840485a6ad51e305b8594fb828349c1afb8",
+    "fencing.xml": "9d8770ed574b842909fb6aa3a1eec5d5d745655aebc82444077c2de2d551059f",
+    "fencing_final.log": "1b7f04eaf927dd48cacb2326ca16c1b63c343eec521f052a4c47700833e03073",
+    "live_final.xml": "1b56f6e68c3e2cbc099419f34fad1296ede2a61fdf1883dfbcb8eb4ad18c5063",
+    "live_final.log": "fb139158512aad1fba56df1bf1ecea9c34953e0899728c57fdab232c5fd3a5e7"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "corners": 64,
+  "minimum": [
+    3.1580081792588402e-21,
+    1.6600445002424721e-21,
+    0.3006953818891972
+  ],
+  "maximum": [
+    4.1616986497197305e-21,
+    2.179736915261829e-21,
+    0.31552795318152416
+  ],
+  "status": "SAMPLED_NOT_GUARANTEED",
+  "fresh_tests": 10,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false
+}

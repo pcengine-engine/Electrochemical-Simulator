@@ -1,0 +1,1 @@
+Stage 7E-V regression reconciliation: 882 unique outcomes. Extended backend qualification remains outstanding. No source changes. Original failed attempts retained; two output-directory failures rerun after creating ../fresh. Historical numerical and installer failures retained. NOT_VALIDATED; predictive authorization false.

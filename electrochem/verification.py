@@ -18,7 +18,7 @@ def canonical(config):return json.dumps(config,sort_keys=True,separators=(',',':
 
 
 def source_hashes():
-    return {str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((ROOT/'electrochem').glob('*.py'))}
+    return {p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((ROOT/'electrochem').glob('*.py'))}
 
 
 def physical_hash(config):
@@ -243,8 +243,8 @@ class VerificationRunner:
                 c=record['configuration'];w.writerow({'label':record['label'],'grid_cells':c['numerics']['grid_points'],'dt_s':c['numerics']['time_step_s'],'domain_um':c['cell']['diffusion_domain_um'],'dx_m':record['dx_m'],'runtime_s':record['runtime_s'],'result_storage_bytes':record['result_storage_bytes'],'physical_hash':record['physical_config_sha256'],**record['qois']})
         if 'spatial' not in report:return
         import matplotlib.pyplot as plt
-        for key,xkey,xlabel in [('spatial','grid_points','Cells'),('temporal','time_step_s','Time step (s)'),('domain','diffusion_domain_um','Domain thickness (µm)')]:
+        for key,xkey,xlabel in [('spatial','grid_points','Cells'),('temporal','time_step_s','Time step (s)'),('domain','diffusion_domain_um','Domain thickness (Âµm)')]:
             fig,axes=plt.subplots(1,2,figsize=(10,4));labels=report[key]['labels'];records=[self.records[s] for s in labels];x=[r['configuration']['numerics' if key!='domain' else 'cell'][xkey] for r in records]
             axes[0].plot(x,[r['qois']['anodic_peak_A'] for r in records],'o-');axes[0].set(xlabel=xlabel,ylabel='Anodic peak (A)')
             axes[1].plot(x,[r['qois']['peak_separation_V'] for r in records],'o-');axes[1].set(xlabel=xlabel,ylabel='Peak separation (V)')
-            fig.suptitle(key+' convergence — '+report[key]['status']);fig.tight_layout();fig.savefig(self.output/(key+'_convergence.png'),dpi=150);plt.close(fig)
+            fig.suptitle(key+' convergence â€” '+report[key]['status']);fig.tight_layout();fig.savefig(self.output/(key+'_convergence.png'),dpi=150);plt.close(fig)

@@ -1,0 +1,22 @@
+# PHYSIMESH Combined integration
+
+Base: generalized Beta local commit `d864c0e`; integrated Main commit `355411e`. The combined Git checkout preserves Beta's generalized authorization, worker, microemulsion, API, gateway, and React visualization code. 2,105 Main-only tracked files were copied, including its standalone scientific workbench, held-out validation, formulation intelligence, test fixtures, and historical evidence. Both TEMPO cases are in `examples/tempo_test_cases/`.
+
+## Workbench
+
+Run `npm ci` and `npm run build` under `frontend/`. On Windows with WSL Ubuntu and a prepared Linux Python 3.12 environment, run `scripts/launch_combined.ps1 -LinuxPython /path/to/venv/bin/python`. The current local installation uses `/tmp/physimesh-web-venv/bin/python`. On Linux, install the Beta dependency lock using `scripts/install_beta.sh`. The launcher uses a private Linux SQLite state path, random loopback token, and Windows Node gateway. React is served at port 5174 and guided Streamlit at 8712. The retained Alpha CV workbench is available independently via `python -m streamlit run app.py` from the combined root.
+
+## Functions
+
+- **Chemical formulation:** deterministic identity lookup, registry alternatives, candidate compatibility, evidence matching, ranking, unresolved properties, property screening, confirmation and immutable export/replay. The retained reference handoff can submit the authorized synthetic reference for existing numerical qualification. Other formulation candidates require separately authorized Beta scientific requests.
+- **Held-out validation:** fit k0 and EC loss on two or more training scan rates; score an entirely separate scan rate, including replicates. Optional matched blanks, acceptance limits, waveform and peak errors, residuals, replicate variability and replay ZIP are retained. The React API accepts embedded CSV and configuration JSON; the Main CLI and Streamlit retain the existing file-based workflow.
+- **Executor:** retain Beta worker and job history, loopback authorization, generalized formal/constant-activity CV, O/W, W/O and bicontinuous routes, scientific reports and uncertainty workflows. Held-out fitting uses the existing shared worker slot, Linux parent-death fence, resource limits and online API envelope.
+- **Scientific evidence:** preserved historical reports remain source-specific. Alpha numerical qualification refuses a changed source until a fresh acceptance certificate and independently converged reference are produced. Experimental validity remains NOT_VALIDATED and predictive authorization false.
+
+## Verification commands
+
+`npm run build`, `npm test`, `node frontend/tests/research-integration.browser.mjs` with `PHYSIMESH_TEST_URL`, `PHYSIMESH_BROWSER` and optionally `PHYSIMESH_SCREENSHOTS` configured. Linux Python: `python -m pytest -q tests/test_formulation_intelligence.py tests/test_heldout_cv.py verification/microemulsion/test_models.py tests/test_research_integration.py`; full suite: `python -m pytest -n 4 --dist loadfile -q -p no:cacheprovider`.
+
+The first combined focused run passed 43 tests and six subtests. The React build and all seven Node unit tests passed. The final new API suite passed all three tests. Chromium acceptance passed identity recognition, historical refusal, synthetic freeze, exact evidence download, held-out execution, plots and ZIP export. Full collection found 1,028 tests. The final full Linux run completed in 1170.28 s with 1,020 passed, 7 failed, 1 skipped and 6 subtests passed. Failures were three Alpha control fault-injection tests, one Alpha live UI numerical verification, one historical Alpha reference/optimizer source-hash test, and two WSL fencing tests (parent-death and memory allocation enforcement). The mandatory acceptance certificate was regenerated from the final JUnit (19 passed, A15 conditional skip); the historical certificate is preserved. Fresh reference and optimizer qualification remain open. See .runtime/combined-final.log and combined-final.xml.
+
+Retained Beta live integration: two of three tests passed; seeded reference uncertainty reproduced SQLITE_PROTOCOL on WSL. The microemulsion browser check passed all three morphology reviews, O/W execution, concentration and exchange views, 3D rendering and JSON download. Both TEMPO configurations simulated 901 points each in the combined source; standalone Alpha AppTest reported zero errors.

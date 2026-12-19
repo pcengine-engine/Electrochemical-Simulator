@@ -1,0 +1,17 @@
+{
+  "parent_sha256": "f61297af2749aa491c98fae8a7b04e21854dccd8bdd2e41600fbf22cca5ae7c9",
+  "fresh_passed": 9,
+  "guided": 7,
+  "client": 2,
+  "browser_tested": false,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "modified": [
+    "app_stage7f.py"
+  ],
+  "limitations": [
+    "guided reference template only",
+    "Streamlit unavailable",
+    "no full regression"
+  ]
+}

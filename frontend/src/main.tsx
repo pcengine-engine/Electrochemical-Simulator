@@ -1,9 +1,9 @@
 import {lazy,Suspense,useEffect,useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {api,type Job,type Result} from './api';
+import {api,download,type Job,type JobStorage,type Result} from './api';
 import {initial} from './examples';
 import type {Reviewed} from './Builder';
-import {Boundary,Data,Empty,ErrorText,Panel,Status} from './ui';
+import {Boundary,Data,Empty,ErrorText,Panel,Status,useAction} from './ui';
 import {useJob} from './run';
 import {recent} from './recent';
 import './styles.css';
@@ -13,12 +13,15 @@ const Studio=lazy(()=>import('./Studio').then(m=>({default:m.Studio})));
 const Reports=lazy(()=>import('./Analysis').then(m=>({default:m.Reports})));
 const Comparisons=lazy(()=>import('./Analysis').then(m=>({default:m.Comparisons})));
 const Uncertainty=lazy(()=>import('./Analysis').then(m=>({default:m.Uncertainty})));
+const FormulationIntelligence=lazy(()=>import('./ResearchIntegration').then(m=>({default:m.FormulationIntelligence})));
+const HeldoutValidation=lazy(()=>import('./ResearchIntegration').then(m=>({default:m.HeldoutValidation})));
 const Microemulsion=lazy(()=>import('./Microemulsion'));
-const Formulation=lazy(()=>import('./Formulation'));
 const nav=[
   ['overview','Overview','M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z'],
   ['experiment','Experiment builder','M8 3h8 M10 3v7L4 20h16l-6-10V3 M8 15h8'],
   ['presolver','Presolver','M4 7h16 M4 17h16 M8 4v6 M15 14v6'],
+  ['formulation','Chemical formulation','M4 5h16v14H4z M8 9h8 M8 15h8'],
+  ['heldout','Held-out validation','M4 4v16h16 M7 15l4-5 4 3 4-7'],
   ['studio','Simulation studio','M3 12h4l3-7 4 14 3-7h4'],
   ['microemulsion','Microemulsion Studio','M7 3C5 7 3 9 3 12a4 4 0 0 0 8 0c0-3-2-5-4-9Z M17 8c-2 4-4 6-4 9a4 4 0 0 0 8 0c0-3-2-5-4-9Z'],
   ['results','Results explorer','M4 4v16h16 M7 15l4-4 3 2 5-7'],
@@ -37,6 +40,8 @@ const guide:Record<Page,string>={
   overview:'Configure, run, and analyze planar electrochemical simulations.',
   experiment:'Configure a source-backed planar single-pair experiment.',
   presolver:'Inspect conditional property estimates and scientific authorization.',
+  formulation:'Review chemical identities, formulation compatibility, evidence and solver handoff.',
+  heldout:'Fit training scan rates and score predictions against an independent rate.',
   studio:'Monitor execution and explore saved concentration fields.',
   microemulsion:'Configure, run, and inspect oil-in-water, water-in-oil, and bicontinuous simulations.',
   results:'Inspect waveform, transport, and verification evidence.',
@@ -45,6 +50,24 @@ const guide:Record<Page,string>={
   comparisons:'Compare supported solutions and supplied measurements.',
   reports:'Review and download canonical, source-bound reports.'
 };
+
+function SimulationStorage(){
+  const [storage,setStorage]=useState<JobStorage>();
+  const action=useAction();
+  const refresh=()=>api.storage().then(setStorage);
+  useEffect(()=>{void action.run(refresh);},[]);
+  const mib=(bytes:number)=>(bytes/1024**2).toFixed(1)+' MiB';
+  return <Panel title="Simulation storage" action={<button disabled={action.busy} onClick={()=>action.run(refresh)}>Refresh</button>}>
+    <ErrorText error={action.error}/>
+    {storage&&<>
+      <p>{mib(storage.used_bytes)} / {mib(storage.budget_bytes)} active storage · {mib(storage.free_bytes)} disk free</p>
+      <progress max={storage.budget_bytes} value={storage.used_bytes}/>
+      <div className="row"><button disabled={action.busy||!storage.jobs.some(job=>['failed','cancelled'].includes(job.state))} onClick={()=>{if(window.confirm('Permanently delete failed and cancelled simulations?'))void action.run(async()=>{await api.purgeFailed();await refresh();});}}>Delete failed and cancelled</button></div>
+      <details open><summary>Stored simulations ({storage.jobs.length})</summary><div className="history">{storage.jobs.map(item=><div className="history-row" key={item.id}><span className="mono wrap">{item.id}</span><Status state={item.state}/>{item.state==='succeeded'&&<button disabled={action.busy} onClick={()=>action.run(async()=>{await api.archiveJob(item.id);await refresh();})}>Archive</button>}</div>)}</div></details>
+      <details><summary>Archived simulations ({storage.archives.length})</summary><div className="history">{storage.archives.map(item=><div className="history-row" key={item.id}><span className="mono wrap">{item.id}</span><span>{mib(item.bytes)}</span><button disabled={action.busy} onClick={()=>action.run(()=>download(api.archivedJob(item.id),item.id+'.sqlite'))}>Download archive</button></div>)}</div></details>
+    </>}
+  </Panel>;
+}
 
 function Overview({known,job,open,health,contract}:{known:string[];job?:Job;open:(id:string)=>void;health?:Record<string,unknown>;contract?:Record<string,unknown>}) {
   const [history,setHistory]=useState<Job[]>();
@@ -62,6 +85,7 @@ function Overview({known,job,open,health,contract}:{known:string[];job?:Job;open
       <Panel title="Qualification"><Status state={String(contract?.qualification_status??'Unavailable')}/><p className="muted">{String(health?.experimental_validity??'Awaiting API status')}</p><details><summary>Release contract</summary><Data value={contract}/></details></Panel>
       <Panel title="Analysis"><div className="link-list"><a href="#results">Results explorer <span>→</span></a><a href="#comparisons">Compare simulations and data <span>→</span></a><a href="#reports">Open scientific reports <span>→</span></a></div></Panel>
     </div>
+    <SimulationStorage/>
     <Panel title="Generalized simulation history" action={<span className="muted">This browser</span>}>{known.length?<div className="history">{known.map(id=><button key={id} onClick={()=>open(id)}><span className="mono wrap">{id}</span><Status state={job?.id===id?job.state:'Saved ID'}/><span>Open →</span></button>)}</div>:<Empty>No generalized runs yet. Start a reviewed experiment to add it here.</Empty>}</Panel>
     <Panel title="Reference simulation history"><ErrorText error={historyError}/>{history?.length?<div className="history">{history.map(item=><div className="history-row" key={item.id}><span className="mono wrap">{item.id}</span><Status state={item.state}/></div>)}</div>:<Empty>{history?'No reference runs available.':'Waiting for reference history.'}</Empty>}</Panel>
     <div className="report-grid">{(['reports','comparisons'] as const).map(kind=>{
@@ -123,8 +147,9 @@ function App(){
       {['studio','results','diagnostics'].includes(page)&&<form className="row" onSubmit={e=>{e.preventDefault();setId(entry.trim());poll.refresh();}}><input aria-label="Generalized run ID" value={entry} onChange={e=>setEntry(e.target.value)} placeholder="Generalized run ID"/><button disabled={!entry.trim()}>Open run</button></form>}</div>
       <Boundary key={page}><Suspense fallback={<Empty>Loading workspace…</Empty>}>
         {page==='overview'&&<Overview known={known} job={poll.job} open={open} health={health} contract={contract}/>}
+        {page==='formulation'&&<FormulationIntelligence/>}
+        {page==='heldout'&&<HeldoutValidation/>}
         {page==='microemulsion'&&<Microemulsion/>}
-        {page==='presolver'&&<Formulation/>}
         {(page==='experiment'||page==='presolver')&&<Builder raw={raw} setRaw={setRaw} reviewed={reviewed} setReviewed={setReviewed} onStart={started} presolver={page==='presolver'}/>}
         {(page==='studio'||page==='results'||page==='diagnostics')&&<><ErrorText error={poll.error??(result?.id===id?result.error:undefined)}/><Studio key={id} job={poll.job} result={result?.id===id?result.data:undefined} view={page} id={id} onCancel={poll.refresh}/></>}
         {page==='uncertainty'&&<Uncertainty/>}{page==='comparisons'&&<Comparisons id={id}/>}

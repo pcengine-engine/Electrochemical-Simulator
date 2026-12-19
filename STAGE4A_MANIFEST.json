@@ -1,0 +1,14 @@
+{
+  "parent_sha256": "b62c0f2e31388f7d99a78bb988962d62b35b1d229a024fa4d16b84bf22b6e722",
+  "unchanged_parent_files": 298,
+  "new_files": {
+    "electrochem/domain/morphology.py": "67b3200a03fb90baa0678638c126bd495feb8da1d52256ca404e075d67b90c2a",
+    "electrochem/domain/model_bridge.py": "ce57587a5690c1f9ad1d4fd4262505fbbb713f6b66ce68c0aafdcf9c6ae1de6d",
+    "tests/test_stage4a.py": "b8930d419a5b1234495038d658a5e2850034a7913c764e5d30df37e4ab84e6d7"
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "streamlit_available": false,
+  "test_log_sha256": "79dc4189d64a7673c70e7949a60e484c5080d1eee9d31b88014b1e173b51a330",
+  "tests": "24 passed, 10 deselected",
+  "status": "bounded observation contract; no solver integration"
+}

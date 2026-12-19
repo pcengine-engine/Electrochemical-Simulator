@@ -1,0 +1,2 @@
+tests/test_optional_frontend_metadata.py::test_installed_streamlit_metadata
+tests/test_optional_frontend_metadata.py::test_missing_streamlit_metadata

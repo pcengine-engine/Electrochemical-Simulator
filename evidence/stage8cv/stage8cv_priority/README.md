@@ -1,0 +1,1 @@
+Stage 8C-V priority checkpoint. Correlated 256/256, Sobol 148/1024. Source unchanged. One execution timed out; resumed successfully. Prefix screen in screen.json; no formal convergence claim. No fresh regression, API or sensitivity coefficient qualification. NOT_VALIDATED, predictive authorization false.

@@ -1,0 +1,1 @@
+["tests/test_equation_audit.py::test_initial_state_legacy_and_invalid_face", "tests/test_equation_audit.py::test_mass_based_ferrocene_ui_connection", "tests/test_equation_audit.py::test_mass_basis_is_not_volume_basis"]

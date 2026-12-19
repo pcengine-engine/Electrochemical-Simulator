@@ -1,5 +1,15 @@
 export type JobState = 'queued'|'running'|'cancelling'|'cancelled'|'succeeded'|'failed'|'interrupted';
 export interface Job { id: string; state: JobState; created_at?: number; failure?: string|null; milestones?: unknown[]; result_sha256?: string|null; elapsed_seconds?: number|null; progress?: unknown; }
+export interface JobStorage {
+  used_bytes:number;budget_bytes:number;free_bytes:number;pending_jobs:number;
+  reserve_bytes:number;min_free_bytes:number;
+  jobs:{id:string;state:JobState;created:number;kind:{generalized:boolean;uncertainty:boolean}}[];
+  archives:{id:string;bytes:number}[];
+}
+export interface ChemicalIdentity {canonical_id:string;name:string;formula:string;charge:number;locator:string;confirmation:string;molecular_weight_g_mol?:number;smiles?:string;inchikey?:string;retrieved_at?:string}
+export interface ChemicalLookup {status:string;source:string;candidates:ChemicalIdentity[];message?:string;truncated?:boolean}
+export interface PropertySuggestion {value:string;evidence:'literature'|'assumed'|'estimated';locator:string;method:string;uncertainty:string;limitations:string[]}
+export interface PropertyProfile {chemical_id:string;source:string;context:Record<string,string>;pair:{oxidized:string;reduced:string;charges:[number,number];atoms:Record<string,number>;name:string;locator:string;direction?:'oxidation'|'reduction';evidence?:'literature'|'assumed'}|null;fields:Record<string,PropertySuggestion>;notes:string[];descriptors:Record<string,unknown>;descriptor_locator:string;screening:unknown;version:string}
 export interface Experiment {
   configuration: Record<string, unknown>; formulation: string;
   formulation_context?: Record<string,unknown>|null; exploratory_consent: boolean;
@@ -40,7 +50,7 @@ export class ApiError extends Error {
     super('HTTP '+status+' · '+(typeof detail==='string'?detail:JSON.stringify(detail)));
   }
 }
-export async function response(path:string, body?:unknown, signal?:AbortSignal) {
+async function response(path:string, body?:unknown, signal?:AbortSignal) {
   let res:Response;
   try {
     res = await fetch('/api'+path,{method:body===undefined?'GET':'POST',signal,
@@ -63,6 +73,20 @@ const uncertain=(id:string)=>'/v1/uncertainty/jobs/'+encodeURIComponent(id);
 const reference=(id:string)=>'/v1/jobs/'+encodeURIComponent(id);
 export const active=(state:JobState)=>['queued','running','cancelling'].includes(state);
 export const api = {
+  storage:()=>json<JobStorage>('/v1/storage'),
+  archiveJob:(id:string)=>json<{id:string;bytes:number}>('/v1/storage/archive/'+encodeURIComponent(id),{}),
+  purgeFailed:()=>json<{deleted:string[]}>('/v1/storage/purge-failed',{}),
+  archivedJob:(id:string)=>response('/v1/storage/archive/'+encodeURIComponent(id)),
+  formulationExamples:()=>json<Record<string,unknown>>('/v1/integration/formulation/examples'),
+  recognize:(query:string,signal?:AbortSignal)=>json<ChemicalLookup>('/v1/integration/formulation/recognize',{query},signal),
+  compoundProperties:(chemical_id:string,context:Record<string,string>,signal?:AbortSignal)=>json<PropertyProfile>('/v1/integration/formulation/properties',{chemical_id,context},signal),
+  formulationReview:(request:unknown)=>json<any>('/v1/integration/formulation/review',{request}),
+  formulationFreeze:(body:unknown)=>json<any>('/v1/integration/formulation/freeze',body),
+  formulationReplay:(bundle_json:string)=>json<any>('/v1/integration/formulation/replay',{bundle_json}),
+  heldoutExample:()=>json<any>('/v1/integration/heldout/example'),
+  heldoutValidate:(experiment:unknown)=>json<any>('/v1/integration/heldout/validate',{experiment}),
+  referenceJob:(id:string)=>json<Job>(reference(id)),
+  submitReference:(body:unknown)=>json<Job>('/v1/jobs',body),
   status:(s?:AbortSignal)=>json<Record<string,unknown>>('/v1/status',undefined,s),
   reference:()=>json<{raw:string;configuration_sha256:string}>('/v1/reference'),
   contract:(s?:AbortSignal)=>json<Record<string,unknown>>('/v1/beta/contract',undefined,s),

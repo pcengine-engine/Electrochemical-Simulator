@@ -1,0 +1,93 @@
+{
+  "name": "TMAP-TEMPO F2 baseline",
+  "electrolyte": {
+    "type": "microemulsion",
+    "temperature_K": 298.15,
+    "redox_concentration_M": 0.001,
+    "conductivity_S_m": 3.0,
+    "redox_accessible_fraction": 1.0,
+    "chemical_loss_rate_s": 0.0,
+    "background": {
+      "cathodic_onset_V": -1.8,
+      "cathodic_scale_A_m2": 0.0,
+      "cathodic_slope_V": 0.1
+    },
+    "solvent": "Water / toluene / Triton X-100",
+    "salt": "NaCl (1 M aqueous stock), pH 7",
+    "redox_species": "TMAP-TEMPO chloride",
+    "composition_basis": "mass_fraction",
+    "components": {
+      "water": 0.72,
+      "toluene": 0.013,
+      "Triton_X_100": 0.267
+    },
+    "cosurfactant_identity": "None",
+    "redox_concentration_M_total": 0.1,
+    "conductivity_model": {
+      "mode": "measured"
+    },
+    "conductivity_provenance": "Illustrative input",
+    "conductivity_source": "Assumed F2 microemulsion conductivity at 298.15 K and pH 7"
+  },
+  "electrode": {
+    "material": "Glassy carbon",
+    "geometry": "planar_disk",
+    "radius_mm": 1.5,
+    "kinetic_active_fraction": 1.0,
+    "electron_transfer_k0_m_s": 0.000102,
+    "transfer_coefficient": 0.424,
+    "double_layer_capacitance_F_m2": 0.2,
+    "counter_material": "Platinum"
+  },
+  "cell": {
+    "electrolyte_volume_mL": 20,
+    "diffusion_domain_um": 600.0,
+    "electrode_spacing_mm": 3,
+    "uncompensated_resistance_ohm": 20,
+    "resistance_mode": "manual",
+    "shape": "Vial"
+  },
+  "cv": {
+    "reference_electrode": "SHE",
+    "start_V": 0.55,
+    "vertex_V": 1.0,
+    "end_V": 0.55,
+    "scan_rate_V_s": 0.1,
+    "cycles": 1
+  },
+  "redox": {
+    "electrons": 1,
+    "formal_potential_V": 0.81,
+    "diffusion_oxidized_m2_s": 1.5e-10,
+    "diffusion_reduced_m2_s": 2e-10,
+    "initial_state": "reduced",
+    "initial_reduced_fraction": 1.0,
+    "oxidized_charge": 2,
+    "reduced_charge": 1
+  },
+  "numerics": {
+    "grid_points": 240,
+    "time_step_s": 0.01,
+    "electrode_boundary": "linear_face",
+    "potential_root_tolerance_V": 1e-13
+  },
+  "transport": {
+    "mode": "phase_resolved",
+    "reference_environment": "bulk",
+    "electrode_environment": "bulk",
+    "environments": [
+      {
+        "name": "bulk",
+        "fraction": 1.0,
+        "partition_oxidized": 1.0,
+        "partition_reduced": 1.0,
+        "diffusion_oxidized_m2_s": 1.5e-10,
+        "diffusion_reduced_m2_s": 2e-10
+      }
+    ],
+    "exchange": []
+  },
+  "parameter_provenance": {
+    "source": "Liu et al. 2019 aqueous TMAP-TEMPO data; assumed F2 transport, conductivity and resistance; experimentally unvalidated"
+  }
+}

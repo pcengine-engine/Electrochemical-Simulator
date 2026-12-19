@@ -1,0 +1,39 @@
+{
+  "data_origin": "synthetic",
+  "holdout_scan_rate_V_s": 0.1,
+  "limits": {
+    "waveform_rmse_A": 2e-08,
+    "peak_current_error_A": 5e-08,
+    "peak_potential_error_V": 0.012
+  },
+  "datasets": [
+    {
+      "label": "50 mV/s",
+      "config": "scan_01.json",
+      "csv": "scan_01.csv",
+      "blank": "scan_01_blank.csv",
+      "noise_sigma_A": 2e-09
+    },
+    {
+      "label": "150 mV/s",
+      "config": "scan_02.json",
+      "csv": "scan_02.csv",
+      "blank": "scan_02_blank.csv",
+      "noise_sigma_A": 2e-09
+    },
+    {
+      "label": "100 mV/s \u00b7 A",
+      "config": "scan_03.json",
+      "csv": "scan_03.csv",
+      "blank": "scan_03_blank.csv",
+      "noise_sigma_A": 2e-09
+    },
+    {
+      "label": "100 mV/s \u00b7 B",
+      "config": "scan_04.json",
+      "csv": "scan_04.csv",
+      "blank": "scan_04_blank.csv",
+      "noise_sigma_A": 2e-09
+    }
+  ]
+}

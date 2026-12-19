@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="0.682" timestamp="2026-12-04T05:01:58.444835+00:00" hostname="4921638e5037"><testcase classname="" name="tests.test_stage8c_uncertainty" time="0.000"><error message="collection failure">ImportError while importing test module '/mnt/data/8c/source/PHYSIMESH_MVP03_SOURCE/tests/test_stage8c_uncertainty.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_stage8c_uncertainty.py:3: in &lt;module&gt;
+    from electrochem.uncertainty import propagate,study,reference_request
+E   ImportError: cannot import name 'propagate' from 'electrochem.uncertainty' (/mnt/data/8c/source/PHYSIMESH_MVP03_SOURCE/electrochem/uncertainty/__init__.py)</error></testcase></testsuite></testsuites>

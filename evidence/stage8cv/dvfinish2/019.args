@@ -1,0 +1,1 @@
+["tests/test_mvp03_acceptance.py::test_A16_peak_resolution_and_nonuniform_sampling", "tests/test_mvp03_acceptance.py::test_A17_deterministic_selection_and_refusal", "tests/test_mvp03_acceptance.py::test_A18_immutable_reproducibility"]

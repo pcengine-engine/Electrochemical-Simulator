@@ -1,0 +1,1 @@
+["tests/test_coupled_transport.py::test_partition_equilibrium_no_electrode_perturbation", "tests/test_coupled_transport.py::test_partition_transfer_and_finite_validation", "tests/test_coupled_transport.py::test_separate_partition_and_transport_influence"]

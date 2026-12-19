@@ -1,0 +1,26 @@
+{
+  "status": "QUALIFICATION_INCOMPLETE",
+  "parent_sha256": "56697e19a461068e9ddb54802f01691b0eb027c4a6ad4d9d001643227d087d72",
+  "fresh_tests": {
+    "passed": 10,
+    "failed": 0
+  },
+  "completed": [
+    "Gaussian copula sampling with latent correlation validation",
+    "independent-input Sobol estimators analytical additive benchmark",
+    "prefix stability screening analytical tests",
+    "nonlinear regression"
+  ],
+  "outstanding": [
+    "actual 128-sample campaign timed out without saved results",
+    "adaptive sampling",
+    "actual correlated and Sobol solver campaigns",
+    "three-level numerical and domain convergence",
+    "nonlinear interval bounds",
+    "authenticated API",
+    "full regression",
+    "Stage 8A\u20138B closure"
+  ],
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false
+}

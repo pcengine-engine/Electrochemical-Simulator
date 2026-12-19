@@ -1,0 +1,6 @@
+tests/test_model.py::test_conductivity
+tests/test_model.py::test_conservation_no_loss
+tests/test_model.py::test_fraction_validation
+tests/test_model.py::test_loading_and_nominal_concentration
+tests/test_model.py::test_loss_reduces_inventory
+tests/test_model.py::test_waveform

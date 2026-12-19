@@ -1,0 +1,14 @@
+{
+  "stage": "7D3",
+  "parent_sha256": "2892cc29e4295964114a45d15005013f782382af76be08a6bedb9afbe0661fb4",
+  "status": "BOUNDED_PHYSICS_PASS",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/scientific_verification.py": "fda4d6aad63eb45ec05898fa818bbde09b23f10671c16da2157c1973d5e9b685",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7d3.py": "f1475045f8880807fff6ee5c690e21bf04d413ca3340836232a66e32b827e4a2",
+    "physics.json": "71525a818ffdc93584418471d1a02a866401e3e4f5b548349854ac6f89c3a0cf",
+    "d3.xml": "b392c49e6b35a5f506630af65ca6d690d1ce44456cd0bef813ab202e82764581",
+    "d3.log": "1288de6c238a55eb44f9a99721897589b04ba85cd166582b02a2126f8ce8787c"
+  }
+}

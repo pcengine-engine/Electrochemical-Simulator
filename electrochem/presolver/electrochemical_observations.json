@@ -1,0 +1,22 @@
+[
+  {
+    "chemical_id": "pubchem:2724126",
+    "solvent": "acetonitrile",
+    "electrolyte": "tetrabutylammonium hexafluorophosphate",
+    "electrolyte_concentration_mol_m3": 100,
+    "material": "glassy carbon",
+    "reference": "Fc/Fc+",
+    "temperature_K": 298.15,
+    "temperature_assumed": true,
+    "oxidized_concentration_mol_m3": 0,
+    "reduced_concentration_mol_m3": 1,
+    "direction": "oxidation",
+    "pair": {"oxidized": "tempo_oxoammonium", "reduced": "tempo_radical", "name": "TEMPO+/TEMPO"},
+    "source": "https://doi.org/10.1149/1945-7111/ad30d2",
+    "measurements": {
+      "formal": {"value": "0.17 V", "method": "Table I half-wave potential used as a formal-potential approximation"},
+      "redD": {"value": "2.20e-9 m2/s", "method": "Table I CV-derived neutral-species diffusivity"},
+      "kinetic": {"value": "6.74e-7 m/s", "method": "Table I RDE-derived heterogeneous rate constant", "limitations": ["Transfer to planar CV is exploratory."]}
+    }
+  }
+]

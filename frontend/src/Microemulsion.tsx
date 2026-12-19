@@ -1,5 +1,7 @@
 import {lazy,Suspense,useEffect,useState} from 'react';
-import {api,active,download,save,type Arrays,type Authorization,type Experiment,type Result} from './api';
+import {api,active,download,save,type Arrays,type Authorization,type Experiment,type Result,type ChemicalIdentity} from './api';
+import ChemicalLookup from './ChemicalLookup';
+import {evaluateMicroemulsion,type MicroInputs} from './microemulsionProperties';
 import {Data,Empty,ErrorText,Panel,Status,number,useAction} from './ui';
 import {useJob} from './run';
 import Plot from './charts/Plot';
@@ -14,7 +16,8 @@ const labels:Record<string,string>={microemulsion_ow:'Oil-in-water',microemulsio
 const groups=[
   ['Formulation',['water','oil','surfactant_identity','surfactant_concentration','cosurfactant_identity','cosurfactant_concentration','pressure','interfacial_tension']],
   ['Microstructure',['droplet_bins','bicontinuous_area_density','connected_transport_factors','electrode_phase']],
-  ['Electrochemistry',['oxidized','reduced','electrons','formal_potential','reference_electrode','temperature','electrode_area','rate_constant','transfer_coefficient','start','vertex','scan_rate']],
+  ['Redox species',['oxidized','reduced']],
+  ['Electrochemistry',['electrons','formal_potential','reference_electrode','temperature','electrode_area','rate_constant','transfer_coefficient','start','vertex','scan_rate']],
   ['Numerical grid',['length','time_step','grid_points']]
 ] as const;
 const name=(key:string)=>key.replaceAll('_',' ');
@@ -27,7 +30,7 @@ function Field({label,value,change}:{label:string;value:unknown;change:(value:un
     const object=value as Record<string,unknown>;
     if(typeof object.value==='number'&&typeof object.units==='string')
       return <label>{label} ({object.units})<input type="number" step="any" required value={Number.isFinite(object.value)?object.value:''} onChange={e=>change({...object,value:e.currentTarget.valueAsNumber})}/></label>;
-    return <fieldset><legend>{label}</legend><div className="form-grid">{Object.entries(object).map(([key,item])=><Field key={key} label={name(key)} value={item} change={next=>change({...object,[key]:next})}/>)}</div></fieldset>;
+    return <fieldset><legend>{label}</legend><div className="form-grid micro-fields">{Object.entries(object).map(([key,item])=><Field key={key} label={name(key)} value={item} change={next=>change({...object,[key]:next})}/>)}</div></fieldset>;
   }
   if(typeof value==='number')return <label>{label}<input type="number" step="1" required value={Number.isFinite(value)?value:''} onChange={e=>change(e.currentTarget.valueAsNumber)}/></label>;
   return <label>{label}<input value={String(value??'')} onChange={e=>change(e.target.value)}/></label>;
@@ -92,6 +95,11 @@ function Results({result,id}:{result:Result;id:string}){
 const readLastRun=()=>{try{return localStorage.getItem('physimesh.microemulsion.last')??'';}catch{return '';}};
 export default function Microemulsion(){
   const [draft,setDraft]=useState<Experiment>(()=>({...structuredClone(ow),assumed_consent:false,exploratory_consent:false} as Experiment));
+  const [inputs,setInputs]=useState<MicroInputs>({compound:'',water:'water',oil:'n-hexadecane',electrolyte:'0.1 M KCl',surfactant:'Hypothetical nonionic surfactant'});
+  const [identity,setIdentity]=useState<ChemicalIdentity>();
+  const [evaluation,setEvaluation]=useState<Awaited<ReturnType<typeof evaluateMicroemulsion>>>();
+  const [ready,setReady]=useState(false);
+  const [confirmed,setConfirmed]=useState(false);
   const [review,setReview]=useState<Authorization|null>(null);
   const [id,setId]=useState(readLastRun);
   const [entry,setEntry]=useState(id);
@@ -107,6 +115,18 @@ export default function Microemulsion(){
     return ()=>controller.abort();
   },[poll.job?.id,poll.job?.state]);
   function update(next:Experiment){setDraft(next);setReview(null);}
+  function invalidate(){setReady(false);setConfirmed(false);setEvaluation(undefined);setReview(null);}
+  function changeInput(key:keyof MicroInputs,value:string){
+    setInputs(previous=>({...previous,[key]:value}));
+    if(key==='compound')setIdentity(undefined);
+    invalidate();
+  }
+  function edit(next:Experiment){update({...next,assumed_consent:false,exploratory_consent:false});setConfirmed(false);}
+  async function evaluate(){
+    if(!identity)return;
+    const result=await evaluateMicroemulsion(identity,inputs,fixtures[route]);
+    update(result.draft);setEvaluation(result);setReady(true);setConfirmed(false);
+  }
   function open(key:string){
     setId(key);setEntry(key);poll.refresh();
     try{localStorage.setItem('physimesh.microemulsion.last',key);}catch{}
@@ -114,10 +134,16 @@ export default function Microemulsion(){
   const route=String(draft.configuration.model_version);
   return <div className="stack">
     <Panel title="Microemulsion configuration">
-      <label>Morphology <select aria-label="Morphology" disabled={action.busy} value={route} onChange={e=>update({...structuredClone(fixtures[e.target.value]),assumed_consent:false,exploratory_consent:false})}>
+      <label>Morphology <select aria-label="Morphology" disabled={action.busy} value={route} onChange={e=>{update({...structuredClone(fixtures[e.target.value]),assumed_consent:false,exploratory_consent:false});invalidate();}}>
         {Object.entries(labels).map(([key,label])=><option key={key} value={key}>{label}</option>)}
       </select></label>
-      <p className="muted">Fixed homogenized morphology. The shipped formulations and physical properties are hypothetical.</p>
+      <div className="form-grid micro-fields">
+        {([['compound','Compound'],['water','Aqueous solvent'],['oil','Oil solvent'],['electrolyte','Supporting electrolyte'],['surfactant','Surfactant']] as const).map(([key,label])=><label key={key}>{label}<input disabled={action.busy} value={inputs[key]} placeholder={key==='compound'?'e.g. TEMPO':key==='surfactant'?'e.g. Tween 80':''} onChange={e=>changeInput(key,e.target.value)}/></label>)}
+      </div>
+      <ChemicalLookup compact compound={inputs.compound} onIdentity={setIdentity}/>
+      <div className="row evaluation-actions"><button type="button" className="primary" disabled={action.busy||!identity||Object.values(inputs).some(value=>!value.trim())} onClick={()=>action.run(evaluate)}>{action.busy?'Processing…':'Evaluate'}</button></div>
+      <details><summary>Advanced configuration</summary>
+      <button type="button" disabled={action.busy} onClick={()=>{update({...structuredClone(fixtures[route]),assumed_consent:false,exploratory_consent:false});setEvaluation(undefined);setReady(true);setConfirmed(false);}}>Load hypothetical example</button>
       <div className="row"><label>Import configuration <input type="file" accept=".json,application/json" disabled={action.busy} onChange={e=>{
         const input=e.currentTarget;
         const file=input.files?.[0];
@@ -126,33 +152,39 @@ export default function Microemulsion(){
           if(file.size>256000)throw new Error('Configuration file exceeds 256 KB.');
           const parsed=JSON.parse(await file.text()) as Experiment;
           if(!parsed?.configuration||!Object.hasOwn(fixtures,String(parsed.configuration.model_version)))throw new Error('Choose a PHYSIMESH microemulsion request.');
-          update({...parsed,assumed_consent:false,exploratory_consent:false});
+          update({...parsed,assumed_consent:false,exploratory_consent:false});setEvaluation(undefined);setReady(true);setConfirmed(false);
         });
-      }}/></label><button disabled={action.busy} onClick={()=>save(new Blob([JSON.stringify(draft,null,2)],{type:'application/json'}),'microemulsion-configuration.json')}>Export configuration</button></div>
-      <form onSubmit={e=>{e.preventDefault();void action.run(async()=>setReview(await api.authorize(draft)));}}>
+      }}/></label><button disabled={action.busy||!ready} onClick={()=>save(new Blob([JSON.stringify(draft,null,2)],{type:'application/json'}),'microemulsion-configuration.json')}>Export configuration</button></div></details>
+      {ready&&<form className="property-stage" onSubmit={e=>{e.preventDefault();if(confirmed)void action.run(async()=>setReview(await api.authorize(draft)));}}>
+        <h3>Experiment properties</h3>
+        {evaluation&&<><p className="muted">Presolver properties loaded. Review the editable estimates and assumed formulation values.</p><details><summary>Property estimates, sources and assumptions</summary>
+          {evaluation.notes.map(note=><p key={note}>{note}</p>)}
+          {Object.entries(evaluation.profiles).map(([phase,profile])=><details key={phase}><summary>{phase} phase · {profile.source==='sqlite_cache'?'SQLite cache':'Presolver retrieval'}</summary><Data value={{fields:profile.fields,notes:profile.notes,screening:profile.screening}}/></details>)}
+        </details></>}
         <fieldset disabled={action.busy} className="stack">
           <Field label="Formulation ID" value={draft.formulation} change={value=>{
             const configuration={...draft.configuration};
             const source=configuration.source as {conditions:Record<string,unknown>};
             configuration.source={...source,conditions:{...source.conditions,formulation:value}};
-            update({...draft,formulation:String(value),configuration});
+            edit({...draft,formulation:String(value),configuration});
           }}/>
-          {groups.map(([label,keys])=><details key={label} open={label==='Microstructure'}><summary>{label}</summary><div className="form-grid">{keys.filter(key=>draft.configuration[key]!=null).map(key=>key==='electrode_phase'&&route!=='microemulsion_bicontinuous'?<p key={key}>Electrode contacts {String(draft.configuration[key])}.</p>:<Field key={key} label={name(key)} value={draft.configuration[key]} change={value=>{
+          {groups.map(([label,keys])=><details key={label} open={label==='Redox species'||label==='Electrochemistry'}><summary>{label}</summary><div className={label==='Redox species'?'micro-species':'form-grid micro-fields'}>{keys.filter(key=>draft.configuration[key]!=null).map(key=>key==='electrode_phase'&&route!=='microemulsion_bicontinuous'?<p key={key}>Electrode contacts {String(draft.configuration[key])}.</p>:<Field key={key} label={name(key)} value={draft.configuration[key]} change={value=>{
             const configuration={...draft.configuration,[key]:value};
             if(key==='temperature'){
               const q=value as {value:number;units:string};
               const source=configuration.source as {conditions:Record<string,unknown>};
               configuration.source={...source,conditions:{...source.conditions,temperature_K:q.value+(q.units==='degC'?273.15:0)}};
             }
-            update({...draft,configuration});
+            edit({...draft,configuration});
           }}/>)}</div></details>)}
           <details><summary>Source and supported assumptions</summary><Data value={{source:draft.configuration.source,assumptions:draft.configuration.assumptions}}/></details>
-          <div className="row"><label><input type="checkbox" checked={draft.assumed_consent} onChange={e=>update({...draft,assumed_consent:e.target.checked})}/> Accept declared assumptions</label>
+          <div className="row"><button type="button" className="primary" disabled={confirmed} onClick={e=>{if(e.currentTarget.form?.reportValidity())setConfirmed(true);}}>Confirm properties</button>{confirmed&&<span className="property-confirmed">Properties confirmed</span>}</div>
+          {confirmed&&<><div className="row"><label><input type="checkbox" checked={draft.assumed_consent} onChange={e=>update({...draft,assumed_consent:e.target.checked})}/> Accept declared assumptions</label>
             <label><input type="checkbox" checked={draft.exploratory_consent} onChange={e=>update({...draft,exploratory_consent:e.target.checked})}/> Consent to exploratory execution</label></div>
           <div className="row"><button type="submit" disabled={!draft.assumed_consent||!draft.exploratory_consent}>Review with API</button>
-            <button type="button" className="primary" disabled={!review} onClick={()=>{if(review)void action.run(async()=>open((await api.submit(draft,review)).id));}}>Start simulation</button></div>
+            <button type="button" className="primary" disabled={!review} onClick={()=>{if(review)void action.run(async()=>open((await api.submit(draft,review)).id));}}>Start simulation</button></div></>}
         </fieldset>
-      </form>
+      </form>}
       <ErrorText error={action.error}/>
       {review&&<details open><summary>{review.status}</summary><Data value={{configuration_sha256:review.configuration_sha256,numerics:review.numerical_setup}}/></details>}
     </Panel>

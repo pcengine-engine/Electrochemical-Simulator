@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="5.951" timestamp="2026-12-03T15:07:03.347270+00:00" hostname="54483383c834"><testcase classname="tests.test_stage5dv" name="test_refinement[mesh]" time="4.629"><failure message="assert (0.02683268443254545 &lt; 0.01)">axis = 'mesh'
+
+    @pytest.mark.parametrize('axis',['mesh','time','domain'])
+    def test_refinement(axis):
+        configs={'mesh':[(n,.005,.0006) for n in (60,120,240)],'time':[(240,d,.0006) for d in (.04,.02,.01)],'domain':[(n,.01,L) for n,L in [(120,.0003),(240,.0006),(480,.0012)]]}[axis]; runs=[]
+        for i,(n,dt,L) in enumerate(configs):
+            q=make('fork',.01,n,dt,L); o=run_network(q); save(f'{axis}_{i}',q,o); runs.append(o)
+        t=runs[0]['time_s']; results=[]
+        for j in range(3):
+&gt;           arr=[o['current_A'] if j==2 else o['reaction_current_A'][:,j] for o in runs]; a=[np.interp(t,o['time_s'],v) for o,v in zip(runs,arr)]; e=[float(np.linalg.norm(a[i+1]-a[i])/np.linalg.norm(a[i+1])) for i in (0,1)]; peak=max(abs(f(arr[2])-f(arr[1]))/max(abs(f(arr[2])),1e-12) for f in (min,max)); results.append({'l2':e,'peak_relative':float(peak)}); assert e[1]&lt;.01 and peak&lt;.01 and (e[1]&lt;e[0] or e[1]&lt;1e-10)
+                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           assert (0.02683268443254545 &lt; 0.01)
+
+tests/test_stage5dv.py:73: AssertionError</failure></testcase><testcase classname="tests.test_installer" name="test_installer_prerequisites" time="0.937"><failure message="AssertionError: assert 2 == 0&#10; +  where 2 = CompletedProcess(args=['/opt/pyvenv/bin/python', '/mnt/data/closure7cv/source/PHYSIMESH_MVP03_SOURCE/install_physimesh... stdout='', stderr='Please install Python 3.12 from https://www.python.org/downloads/ and run this installer again.\n').returncode">def test_installer_prerequisites():
+        root=Path(__file__).resolve().parents[1]
+        done=subprocess.run([sys.executable,str(root/'install_physimesh.py'),'--check'],cwd=root,capture_output=True,text=True)
+&gt;       assert done.returncode==0
+E       AssertionError: assert 2 == 0
+E        +  where 2 = CompletedProcess(args=['/opt/pyvenv/bin/python', '/mnt/data/closure7cv/source/PHYSIMESH_MVP03_SOURCE/install_physimesh... stdout='', stderr='Please install Python 3.12 from https://www.python.org/downloads/ and run this installer again.\n').returncode
+
+tests/test_installer.py:8: AssertionError</failure></testcase></testsuite></testsuites>

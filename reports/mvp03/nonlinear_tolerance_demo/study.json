@@ -1,0 +1,80 @@
+{
+  "study_scope": "NONLINEAR_TOLERANCE_ONLY",
+  "experimental_validation": false,
+  "status": "VERIFIED",
+  "labels": [
+    "tolerance_1e-06",
+    "tolerance_1e-09",
+    "tolerance_1e-13"
+  ],
+  "comparisons": [
+    {
+      "run": "tolerance_1e-06",
+      "full_curve_relative_L2": 4.62091115906297e-06,
+      "qois": {
+        "anodic_peak_A": {
+          "difference": 9.468044177590751e-08,
+          "accepted": true
+        },
+        "cathodic_peak_A": {
+          "difference": 7.813166026777368e-08,
+          "accepted": true
+        },
+        "anodic_potential_V": {
+          "difference": 5.884244309861675e-08,
+          "accepted": true
+        },
+        "cathodic_potential_V": {
+          "difference": 4.046671886470676e-08,
+          "accepted": true
+        },
+        "peak_separation_V": {
+          "difference": 9.93091619772013e-08,
+          "accepted": true
+        },
+        "faradaic_charge_C": {
+          "difference": 1.1153598085955536e-09,
+          "accepted": true
+        }
+      },
+      "accepted": true
+    },
+    {
+      "run": "tolerance_1e-09",
+      "full_curve_relative_L2": 5.046766229235919e-09,
+      "qois": {
+        "anodic_peak_A": {
+          "difference": 1.8918964809820257e-10,
+          "accepted": true
+        },
+        "cathodic_peak_A": {
+          "difference": 1.1311507247909322e-10,
+          "accepted": true
+        },
+        "anodic_potential_V": {
+          "difference": 3.9396930162638455e-11,
+          "accepted": true
+        },
+        "cathodic_potential_V": {
+          "difference": 4.308655515705695e-11,
+          "accepted": true
+        },
+        "peak_separation_V": {
+          "difference": 3.689631933312398e-12,
+          "accepted": true
+        },
+        "faradaic_charge_C": {
+          "difference": 3.4612435345585966e-13,
+          "accepted": true
+        }
+      },
+      "accepted": true
+    }
+  ],
+  "relative_limit": 0.0001,
+  "reason": "Isolated tolerance study with Ru=500 ohm, empirical background and constant Cdl; other independent studies not claimed for this illustrative configuration",
+  "assessment_pair": [
+    "tolerance_1e-09",
+    "tolerance_1e-13"
+  ]
+}

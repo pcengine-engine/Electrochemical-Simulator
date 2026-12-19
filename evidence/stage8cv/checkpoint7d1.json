@@ -1,0 +1,24 @@
+{
+  "stage": "7D1",
+  "status": "BOUNDED_DISPATCH_PASS",
+  "parent_sha256": "f3e985a63c3d31a03410360347c8ee62a0e19ca6b6564a29f8c49ce1762952d0",
+  "tests_passed": 25,
+  "new_tests": 10,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "numerical_verification": "NOT_ESTABLISHED",
+  "limitations": [
+    "exact synthetic reference only",
+    "legacy direct API unchanged",
+    "no hard wall-clock or process memory limit",
+    "full regression not rerun"
+  ],
+  "files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/dispatch.py": "d7b8bb44eac4d6804c1ad306235ddc6513455744f296c6c29b9f00c53bb217d9",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7d1.py": "731aa9222628f65a9a1b836fe08de841e0369a18676b083e82eec1b7fd220392",
+    "d1.xml": "44957e6c3d95c67150e76f75c25c5ae846ea3054c00915636492e79f0e182912",
+    "d1.log": "e314d4a95d3b37fdcaca9c0d7a5681ccc8c5f73212d0b3dfa0d60966ba952fde",
+    "execution.json": "0752993d10b74b08abe500c7acff17e866ddbc6abc8dc335490ad18b6336a345",
+    "result.json": "aefd54f202b0f0789ee88de7930769988c9308e941ab3a569512ceff7e8e18c9"
+  }
+}

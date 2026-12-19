@@ -1,0 +1,46 @@
+import {useEffect,useState} from 'react';
+import {api,download,save,type Job} from './api';
+import {Data,ErrorText,Panel,Status,useAction} from './ui';
+import {pretty} from './examples';
+import Plot from './charts/Plot';
+import ChemicalLookup from './ChemicalLookup';
+
+interface Candidate {candidate_id:string;status:string;score:number|null;missing:string[];reasons:string[];conflicts:string[];unresolved_properties:string[];parameter_bundle:unknown;constituents:unknown;context_sha256:string}
+interface FormulationReport {manifest_sha256:string;candidates:Candidate[];identity_options:unknown}
+
+function JsonDownload({value,name}:{value:unknown;name:string}) {
+  return <button onClick={()=>save(new Blob([pretty(value)],{type:'application/json'}),name)}>Download JSON</button>;
+}
+
+export function FormulationIntelligence(){
+  const [raw,setRaw]=useState('');
+  const [report,setReport]=useState<FormulationReport>(); const [candidate,setCandidate]=useState('');
+  const [consent,setConsent]=useState(false); const [assumptions,setAssumptions]=useState(false); const [qualification,setQualification]=useState(false);
+  const [frozen,setFrozen]=useState<any>(); const [job,setJob]=useState<Job>(); const [jobError,setJobError]=useState<unknown>();
+  const action=useAction();
+  function edit(next:string){setRaw(next);setReport(undefined);setFrozen(undefined);setConsent(false);setAssumptions(false);setQualification(false);}
+  function select(id:string){setCandidate(id);setFrozen(undefined);setConsent(false);setAssumptions(false);setQualification(false);}
+  useEffect(()=>{if(!job||!['queued','running','cancelling'].includes(job.state))return;
+    const timer=setInterval(()=>void api.referenceJob(job.id).then(setJob).catch(setJobError),1500);return ()=>clearInterval(timer);},[job?.id,job?.state]);
+  const row=report?.candidates.find(c=>c.candidate_id===candidate);
+  return <div className="stack">
+    <Panel title="Chemical identity recognition"><ChemicalLookup/></Panel>
+    <Panel title="Formulation candidate review"><div className="row"><button disabled={action.busy} onClick={()=>void action.run(async()=>edit(pretty((await api.formulationExamples()).historical)))}>Historical NMPI</button><button disabled={action.busy} onClick={()=>void action.run(async()=>edit(pretty((await api.formulationExamples()).synthetic)))}>Synthetic reference</button><label>Import request <input type="file" accept=".json" onChange={e=>{const f=e.target.files?.[0];if(f)void action.run(async()=>edit(await f.text()));}}/></label></div>
+      <p className="muted">Edit the typed request, including chemical roles, composition, reaction, property evidence and optional property screens. For guided field-by-field entry use the companion Streamlit workbench.</p>
+      <textarea aria-label="Formulation request JSON" value={raw} onChange={e=>edit(e.target.value)} rows={12} spellCheck={false}/><div className="row"><button className="primary" disabled={!raw.trim()||action.busy} onClick={()=>void action.run(async()=>{const result=await api.formulationReview(JSON.parse(raw));setReport(result);select(result.candidates[0]?.candidate_id??'');})}>Review formulation</button></div>
+      {report&&<><p className="muted">Manifest {report.manifest_sha256}</p><div className="row"><label>Candidate <select value={candidate} onChange={e=>select(e.target.value)}>{report.candidates.map(c=><option key={c.candidate_id}>{c.candidate_id}</option>)}</select></label>{row&&<Status state={row.status}/>}<JsonDownload value={report} name="formulation-review.json"/></div><table><thead><tr><th>Candidate</th><th>Status</th><th>Score</th></tr></thead><tbody>{report.candidates.map(c=><tr key={c.candidate_id}><td>{c.candidate_id}</td><td>{c.status}</td><td>{c.score??'Unresolved'}</td></tr>)}</tbody></table>{row&&<><h3>Missing evidence and constraints</h3><Data value={{missing:row.missing,conflicts:row.conflicts,rejected:row.reasons,unresolved_properties:row.unresolved_properties}}/><details><summary>Property evidence, identity and context</summary><Data value={row}/></details></>}<details><summary>Registry alternatives</summary><Data value={report.identity_options}/></details></>}
+    </Panel>
+    {row?.status==='READY_FOR_REVIEW'&&<Panel title="Freeze selection and solver handoff"><label><input type="checkbox" checked={consent} onChange={e=>{setConsent(e.target.checked);setFrozen(undefined);}}/> Confirm reviewed candidate</label><label><input type="checkbox" checked={assumptions} onChange={e=>{setAssumptions(e.target.checked);setFrozen(undefined);}}/> Accept hypothetical inputs</label><button disabled={!consent||action.busy} onClick={()=>void action.run(async()=>{setQualification(false);setFrozen(await api.formulationFreeze({request:JSON.parse(raw),candidate_id:candidate,expected_sha256:report!.manifest_sha256,consent,assumed_consent:assumptions}));})}>Freeze selection</button>{frozen&&<><Data value={frozen.bundle.handoff}/><button onClick={()=>save(new Blob([frozen.bundle_json],{type:'application/json'}),'formulation-evidence.json')}>Download JSON</button>{frozen.bundle.handoff.status==='EXPLORATORY_READY'&&<><label><input type="checkbox" checked={qualification} onChange={e=>setQualification(e.target.checked)}/> Consent to independent reference numerical qualification</label><button disabled={!qualification||action.busy} onClick={()=>void action.run(async()=>{const h=frozen.bundle.handoff;setJob(await api.submitReference({raw:h.raw,expected_sha256:h.expected_sha256,exploratory_consent:h.exploratory_consent,assumed_consent:h.assumed_consent,qualification_consent:qualification}));})}>Execute authorized reference</button></>}</>}</Panel>}
+    <Panel title="Replay frozen evidence"><label>Import frozen bundle <input type="file" accept=".json" onChange={e=>{const f=e.target.files?.[0];if(f)void action.run(async()=>{const replay=await api.formulationReplay(await f.text());edit(pretty(replay.report.request));setReport(replay.report);select(replay.selection?JSON.parse(replay.selection.snapshot_json).candidate_id:replay.report.candidates[0]?.candidate_id);});}}/></label></Panel>
+    {job&&<Panel title="Reference execution"><Status state={job.state}/><Data value={job}/><ErrorText error={jobError}/>{job.state==='succeeded'&&<button onClick={()=>void action.run(()=>download(api.referenceReport(job.id,'baseline','pdf'),'reference-report.pdf'))}>Download report</button>}</Panel>}<ErrorText error={action.error}/>
+  </div>;
+}
+
+export function HeldoutValidation(){
+  const [raw,setRaw]=useState(''); const [result,setResult]=useState<any>(); const [index,setIndex]=useState(0); const action=useAction();
+  function edit(next:string){setRaw(next);setResult(undefined);setIndex(0);}
+  const scan=result?.report.holdout[index];
+  return <div className="stack"><Panel title="Scan-rate validation experiment"><div className="row"><button disabled={action.busy} onClick={()=>void action.run(async()=>edit(pretty(await api.heldoutExample())))}>Load synthetic example</button><label>Import experiment with embedded CSV <input type="file" accept=".json" onChange={e=>{const f=e.target.files?.[0];if(f)void action.run(async()=>edit(await f.text()));}}/></label></div><p className="muted">Use at least three distinct scan rates, one common configuration, and optional matched blanks for every scan. The selected rate and its replicates remain outside training.</p><textarea aria-label="Held-out experiment JSON" value={raw} onChange={e=>edit(e.target.value)} rows={12} spellCheck={false}/><button disabled={!raw.trim()||action.busy} onClick={()=>void action.run(async()=>setResult(await api.heldoutValidate(JSON.parse(raw))))}>{action.busy?'Validating…':'Run held-out validation'}</button><ErrorText error={action.error}/></Panel>
+    {result&&<Panel title="Held-out results"><Status state={result.report.status}/><p>Origin: {result.report.data_origin}. Training: {result.report.training_scan_rates_V_s.join(', ')} V/s. Holdout: {result.report.holdout_scan_rate_V_s} V/s.</p><label>Held-out scan <select value={index} onChange={e=>setIndex(Number(e.target.value))}>{result.report.holdout.map((s:any,i:number)=><option key={i} value={i}>{s.label}</option>)}</select></label>{scan&&<><Data value={{metrics:scan.metrics,peaks:scan.peaks}}/><Plot x="Potential (V)" y="Current (A)" data={[{type:'scatter',mode:'lines',name:'Observed',x:scan.trace.potential_V,y:scan.trace.observed_A},{type:'scatter',mode:'lines',name:'Predicted',x:scan.trace.potential_V,y:scan.trace.predicted_A}]}/><Plot x="Time (s)" y="Residual (A)" data={[{type:'scatter',mode:'lines',name:'Residual',x:scan.trace.time_s,y:scan.trace.residual_A}]}/><details><summary>Measured, predicted and residual traces</summary><Data value={scan.trace}/></details></>}{result.report.replicate_variability&&<Plot x="Time (s)" y="Replicate standard deviation (A)" data={[{type:'scatter',mode:'lines',x:result.report.replicate_variability.time_s,y:result.report.replicate_variability.sample_sd_A}]}/>}<div className="row"><JsonDownload value={result.report} name="heldout-report.json"/><button onClick={()=>save(new Blob([Uint8Array.from(atob(result.bundle_base64),c=>c.charCodeAt(0))],{type:'application/zip'}),'physimesh-heldout.zip')}>Download replay bundle</button></div></Panel>}
+  </div>;
+}

@@ -55,17 +55,17 @@ export function Builder({raw,setRaw,reviewed,setReviewed,onStart,presolver}:{raw
     const next=pretty({...input,exploratory_consent:false,assumed_consent:false,estimated_consent:false});
     setRaw(next);setJsonDraft(next);setJsonEdited(false);setGuide(seed(input,sample));setPrepared(null);setDirty(true);setEditError(undefined);setReviewed(null);
   }
-  function prepareDraft() {
+  function prepareDraft(confirmed?:Guide) {
     if(!input)return;
-    const next=prepare(guide,input);
+    if(confirmed)setGuide(confirmed);
+    const next=prepare(confirmed??guide,input);
     setPrepared(next);setDirty(false);
     if(next.result)setRaw(pretty(next.result));
   }
   return <div className="workspace-grid">
     <Panel title={presolver?'Property screening':'Experiment configuration'}>
       {presolver?<><div className="row">{Object.entries(screenings).map(([name,value])=><button key={name} onClick={()=>{setScreen(pretty(value));setScreened(undefined);}}>{name}</button>)}</div><textarea aria-label="Screening request" value={screen} onChange={e=>setScreen(e.target.value)} spellCheck={false}/><button disabled={screenActions.busy} onClick={()=>void screenActions.run(async()=>setScreened(await api.screen(JSON.parse(screen))))}>Screen property</button><ErrorText error={screenActions.error}/>{screened!==undefined&&<Data value={screened}/>}</>:
-      <><div className="label">Hypothetical inputs</div><div className="row">{Object.entries(experiments).map(([name,value])=><button key={name} onClick={()=>{replace(value,true);setMode(name==='Formal potential'?'guide':'fields');}}>{name}</button>)}</div>
-      <details className="advanced-entry"><summary>Advanced</summary><div className="row">
+      <><details className="advanced-entry"><summary>Advanced</summary><div className="label">Hypothetical inputs</div><div className="row">{Object.entries(experiments).map(([name,value])=><button key={name} onClick={()=>{replace(value,true);setMode(name==='Formal potential'?'guide':'fields');}}>{name}</button>)}</div><div className="row">
         <button onClick={()=>{setMode('guide');setEditError(undefined);}}>Guided entry</button>
         <button onClick={()=>{setMode('fields');setEditError(undefined);}}>Structured fields</button>
         <button onClick={()=>{setMode('json');if(!jsonEdited)setJsonDraft(raw);setEditError(undefined);}}>Edit JSON</button>
@@ -80,7 +80,7 @@ export function Builder({raw,setRaw,reviewed,setReviewed,onStart,presolver}:{raw
         {input.formulation_context&&<details><summary>Formulation context</summary><Inputs value={input.formulation_context} onChange={v=>update({formulation_context:v as RecordValue})}/></details>}
         {!!input.stokes_einstein?.length&&<details><summary>Stokes–Einstein inputs</summary><Inputs value={input.stokes_einstein} onChange={v=>update({stokes_einstein:v as unknown[]})}/></details>}
       </>}
-      <div className="consents">{(['exploratory_consent','assumed_consent','estimated_consent'] as const).map((key,i)=><label key={key}><input type="checkbox" checked={input?.[key]??false} onChange={e=>update({[key]:e.target.checked})}/>{['I consent to exploratory execution','I accept the declared assumptions','I accept the estimated properties'][i]}</label>)}</div></>}
+      {(mode!=='guide'||!pending)&&<div className="consents">{(['exploratory_consent','assumed_consent','estimated_consent'] as const).map((key,i)=><label key={key}><input type="checkbox" checked={input?.[key]??false} onChange={e=>update({[key]:e.target.checked})}/>{['I consent to exploratory execution','I accept the declared assumptions','I accept the estimated properties'][i]}</label>)}</div>}</>}
     </Panel>
     <Panel title="Scientific readiness" action={<button disabled={actions.busy||(!presolver&&pending)} onClick={()=>void authorize()}>Review with API</button>}>
       <ErrorText error={message}/>
@@ -91,7 +91,7 @@ export function Builder({raw,setRaw,reviewed,setReviewed,onStart,presolver}:{raw
       <details><summary>Parameter evidence</summary><Data value={current.authorization.parameter_evidence}/></details>
       <details><summary>Reviewed configuration</summary><Data value={JSON.parse(current.authorization.configuration_json)}/></details>
       <button className="primary" disabled={actions.busy} onClick={()=>void actions.run(async()=>onStart(await api.submit(current.input,current.authorization)))}>Start simulation</button></>:
-      <Empty>Review the current experiment to see the backend’s model selection, parameter evidence, and execution decision.</Empty>}
+      <Empty>{mode==='guide'&&pending?'Evaluate the compound and confirm its properties to review scientific readiness.':'Review the current experiment to see the backend’s model selection, parameter evidence, and execution decision.'}</Empty>}
     </Panel>
   </div>;
 }

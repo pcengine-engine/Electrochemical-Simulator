@@ -1,0 +1,4 @@
+# Stage 8B initial development — 2026-12-04
+Parent: Stage 8A completion candidate (SHA-256 311a35f4a4e08a1cdbc5404e4b7110b7cdcff50eb02369c1cdfd8468e64716c7).
+Added deterministic scientific interpretation with evidence paths, diagnostic fingerprint, signed sampled extrema, charge recovery, diffusion scales, domain ratios and audit status. Public functions re-run read-only diagnostics/audit, not solver. Bound-result entry reuses Stage 8A evidence binding; not separately tested this increment. No generative model or external API. No parent source changes.
+Fresh tests: 5 new + 7 Stage 8A regression = 12 passed in 21.51 seconds. Actual reference solver fixture executed. Stage 8A nine closure gates remain open; Stage 8B is initial only. API integration, bound-result integration tests, broader explanations, independent regime assessment and full regression remain outstanding. Experimental validity NOT_VALIDATED; predictive authorization false. Frontend deferred to Beta.

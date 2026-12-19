@@ -1,0 +1,2 @@
+# Stage 7C7-C bounded fail-closed gate
+Acceptance: preserve explicit authorization; re-run prequalification from raw request; reject stale configuration, absent consent, incompatible dependency, and every screening-only estimate even if caller claims applicability. No approved model authorization record is shipped; do not manufacture one. Report model qualification blocker separately. No solver execution. Preserve all parent bytes and run selected regression. Positive estimated execution remains a separate unpassed gate until an actual approved policy and evidence exist.

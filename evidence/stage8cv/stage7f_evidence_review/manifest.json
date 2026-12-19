@@ -1,0 +1,13 @@
+{
+  "parent_sha256": "3e5503e8dbbfb2f8d98f087d4c2abc3e643f2fad7df4a492c46dccec6fb481a5",
+  "tests_passed": 23,
+  "new_tests": 7,
+  "verdict": "BOUNDED_EVIDENCE_REVIEW_PASS",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "limitations": [
+    "Browser not tested; Streamlit missing",
+    "Screening only, declared applicability not verified",
+    "Full regression not rerun"
+  ]
+}

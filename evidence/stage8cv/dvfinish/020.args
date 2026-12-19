@@ -1,0 +1,1 @@
+["tests/test_coupled_transport.py::test_capacitive_blank_ramp_and_volume_scope", "tests/test_coupled_transport.py::test_coupled_mass_charge_nonnegative[0.0]", "tests/test_coupled_transport.py::test_coupled_mass_charge_nonnegative[0.3]", "tests/test_coupled_transport.py::test_coupled_refinement", "tests/test_coupled_transport.py::test_detailed_balance[oxidized-2]"]

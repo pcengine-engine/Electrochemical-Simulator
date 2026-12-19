@@ -1,0 +1,12 @@
+tests/test_stage2_schemas.py::test_legacy_roundtrip_and_parity[conventional]
+tests/test_stage2_schemas.py::test_legacy_roundtrip_and_parity[mvp03_alpha]
+tests/test_stage2_schemas.py::test_mass_loading_and_conflicts
+tests/test_stage2_schemas.py::test_mesh_dt_adapter
+tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_microemulsion]
+tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_mvp02]
+tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_mvp02_package]
+tests/test_stage2_schemas.py::test_phase
+tests/test_stage2_schemas.py::test_reaction
+tests/test_stage2_schemas.py::test_strict_version_and_metadata
+tests/test_stage2_schemas.py::test_units
+tests/test_stage2_schemas.py::test_unresolved

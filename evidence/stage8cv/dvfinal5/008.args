@@ -1,0 +1,1 @@
+["tests/test_verification.py::test_ir_and_export", "tests/test_verification.py::test_mass_basis_and_config_roundtrip", "tests/test_verification.py::test_reversible_benchmark_and_refinement"]

@@ -1,0 +1,16 @@
+{
+  "parent_sha256": "9d4b0b956f1844e0330dcfcc5ab14c3836daefb5824944aeb29ca14fba2babf6",
+  "status": "BOUNDED_POSTPROCESS_PASS",
+  "fresh_tests": 2,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "new_files": [
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/postprocess.py",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/postprocess_app.py",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7e4.py",
+    "post.xml",
+    "post.log",
+    "reg4.xml",
+    "reg4.log"
+  ]
+}

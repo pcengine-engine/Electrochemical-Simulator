@@ -1,0 +1,1 @@
+["python", "-m", "pytest", "-q", "--junitxml=/mnt/data/7cvfinal/closure_final/5.xml", "tests/test_stage2_schemas.py::test_units", "tests/test_stage2_schemas.py::test_unresolved"]

@@ -1,0 +1,1 @@
+["python", "-m", "pytest", "-q", "--junitxml=/mnt/data/7cvfinal/closure_final/8.xml", "tests/test_stage2c_bounded.py::test_route[True-manual-True-cell_center]", "tests/test_stage2c_bounded.py::test_route[True-manual-True-linear_face]", "tests/test_stage2c_bounded.py::test_unknown_basis_related_ion"]

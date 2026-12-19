@@ -1,0 +1,146 @@
+[
+  {
+    "input": "composition",
+    "path": "electrolyte.type; components",
+    "coupling": "record only without a validated property law",
+    "expected_curve_change": false,
+    "actual_curve_change": false,
+    "configuration_sha256": "99b759f8508ff2b18322cc059669967c4844da3eb6c17700f1711d80d3137493",
+    "passed": true
+  },
+  {
+    "input": "redox identity",
+    "path": "electrolyte.redox_species",
+    "coupling": "metadata; supply molecule-specific properties",
+    "expected_curve_change": false,
+    "actual_curve_change": false,
+    "configuration_sha256": "b63d46c4200226c9628d4c891151b7c9a031d60395b94fa067cdeef3fb93ba64",
+    "passed": true
+  },
+  {
+    "input": "concentration",
+    "path": "electrolyte.redox_concentration_M",
+    "coupling": "initial inventory",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "60615a5c4c64776ecb4331abdbc6ed8d664b76c8c053caff13a687161b648e67",
+    "passed": true
+  },
+  {
+    "input": "initial oxidation state",
+    "path": "redox.initial_state",
+    "coupling": "initial species inventory",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "a2b7419cf24a02213ff013acb4bab3aa2b834c9e16f643b08dd66266ff9b554f",
+    "passed": true
+  },
+  {
+    "input": "working electrode material",
+    "path": "electrode.material",
+    "coupling": "metadata; externally supplied kinetics",
+    "expected_curve_change": false,
+    "actual_curve_change": false,
+    "configuration_sha256": "3e860e081c95b938f88dd11778f9dee40d11ae58b7e031fff056ee1a1e9afb0c",
+    "passed": true
+  },
+  {
+    "input": "electrode geometry",
+    "path": "electrode.geometry, width_mm, height_mm",
+    "coupling": "planar area; no edge physics",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "664f3af8c8646e3c121009909cd7a5020255bcef30ee46699321f50a7e8617f9",
+    "passed": true
+  },
+  {
+    "input": "reference electrode",
+    "path": "cv.reference_electrode",
+    "coupling": "potential-scale metadata; no automatic conversion",
+    "expected_curve_change": false,
+    "actual_curve_change": false,
+    "configuration_sha256": "9959a09ef17b96836432367c2f2c446e3b338c69118b381f677977f4b76892c9",
+    "passed": true
+  },
+  {
+    "input": "start potential",
+    "path": "cv.start_V",
+    "coupling": "waveform",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "9591829fc4a5a899e53202f0b2def5077c5de701b39ef3efc850ab4bf9aaf968",
+    "passed": true
+  },
+  {
+    "input": "vertex potential",
+    "path": "cv.vertex_V",
+    "coupling": "waveform",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "595cc2b60daadaa338b02c7fd1500cfdd48d45e21f3fa03952473e38316f01f0",
+    "passed": true
+  },
+  {
+    "input": "end potential",
+    "path": "cv.end_V",
+    "coupling": "waveform",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "bcfa2e04987c9c8d07c20ca7f1a0c966eb17440e473b5721bf451b1ab6246ff0",
+    "passed": true
+  },
+  {
+    "input": "scan rate",
+    "path": "cv.scan_rate_V_s",
+    "coupling": "waveform time",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "02f3a62953ec1fa2ffc7452a475e7316e7b5667fb6d59226be88e1793878e8dc",
+    "passed": true
+  },
+  {
+    "input": "temperature",
+    "path": "electrolyte.temperature_K",
+    "coupling": "nF/RT and configured constitutive properties",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "46e7151c851f08003d8c919533bdd484dc9fd8d961e4bec557087a6574890890",
+    "passed": true
+  },
+  {
+    "input": "cycles",
+    "path": "cv.cycles",
+    "coupling": "waveform repetitions",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "2a1eaa2d8c38adf9f02ef22917a1e06776dd0aefc7c7ce6a721a7e222028a50e",
+    "passed": true
+  },
+  {
+    "input": "diffusion",
+    "path": "transport.environments[0].diffusion_*",
+    "coupling": "phase diffusion operator; legacy redox D is inactive here",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "5e45ebf066dff4b497a5daeea4959f4e7fa420e15e0715581d3bccd86511c9a4",
+    "passed": true
+  },
+  {
+    "input": "electron transfer constant",
+    "path": "electrode.electron_transfer_k0_m_s",
+    "coupling": "Butler-Volmer",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "9276b4079c4e83446c076891f8dd34f91a315d929eeda6d3788ddcc89f7d3c9d",
+    "passed": true
+  },
+  {
+    "input": "formal potential",
+    "path": "redox.formal_potential_V",
+    "coupling": "overpotential",
+    "expected_curve_change": true,
+    "actual_curve_change": true,
+    "configuration_sha256": "1453780a0c1c2a35e1ddb7f8b4f54c5ef8b1f2e5ec3c2b72d146baee5eb2a223",
+    "passed": true
+  }
+]

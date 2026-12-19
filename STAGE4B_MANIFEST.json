@@ -1,0 +1,14 @@
+{
+  "parent_sha256": "814da448a0facb704e85018bf7f39f81fe95de683593ea120db37a431da0028c",
+  "parent_files_preserved": 303,
+  "changed": [],
+  "new_files": {
+    "electrochem/domain/phase_intake.py": "52c61dad67ec63c677fe2bbd57684efbbf8dd2ac0ff80249dd78fc2968d88250",
+    "tests/test_stage4b.py": "894a41a047e54879c89f7af22be8d439d79a2f0ab94375372bfd0334fbf230fe",
+    "STAGE4B_README.md": "58c2579b82d1531502b5689cf507e0d0baf2637c94f84ac66e82e691b647757e"
+  },
+  "tests": "50 passed in 7.81s",
+  "python": "3.13.5",
+  "solver_authorized": false,
+  "production_registry": null
+}

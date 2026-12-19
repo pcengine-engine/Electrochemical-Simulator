@@ -1,0 +1,24 @@
+{
+  "stage": "7D-V",
+  "status": "BOUNDED_INTEGRATION_PASS_REGRESSION_OPEN",
+  "parent_sha256": "3c261a233c8e7751df18f24744e35650b42f077ab2e49a2a976a56fe8113c09b",
+  "fresh_passed": 44,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "limitations": [
+    "full regression not rerun; broad Stage 7 run timed out",
+    "retry demonstrated with injected comparison failure, not naturally failing physical case",
+    "equilibrium face and slow kinetics existing tests rerun only",
+    "Linux address-space limit, not RSS; legacy entry points unchanged"
+  ],
+  "files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/integrated_qualification.py": "2ce9f9018a17429baa3ff899040259af7c478fe52a221e4035077685fecf5cf7",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7dv.py": "4046d869c6691724ff49496ad7e32bb063c48ec1228a4c449848a6c556ba123b",
+    "dv.xml": "aae9ad5156b18a0d702d8429b31299be1d2052421faa91fe62e1f31617eee0da",
+    "dv.log": "40f9dc9289b92a571d6bc963e8f01689be7a2d5fa8a77807904fd45a9e28aea3",
+    "dreg.xml": "d47445b3f54620d97b0e150adac4622bea9d9b9034b322116b5c302c9f541d03",
+    "dreg.log": "780c47c5d3fe181a2ed0806d8b6fc50cdc6b8a87843270242610662bfbd011be",
+    "stage7.log": "66a17d647399abae38a90f23a07cd4640ed64abb94137950281527f52a75d78f",
+    "integrated.json": "413556fa90ae69fcbaa434af53626c2aa2c8a4dda717bf87809b1baa245bc335"
+  }
+}

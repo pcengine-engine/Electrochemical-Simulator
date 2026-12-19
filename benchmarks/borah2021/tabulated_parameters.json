@@ -1,0 +1,46 @@
+{
+  "source": "https://arxiv.org/abs/2106.10791",
+  "tables": [
+    1,
+    2
+  ],
+  "cases": {
+    "ME2": {
+      "D_cm2_s": 3.74e-07,
+      "k0_cm_s": 0.00123,
+      "conductivity_mS_cm": 7.51,
+      "mass_fractions": {
+        "toluene": 0.032,
+        "water": 0.821,
+        "SDS": 0.049,
+        "butanol": 0.098
+      },
+      "vertex_V": 0.6
+    },
+    "ME2h": {
+      "D_cm2_s": 3.53e-06,
+      "k0_cm_s": 0.00143,
+      "conductivity_mS_cm": 6.72,
+      "mass_fractions": {
+        "toluene": 0.31,
+        "water": 0.4,
+        "SDS": 0.097,
+        "butanol": 0.193
+      },
+      "vertex_V": 0.8
+    },
+    "ME3": {
+      "D_cm2_s": 5.35e-08,
+      "k0_cm_s": 0.0068,
+      "conductivity_mS_cm": 11.05,
+      "mass_fractions": {
+        "toluene": 0.013,
+        "water": 0.72,
+        "Triton_X100": 0.267
+      },
+      "vertex_V": 0.7
+    }
+  },
+  "mass_basis_preserved": true,
+  "independent_validation": false
+}

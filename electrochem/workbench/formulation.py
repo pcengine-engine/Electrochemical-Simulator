@@ -13,6 +13,7 @@ from electrochem.presolver.formulation_intelligence.handoff import (
 )
 from electrochem.presolver.formulation_intelligence.migration import from_legacy_intake
 from electrochem.presolver.formulation_intelligence.registry import IDENTITIES, ROLES, recognize
+from electrochem.presolver.chemical_lookup import identify
 from electrochem.presolver.qualification import digest
 
 
@@ -236,6 +237,17 @@ def _handoff(st, report, row):
 
 def panel(st):
     with st.expander('Chemical formulation presolver'):
+        with st.container():
+            query = st.text_input('Find compound identity (name, CAS, CID, or formula:/smiles: prefix)', key='formula_lookup_query')
+            if st.button('Recognize compound', disabled=not query.strip(), key='formula_lookup_button'):
+                try:
+                    st.session_state['formula_lookup_result'] = identify(query)
+                except ValueError as error:
+                    st.error(str(error))
+            result = st.session_state.get('formula_lookup_result')
+            if result and result['raw'] == query.strip():
+                st.write(result['status'], result['source'])
+                st.json(result)
         input_mode = st.radio('Formulation input',
                               ['Historical NMPI', 'New formulation', 'Upload request or evidence bundle', 'Synthetic reference'],
                               key='formula_mode')

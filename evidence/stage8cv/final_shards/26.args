@@ -1,0 +1,13 @@
+tests/test_verification.py::test_charge_and_mass[0.3]
+tests/test_verification.py::test_charge_and_mass[0]
+tests/test_verification.py::test_cycles
+tests/test_verification.py::test_diffusion_neumann
+tests/test_verification.py::test_invalid[path0-0]
+tests/test_verification.py::test_invalid[path1-1.5]
+tests/test_verification.py::test_invalid[path2--1]
+tests/test_verification.py::test_invalid[path3-nan]
+tests/test_verification.py::test_invalid[path4-1.5]
+tests/test_verification.py::test_ir_and_export
+tests/test_verification.py::test_mass_basis_and_config_roundtrip
+tests/test_verification.py::test_reversible_benchmark_and_refinement
+tests/test_verification.py::test_zero_analyte

@@ -1,0 +1,24 @@
+{
+  "relative_mass_balance_error": 3.4123649755920955e-13,
+  "inventory": {
+    "nominal_redox_M": 0.0005,
+    "redox_moles": 1e-05,
+    "single_side_theoretical_C": 0.9648533212000001,
+    "single_side_theoretical_mAh": 0.26801481144444445,
+    "single_side_utilized_mAh": 0.26801481144444445,
+    "warning": "A full battery requires both half-cells, membrane, flow, SOC and polarization models."
+  },
+  "conductivity_S_m": 0.3,
+  "uncompensated_resistance_ohm": 1414.710605261292,
+  "conductivity_provenance": "illustrative placeholder; NOT measured for NMPI",
+  "relative_faradaic_material_balance_error": 6.143661221487826e-16,
+  "capacitive_charge_max_error_C": 0.0,
+  "electrical_closure_max_error_V": 3.220622553368191e-16,
+  "parameter_provenance": {
+    "status": "illustrative",
+    "source": "Exploratory NMPI formulation; no experimental parameter validation",
+    "environment_fractions": "Hypothetical homogenized fractions independent of feed recipe",
+    "partition": "Illustrative oxidized-neutral/reduced-charged hypotheses; species charges unverified"
+  },
+  "solver_mode": "phase_resolved"
+}

@@ -1,0 +1,244 @@
+<div id="physimesh-tc001-workbench">
+  <h2>PHYSIMESH · TC001</h2>
+  <div class="text-small text-muted tc001-context">ME2 · Ferrocene · 3 mm glassy carbon disk · 298.15 K · 3 cycles</div>
+  <div class="viz-controls tc001-settings">
+    <div>
+      <label for="tc001-rate" class="form-label">Scan rate (mV/s)</label>
+      <select id="tc001-rate" class="form-select">
+        <option>10</option><option>25</option><option>50</option><option selected>100</option><option>250</option><option>500</option>
+      </select>
+    </div>
+    <div>
+      <label for="tc001-k0" class="form-label">Transfer rate (µm/s)</label>
+      <input id="tc001-k0" class="form-control" type="number" min="0.1" max="1000" step="any" value="12.3">
+    </div>
+    <div>
+      <label for="tc001-concentration" class="form-label">Ferrocene (mM)</label>
+      <input id="tc001-concentration" class="form-control" type="number" min="0.1" max="100" step="any" value="10">
+    </div>
+    <button type="button" id="tc001-run" class="btn btn-primary">Run simulation</button>
+  </div>
+  <div id="tc001-error" class="text-destructive" role="alert" hidden></div>
+  <div class="viz-row tc001-peaks" aria-live="polite">
+    <span><span class="text-small text-muted">Oxidation</span> <strong class="tabular-nums" id="tc001-ox">—</strong></span>
+    <span><span class="text-small text-muted">Reduction</span> <strong class="tabular-nums" id="tc001-red">—</strong></span>
+    <span><span class="text-small text-muted">Peak separation</span> <strong class="tabular-nums" id="tc001-separation">—</strong></span>
+  </div>
+  <div class="nav nav-pills" role="tablist" aria-label="Simulation result">
+    <button type="button" class="nav-link active" id="tc001-cv-tab" role="tab" aria-controls="tc001-cv-panel" aria-selected="true">Cycle 3 CV</button>
+    <button type="button" class="nav-link" id="tc001-profile-tab" role="tab" aria-controls="tc001-profile-panel" aria-selected="false">Final concentration</button>
+  </div>
+  <div id="tc001-cv-panel" role="tabpanel" aria-labelledby="tc001-cv-tab">
+    <svg id="tc001-cv" role="img" aria-label="Third-cycle CV by increasing and decreasing potential"></svg>
+  </div>
+  <div id="tc001-profile-panel" role="tabpanel" aria-labelledby="tc001-profile-tab" hidden>
+    <svg id="tc001-profile" role="img" aria-label="Oxidized and reduced concentration profiles at the end of cycle 3"></svg>
+  </div>
+  <div id="tc001-status" class="text-small text-muted" aria-live="polite"></div>
+</div>
+<style>
+  #physimesh-tc001-workbench { display: grid; gap: calc(var(--font-size-base) * .75); }
+  #physimesh-tc001-workbench .tc001-settings { align-items: end; column-gap: calc(var(--font-size-base) * .75); row-gap: calc(var(--font-size-base) * .6); }
+  #physimesh-tc001-workbench .tc001-settings > div { flex: 0 1 10em; }
+  #physimesh-tc001-workbench .tc001-peaks { column-gap: calc(var(--font-size-base) * 1.25); row-gap: calc(var(--font-size-base) * .4); }
+  #physimesh-tc001-workbench .tc001-peaks strong { font-weight: 500; }
+  #physimesh-tc001-workbench svg { width: 100%; display: block; }
+  #physimesh-tc001-workbench svg text { fill: var(--muted-foreground); font-family: inherit; }
+  #physimesh-tc001-workbench svg .axis-name { fill: var(--foreground); }
+  #physimesh-tc001-workbench svg .axis { stroke: var(--border); stroke-width: 1; }
+  #physimesh-tc001-workbench svg .guide { stroke: var(--border); stroke-width: 1; opacity: .6; }
+  #physimesh-tc001-workbench .tc001-legend { display: flex; gap: calc(var(--font-size-base) * .75); flex-wrap: wrap; }
+  #physimesh-tc001-workbench .tc001-legend > span { display: inline-flex; align-items: center; gap: calc(var(--font-size-base) * .33); }
+  #physimesh-tc001-workbench .tc001-swatch { display: inline-block; width: 1.4em; border-top: 2px solid var(--viz-series-1); }
+  #physimesh-tc001-workbench .tc001-swatch-alt { border-top: 2px dashed var(--viz-series-2); }
+</style>
+<script>
+(() => {
+  const root = document.getElementById("physimesh-tc001-workbench");
+  const get = (suffix) => document.getElementById("tc001-" + suffix);
+  const F = 96485.33212;
+  const R = 8.314462618;
+  const T = 298.15;
+  const D = 3.74e-11;
+  const area = Math.PI * 0.0015 ** 2;
+  const cells = 960;
+  const legSteps = 7000;
+  let result;
+  let running = false;
+  const params = [get("rate"), get("k0"), get("concentration")];
+  const signed = (n) => (n >= 0 ? "+" : "−") + Math.abs(n).toFixed(3);
+  const ns = "http://www.w3.org/2000/svg";
+  function svgNode(name, attributes, text) {
+    const el = document.createElementNS(ns, name);
+    for (const [key, value] of Object.entries(attributes)) el.setAttribute(key, value);
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+
+  function renderChart(node, data, xTitle, yTitle, xRange, yRange, marks = []) {
+    const w = Math.round(root.clientWidth);
+    if (w < 200) return;
+    const h = w < 440 ? 258 : 310;
+    const m = {l: 55, r: 15, t: 16, b: 46};
+    const x = (v) => m.l + ((v - xRange[0]) / (xRange[1] - xRange[0])) * (w - m.l - m.r);
+    const y = (v) => m.t + ((yRange[1] - v) / (yRange[1] - yRange[0])) * (h - m.t - m.b);
+    node.replaceChildren();
+    node.setAttribute("height", h);
+    node.setAttribute("viewBox", "0 0 " + w + " " + h);
+    const add = (n, a, s) => node.append(svgNode(n, a, s));
+    const count = w < 440 ? 4 : 6;
+    for (let j = 0; j <= count; j++) {
+      const value = xRange[0] + (xRange[1] - xRange[0]) * j / count;
+      const xi = x(value);
+      add("line", {x1:xi, x2:xi, y1:m.t, y2:h-m.b, class:"guide"});
+      add("text", {x:xi, y:h-m.b+17, "text-anchor":"middle", class:"text-small"}, Math.abs(xRange[1]) <= 1 ? value.toFixed(2) : value.toFixed(0));
+    }
+    for (let j = 0; j <= 4; j++) {
+      const value = yRange[0] + (yRange[1] - yRange[0]) * j / 4;
+      const yi = y(value);
+      add("line", {x1:m.l, x2:w-m.r, y1:yi, y2:yi, class:"guide"});
+      add("text", {x:m.l-6, y:yi+4, "text-anchor":"end", class:"text-small"}, value.toFixed(Math.abs(yRange[1]-yRange[0]) < 6 ? 1 : 0));
+    }
+    add("path",{d:"M " + m.l + " " + m.t + " V " + (h-m.b) + " H " + (w-m.r),fill:"none",class:"axis"});
+    add("text",{x:(w+m.l-m.r)/2,y:h-5,"text-anchor":"middle",class:"axis-name"},xTitle);
+    add("text",{x:0,y:0,transform:"translate(13 " + (h-m.b+m.t)/2 + ") rotate(-90)","text-anchor":"middle",class:"axis-name"},yTitle);
+    data.forEach((trace,index) => {
+      const points = trace.map(([a,b],j) => (j ? "L" : "M") + x(a).toFixed(2) + " " + y(b).toFixed(2)).join(" ");
+      add("path",{d:points,fill:"none",stroke:"var(--viz-series-" + (index+1) + ")", "stroke-width":"2","stroke-dasharray":index ? "6 4" : "none","stroke-linejoin":"round"});
+    });
+    marks.forEach(({potential,current,label,color}) => {
+      add("circle",{cx:x(potential),cy:y(current),r:4,fill:color,
+        "data-tooltip":label + " " + signed(current) + " µA at " + potential.toFixed(6) + " V",class:"cursor-interaction"});
+    });
+  }
+
+  function show(newResult) {
+    if (newResult) result = newResult;
+    if (!result) return;
+    const {ox, red, branches, profiles, concentration, length} = result;
+    get("ox").textContent = signed(ox.current) + " µA";
+    get("red").textContent = signed(red.current) + " µA";
+    get("separation").textContent = (1000*(ox.potential-red.potential)).toFixed(3) + " mV";
+    const pad = (ox.current-red.current) * .08;
+    const bound = Math.ceil((Math.max(ox.current, -red.current) + pad) / 10) * 10;
+    renderChart(get("cv"),branches,"Potential vs Ag/AgCl (V)","Current (µA)",[-.1,.6],[-bound,bound],
+      [{...ox,label:"Oxidation",color:"var(--viz-series-1)"},{...red,label:"Reduction",color:"var(--viz-series-2)"}]);
+    renderChart(get("profile"),profiles,"Distance from electrode (µm)","Concentration (mol/m³)",[0,length],[0,concentration]);
+  }
+
+  function peaks(potential,current,from,to,polarity) {
+    let j = from;
+    for (let i = from + 1; i <= to; i++) if (polarity * current[i] > polarity * current[j]) j = i;
+    const left = current[j-1], center = current[j], right = current[j+1];
+    const curvature = left-2*center+right;
+    const vertex = j > from && j < to && polarity*curvature < 0
+      ? Math.max(-1,Math.min(1, (left-right)/(2*curvature))) : 0;
+    return {potential:potential[j] + (vertex ? vertex*(potential[j+1]-potential[j]) : 0),
+      current:center + (vertex ? .25*(right-left)*vertex : 0)};
+  }
+
+  async function solve(rate, k0, concentration) {
+    const dt = .7 / rate / legSteps;
+    const length = 6 * Math.sqrt(D * dt * legSteps * 6);
+    const dx = length / cells;
+    const s = D * dt / (dx*dx);
+    const inverse = new Float64Array(cells);
+    inverse[0] = 1/(1+s);
+    for (let j = 1; j < cells; j++) inverse[j] = 1/(1 + (j === cells-1 ? s : 2*s) - s*s*inverse[j-1]);
+    function diffusion(v) {
+      v[0] *= inverse[0];
+      for (let j = 1; j < cells; j++) v[j] = (v[j] + s*v[j-1])*inverse[j];
+      for (let j = cells-2; j >= 0; j--) v[j] += s*inverse[j]*v[j+1];
+    }
+    const response = new Float64Array(cells);
+    response[0] = dt/dx;
+    diffusion(response);
+    const h = response[0] + dx/(2*D);
+    const state = new Float64Array(cells);
+    const y = new Float64Array(2*legSteps + 1);
+    const x = new Float64Array(y.length);
+    const beta = F/(R*T);
+    for (let j = 1; j <= 6*legSteps; j++) {
+      const leg = (j-1) % (2*legSteps) + 1;
+      const E = leg <= legSteps ? -.1 + .7 * leg/legSteps : .6 - .7*(leg-legSteps)/legSteps;
+      diffusion(state);
+      const ka = k0 * Math.exp(-.5*beta*(E-.3));
+      const kb = k0 * Math.exp(.5*beta*(E-.3));
+      const flux = (ka*state[0] - kb*(concentration-state[0])) / (1 + (ka+kb)*h);
+      for (let i = 0; i < cells; i++) state[i] -= response[i]*flux;
+      if (j >= 4*legSteps) {
+        const q = j-4*legSteps;
+        x[q] = E;
+        y[q] = -F*area*flux*1e6;
+      }
+      if (j % 1400 === 0) {
+        get("status").textContent = "Solving · " + Math.round(j/(6*legSteps)*100) + "%";
+        await new Promise(resolve => window.setTimeout(resolve,0));
+      }
+    }
+    if (!Number.isFinite(y[legSteps]) || state.some(v => !Number.isFinite(v) || v < -1e-8 || v > concentration+1e-8)) {
+      throw new Error("The concentration solution left its numerical bounds.");
+    }
+    const profile = [[],[]];
+    for (let j = 0; j < cells; j += 3) {
+      const distance = (j + .5) * dx * 1e6;
+      profile[0].push([distance,state[j]]);
+      profile[1].push([distance,concentration-state[j]]);
+    }
+    const branches = [[],[]];
+    for (let j = 0; j <= legSteps; j += 20) {
+      branches[0].push([x[j],y[j]]);
+      branches[1].push([x[legSteps+j],y[legSteps+j]]);
+    }
+    return {ox:peaks(x,y,0,legSteps,1),red:peaks(x,y,legSteps,2*legSteps,-1),
+      branches,profiles:profile,concentration,length:length*1e6};
+  }
+
+  async function run() {
+    if (running) return;
+    const error = get("error");
+    error.hidden = true;
+    if (!params.every(input => input.checkValidity() && input.value !== "")) {
+      error.textContent = "Enter a transfer rate from 0.1 to 1000 µm/s and concentration from 0.1 to 100 mM.";
+      error.hidden = false;
+      return;
+    }
+    const [scan, kinetic, concentration] = params.map(input => Number(input.value));
+    running = true;
+    get("run").disabled = true;
+    params.forEach(input => input.disabled = true);
+    try {
+      show(await solve(scan/1000, kinetic*1e-6, concentration));
+      get("status").textContent = [scan + " mV/s", kinetic + " µm/s", concentration + " mM", "960 cells", "42,000 steps"].join(" · ");
+    } catch (e) {
+      error.textContent = String(e.message);
+      error.hidden = false;
+      get("status").textContent = "Simulation failed";
+    } finally {
+      running = false;
+      get("run").disabled = false;
+      params.forEach(input => input.disabled = false);
+    }
+  }
+
+  for (const [name, labels] of [
+    ["cv",["Increasing potential","Decreasing potential"]],
+    ["profile",["Ferrocenium (Ox)","Ferrocene (Red)"]]
+  ]) {
+    const list = document.createElement("div");
+    list.className = "tc001-legend text-small";
+    labels.forEach((label,index) => {
+      const item = document.createElement("span");
+      const swatch = document.createElement("i");
+      swatch.className = "tc001-swatch" + (index ? " tc001-swatch-alt" : "");
+      swatch.setAttribute("aria-hidden","true");
+      item.append(swatch,document.createTextNode(label));
+      list.append(item);
+    });
+    get(name + "-panel").append(list);
+  }
+  get("run").addEventListener("click",run);
+  new ResizeObserver(() => show()).observe(root);
+  run();
+})();
+</script>

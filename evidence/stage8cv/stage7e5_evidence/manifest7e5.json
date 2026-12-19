@@ -1,0 +1,18 @@
+{
+  "parent_sha256": "e56ffb57c20264d6d39659ac6bd8b5d05775301c5bb18bdfb6e9f1c2adea7eb0",
+  "verdict": "BOUNDED_LIVE_HTTP_PASS",
+  "fresh_passed": 4,
+  "outstanding": [
+    "abrupt crash",
+    "orphan fencing",
+    "resource stress",
+    "full regression"
+  ],
+  "files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/secure_app.py": "3ffdc24c0544052716d6d5a4b49be17a783ef0d38d0315ac11a5fc68f38699b8",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7e5.py": "24f433fb68506724e10d34c24845fcd4eab106af2ec2c206d880b632b8b93302",
+    "source/PHYSIMESH_MVP03_SOURCE/STAGE7E5_README.md": "a76e02a0d312cfa1d01f1668efd5fd3b8ce584c7f9ce38a362af976758a35830",
+    "live.xml": "426c342566ad248cd88554f8e637aeb729dd7a91d77c98fc578b6ae71506d8ce",
+    "live.log": "32fc8aab5e3febd342c30c4a31d9938341db680e3e732720e2f13b51257387d9"
+  }
+}

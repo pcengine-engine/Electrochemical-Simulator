@@ -1,11 +1,16 @@
 """Local single-server FIFO scheduler. SQLite is authoritative; interrupted jobs fail closed."""
 import contextlib, fcntl, hashlib, json, os, re, signal, sqlite3, subprocess, sys, tempfile, threading, time, uuid
+import shutil
 from pathlib import Path
 from fastapi import FastAPI, HTTPException, Request
 from . import service as s
 from ..orchestration.integrated_qualification import MEMORY,TIMEOUT
 
 TERMINAL=('succeeded','failed','cancelled','interrupted')
+JOB_TABLES=('binary_arrays','binary_records','scientific_results','uncertainty_rows','uncertainty_attempts','uncertainty_jobs','generalized_jobs','jobs')
+DEFAULT_STORAGE_BYTES=2 * 1024**3
+JOB_RESERVE_BYTES=128 * 1024**2
+MIN_FREE_BYTES=256 * 1024**2
 MILESTONES=('authorization_verified','solver_completed','physics_verified','convergence_verified','refinement_completed')
 def encode(x): return json.dumps(x,sort_keys=True,separators=(',',':'),allow_nan=False)
 def digest(x): return hashlib.sha256(x.encode()).hexdigest()
@@ -64,10 +69,64 @@ class Store:
         return dict(id=r['id'],state=r['state'],created_at=r['created'],finished_at=r['finished'],configuration_sha256=json.loads(r['payload'])['expected_sha256'],milestones=json.loads(r['events']),**s.FLAGS)
     def enqueue(self,p):
         if self.storage_fault:raise HTTPException(503,self.storage_fault)
-        if self.db.execute('SELECT count(*) FROM jobs').fetchone()[0]>=16:raise HTTPException(429,'retention limit')
+        storage=self.storage()
+        reserve=(storage['pending_jobs']+1)*JOB_RESERVE_BYTES
+        if storage['used_bytes']+reserve>storage['budget_bytes']:
+            raise HTTPException(429,'Simulation storage budget reached. Archive completed simulations to make room.')
+        if storage['free_bytes']<MIN_FREE_BYTES+reserve:
+            raise HTTPException(507,'Insufficient free disk space for a new simulation.')
         k=uuid.uuid4().hex
         self.db.execute('INSERT INTO jobs(id,state,payload,created,events) VALUES(?,?,?,?,?)',(k,'queued',encode(p),time.time(),'[]'))
         return k
+    def storage(self):
+        size=self.db.execute('PRAGMA page_size').fetchone()[0]
+        pages=self.db.execute('PRAGMA page_count').fetchone()[0]
+        free_pages=self.db.execute('PRAGMA freelist_count').fetchone()[0]
+        pending=self.db.execute("SELECT count(*) FROM jobs WHERE state IN ('queued','running','cancelling')").fetchone()[0]
+        budget=int(os.environ.get('PHYSIMESH_JOB_STORAGE_BYTES') or DEFAULT_STORAGE_BYTES)
+        return dict(used_bytes=(pages-free_pages)*size,budget_bytes=budget,
+                    free_bytes=shutil.disk_usage(self.path.parent).free,
+                    pending_jobs=pending,reserve_bytes=JOB_RESERVE_BYTES,
+                    min_free_bytes=MIN_FREE_BYTES)
+    def job_kind(self,key):
+        return dict(uncertainty=bool(self.db.execute('SELECT 1 FROM uncertainty_jobs WHERE job_id=?',(key,)).fetchone()),
+                    generalized=bool(self.db.execute('SELECT 1 FROM generalized_jobs WHERE job_id=?',(key,)).fetchone()))
+    def archive(self,key):
+        with self.lock:
+            kind=self.job_kind(key)
+            row=self.get(key,**kind)
+            if row['state']!='succeeded':raise HTTPException(409,'Only completed simulations can be archived')
+            directory=self.path.parent/'archives'
+            directory.mkdir(exist_ok=True)
+            target=directory/(key+'.sqlite')
+            if not target.exists():
+                fd,temporary=tempfile.mkstemp(prefix=key+'.',suffix='.tmp',dir=directory)
+                os.close(fd)
+                try:
+                    with contextlib.closing(sqlite3.connect(temporary)) as archive, archive:
+                        for table in JOB_TABLES:
+                            schema=self.db.execute('SELECT sql FROM sqlite_master WHERE type=? AND name=?',('table',table)).fetchone()[0]
+                            archive.execute(schema)
+                            column='id' if table=='jobs' else 'job_id'
+                            rows=self.db.execute(f'SELECT * FROM {table} WHERE {column}=?',(key,))
+                            placeholders=','.join('?' for _ in rows.description)
+                            archive.executemany(f'INSERT INTO {table} VALUES ({placeholders})',rows)
+                        if archive.execute('PRAGMA integrity_check').fetchone()[0]!='ok':
+                            raise HTTPException(503,'Archive integrity check failed')
+                    os.replace(temporary,target)
+                finally:
+                    if os.path.exists(temporary):os.unlink(temporary)
+            with contextlib.closing(sqlite3.connect(f'{target.resolve().as_uri()}?mode=ro',uri=True)) as verified:
+                saved=verified.execute('SELECT state,payload,result_hash FROM jobs WHERE id=?',(key,)).fetchone()
+                if saved!=tuple(row[column] for column in ('state','payload','result_hash')) or verified.execute('PRAGMA integrity_check').fetchone()[0]!='ok':
+                    raise HTTPException(503,'Archive does not match the saved simulation')
+            self.delete(key,**kind)
+            return {'id':key,'bytes':target.stat().st_size}
+    def purge_failed(self):
+        with self.lock:
+            keys=[r[0] for r in self.db.execute("SELECT id FROM jobs WHERE state IN ('failed','cancelled')")]
+            for key in keys:self.delete(key,**self.job_kind(key))
+            return {'deleted':keys}
     def submit(self,p):
         with self.lock:
             with self.db:k=self.enqueue(p)
@@ -268,6 +327,27 @@ def create_app(path,scientific=False):
     @app.delete('/v1/jobs/{key}')
     def delete(key:str):
         return store().delete(key)
+    @app.get('/v1/storage')
+    def storage():
+        x=store()
+        with x.lock:
+            jobs=[dict(row,kind=x.job_kind(row['id'])) for row in x.db.execute('SELECT id,state,created,finished FROM jobs ORDER BY seq DESC')]
+            archives=[{'id':p.stem,'bytes':p.stat().st_size} for p in sorted((x.path.parent/'archives').glob('*.sqlite'))]
+            return {**x.storage(),'jobs':jobs,'archives':archives}
+    @app.post('/v1/storage/purge-failed')
+    def purge_failed():
+        return store().purge_failed()
+    @app.post('/v1/storage/archive/{key}')
+    def archive(key:str):
+        if not re.fullmatch('[a-f0-9]{32}',key):raise HTTPException(404,'Unknown job')
+        return store().archive(key)
+    @app.get('/v1/storage/archive/{key}')
+    def archived_file(key:str):
+        from fastapi.responses import FileResponse
+        if not re.fullmatch('[a-f0-9]{32}',key):raise HTTPException(404,'Unknown archive')
+        path=store().path.parent/'archives'/(key+'.sqlite')
+        if not path.is_file():raise HTTPException(404,'Unknown archive')
+        return FileResponse(path,filename=key+'.sqlite',media_type='application/vnd.sqlite3')
     if scientific:
         from .scientific_results import attach
         attach(app,store)

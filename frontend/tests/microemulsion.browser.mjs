@@ -13,13 +13,20 @@ try {
   await page.getByRole('link',{name:'Microemulsion Studio'}).click();
   for (const route of ['microemulsion_wo','microemulsion_bicontinuous','microemulsion_ow']) {
     await page.getByLabel('Morphology',{exact:true}).selectOption(route);
+    if(!await page.getByRole('button',{name:'Load hypothetical example'}).isVisible())await page.getByText('Advanced configuration',{exact:true}).click();
+    await page.getByRole('button',{name:'Load hypothetical example'}).click();
+    await page.getByText('Microstructure',{exact:true}).click();
     assert.equal(await page.getByRole('button',{name:'Add bin'}).count(),route==='microemulsion_bicontinuous'?0:1);
+    await page.getByRole('button',{name:'Confirm properties'}).click();
     await page.getByRole('checkbox',{name:'Accept declared assumptions'}).check();
     await page.getByRole('checkbox',{name:'Consent to exploratory execution'}).check();
     await page.getByRole('button',{name:'Review with API'}).click();
     await page.getByText('EXPLORATORY_READY',{exact:true}).waitFor();
   }
+  const submitted=page.waitForResponse(response=>response.request().method()==='POST'&&response.url().endsWith('/v1/generalized/jobs'));
   await page.getByRole('button',{name:'Start simulation'}).click();
+  const submission=await submitted;
+  assert.equal(submission.ok(),true,await submission.text());
   await page.getByText('EXECUTED_EXPLORATORY',{exact:true}).waitFor({timeout:320000});
   await page.getByLabel('Plot',{exact:true}).selectOption('profile');
   await page.getByRole('slider').focus();

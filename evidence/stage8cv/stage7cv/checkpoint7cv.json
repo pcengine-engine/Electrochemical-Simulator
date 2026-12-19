@@ -1,0 +1,87 @@
+{
+  "stage": "7C-V",
+  "status": "BOUNDED_INTEGRATION_PASS_FULL_QUALIFICATION_OPEN",
+  "parent_sha256": "a431ca59f1b37d38f198ec0fa34e4e43cf0b4ebbc19513d79fc7934685e5b125",
+  "results": {
+    "focused": {
+      "tests": 22,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "integration": {
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "foundation": {
+      "tests": 83,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "auth1": {
+      "tests": 31,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "auth2": {
+      "tests": 24,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "property": {
+      "tests": 40,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "solver5a": {
+      "tests": 22,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "solver5b": {
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "unique_passed": 251,
+  "combined_authorization_attempt": "TIMEOUT",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "solver_dispatch": "NOT_STARTED",
+  "limitations": [
+    "full repository regression outstanding",
+    "synthetic reference only",
+    "general gate trusts caller evidence declarations",
+    "no solver dispatch enforcement",
+    "historical Stage 5D results preserved not rerun"
+  ],
+  "new_files": {
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7cv_integration.py": "bfca2a7e266619a5c5e757a225db2d41487d5c654c550b2bb98502fb969505f4",
+    "focused.log": "a98cdbe10b7eb5edf46c561fbeb75882d59e89c1b62f7df773d52f70a1e05aa6",
+    "focused.xml": "a399a852d0866d871f068e2ec0663c32d2e44a3e5b51126c67668e8f87b877b7",
+    "integration.log": "ac009607cefc7bc9f711909bbac2b11268dc20b60961d937a2b2878ab17556d2",
+    "integration.xml": "3eaeca92be97cb54732ebe4289f9f633bd8dfddb4f6413c0e17101c4a659d692",
+    "foundation.log": "aafff089d458c5f28fca5bbdd19a16dfe345678e847a567affbfe03dfaf953df",
+    "foundation.xml": "8ad16398a4f3872428cdce3f732dccad0bca7e19e851366371a5da24fe6675d5",
+    "auth1.log": "9d762a30b72a04721d11de802df325a21f74b1efc62033bb88f49b4444437580",
+    "auth1.xml": "58d193fd4883c353c0096e9f608fb3cb3a1b4ff8e261edf82d364a008cc271f4",
+    "auth2.log": "5b16beac96cf1207ec40aafa55d666c74e1fe8f2d21f29e19647e3c2cc0106d0",
+    "auth2.xml": "5c637b65aa778cb12915898c60c000d195cc76cb6d8fbf3088df8c1d7d32258b",
+    "property.log": "8a810e7cb0c0bc9a4fef8d682d4a67667f390a38ca39f2e5a525ab888e07ec92",
+    "property.xml": "591eb1bd7b232e625cc08683c0bd4e7d4c0f03cae742bde6e64c187dda64a45c",
+    "solver5a.log": "1d4ae15d53742e02e0cb52e9b5f6c599bc270b0e7dfdf50b9f5c445286d433fb",
+    "solver5a.xml": "3d7709c8ad0f59bcfd12a9a2086b2970bd13cd4ed0ac45a464d726726780309e",
+    "solver5b.log": "22466e47a422df50b5687207f78b96eb82e25ad947e1dbbcabfe8934f4f28c2e",
+    "solver5b.xml": "bed90d4eb6b751fa63959f75c18d22463b8f44fee6045a8a46c4f4a444685856",
+    "authorization.log": "800ba92f160711df37539e10bbcf3165039efe6fe6e51325958122d7c99c7aaf"
+  }
+}

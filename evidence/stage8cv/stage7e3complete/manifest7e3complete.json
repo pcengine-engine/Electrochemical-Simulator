@@ -1,0 +1,19 @@
+{
+  "parent_sha256": "bfdc150b7f8406f8e50045f7a07bac27189c5bafbf6e7f50ed6a70e9cdb13ce8",
+  "status": "BOUNDED_BINARY_STORAGE_PASS",
+  "fresh_tests": 10,
+  "limitations": [
+    "selected configuration equals baseline in actual test",
+    "legacy JSON retained; no total storage reduction established",
+    "full regression pending",
+    "chunk verification on access, not authenticated storage"
+  ],
+  "files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/refinement.py": "4b46562faf0bd552d1cd8b144185bfa70fba49c0ee1102d5bfbf73cf2be06df9",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/integrated_qualification.py": "803883b2b5159b172ab9ccf9c8e486eb90737de6d641974e256919e1fc0a23b8",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/persistent_jobs.py": "b464869cec01e9853aa263183654e9fe005efa8ca6577e0b6c476cd2acaa0edd",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/binary_results.py": "a7f0906894ea648f06c0fe8c1c23f90996d0091b6762c514203a57cc8ed8a1b3",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/binary_app.py": "c92a822d56bfcb487ccf7d261bb6fa4bc5bb72e96f923f280693c38349d7c50a",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7e3_binary.py": "21741d4c25ec77731c0ee0f540f3ed1b787c72d91471725aee2d359e00cd009d"
+  }
+}

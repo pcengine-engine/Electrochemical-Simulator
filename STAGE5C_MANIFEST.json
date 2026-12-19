@@ -1,0 +1,47 @@
+{
+  "parent_archives": {
+    "PHYSIMESH_stage5b_source.zip": "b0bbbce137f66738b32f9b503dd334aa7b94c06e52f9d2db010c970e6454d223",
+    "PHYSIMESH_stage5bv_closure.zip": "cf7042998b79d6eaabed35523b3aa9dd5c5fe1ba78fd905053119d9e429233b3",
+    "PHYSIMESH_stage5bv_regression_accounting.zip": "2a781863434603c17119ef08528164db409c183e424bfcbea43519977e7e9364"
+  },
+  "preserved_files": 482,
+  "changed_parent_files": [],
+  "added": {
+    "electrochem/extensions/multi_cv.py": "f4148f9639d0848317072bdb5eb48a9c51f61fabcb92c04d44244a00dc21183f",
+    "tests/test_stage5c.py": "afcd47f62fe93b033d0ccdb82390f6cc056a6b555d906896c5da5bc6fc96bea0",
+    "STAGE5C_README.md": "6e6f9de3bbd66ab3b4f0786c6d46cba4b707c19fdfc06ee9ef71c98d05033f0c"
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pytest": "9.0.2"
+  },
+  "tests": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q -s tests/test_stage5c.py -k 'not refinement' --junitxml=../core.xml",
+      "exit_code": 0,
+      "log_sha256": "e57f8cea1017349d621c895e60f84ee833c6acca52bd79aa6d0ca8b282caf975"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q -s 'tests/test_stage5c.py::test_refinement[mesh]' --junitxml=../mesh.xml",
+      "exit_code": 0,
+      "log_sha256": "2c1ec4bf8c1bb8f49d7021d9924bed46d3ee1e96fb3ef431e67c79c0540cd20c"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q -s 'tests/test_stage5c.py::test_refinement[time]' --junitxml=../time.xml",
+      "exit_code": 0,
+      "log_sha256": "89bf443e36d4893bbd2369a94bf5bb9a9c1339203bd03c95fdb5d0e0ed77fcf2"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q tests/test_stage5a.py tests/test_stage5b.py tests/test_stage2_schemas.py --junitxml=../parity.xml",
+      "exit_code": 0,
+      "log_sha256": "c7b7d16a325c879f264a81661659b161617b632a813cdaebc0a3c76e71cdec79"
+    }
+  ],
+  "passed": 71,
+  "initial_run": "timeout; excluded from counts",
+  "full_suite": false,
+  "locked_runtime": false,
+  "experimental_validation": false
+}

@@ -1,0 +1,19 @@
+{
+  "cathodic_peak_A": -2.353935595328672e-05,
+  "reverse_anodic_peak_A": 1.0032263572420228e-05,
+  "anodic_peak_A": 3.0415057868979397e-05,
+  "cathodic_peak_potential_V": 0.26099999999999995,
+  "anodic_peak_potential_V": 0.34049999999999997,
+  "peak_separation_V": 0.07950000000000002,
+  "cathodic_detected": true,
+  "anodic_detected": true,
+  "cathodic_peak_resolved": true,
+  "anodic_peak_resolved": true,
+  "cathodic_extremum_at_endpoint": false,
+  "anodic_extremum_at_endpoint": false,
+  "first_cycle_end_index": 4000,
+  "current_series": "current_A",
+  "detection_threshold_A": 1e-08,
+  "peak_ratio_if_detected": 1.2920938843584906,
+  "warning": "First-cycle discrete extrema include background. Endpoint extrema are not resolved peaks; separation is omitted unless both peaks are interior and above threshold. No baseline subtraction or uncertainty estimation is applied."
+}

@@ -1,0 +1,24 @@
+{
+  "parent_sha256": "426aa9f8558f4bee94e99722d2b4f5e186f5b3d7112c6ac0c6a4cb0d679af77f",
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "2",
+    "time": "18.946",
+    "timestamp": "2026-12-04T00:01:06.027441+00:00",
+    "hostname": "3ee31076f5cc"
+  },
+  "scope": "client integration only; browser UI not tested",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "added": [
+    "source/PHYSIMESH_MVP03_SOURCE/app_stage7f.py",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/frontend_client.py",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7f_client.py",
+    "source/PHYSIMESH_MVP03_SOURCE/STAGE7F_README.md",
+    "client.xml",
+    "client.log"
+  ]
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="6" failures="0" skipped="0" tests="6" time="0.168" timestamp="2026-12-05T10:50:40.866863+00:00" hostname="3e4f51937865"><testcase classname="" name="tests.test_stage8cv" time="0.000"><error message="collection failure">ImportError while importing test module '/mnt/data/8cvnext/work/source/PHYSIMESH_MVP03_SOURCE/tests/test_stage8cv.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_stage8cv.py:3: in &lt;module&gt;
+    from electrochem.uncertainty_qualification import sample,sobol,convergence
+E   ModuleNotFoundError: No module named 'electrochem'</error></testcase><testcase classname="" name="tests.test_stage8cv_campaigns" time="0.000"><error message="collection failure">ImportError while importing test module '/mnt/data/8cvnext/work/source/PHYSIMESH_MVP03_SOURCE/tests/test_stage8cv_campaigns.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_stage8cv_campaigns.py:3: in &lt;module&gt;
+    from electrochem.uncertainty_campaigns import batch,design,reference_request,sha
+E   ModuleNotFoundError: No module named 'electrochem'</error></testcase><testcase classname="" name="tests.test_stage8cv_resume" time="0.000"><error message="collection failure">ImportError while importing test module '/mnt/data/8cvnext/work/source/PHYSIMESH_MVP03_SOURCE/tests/test_stage8cv_resume.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_stage8cv_resume.py:3: in &lt;module&gt;
+    from electrochem.uncertainty_resume import batch, reference_request, sha
+E   ModuleNotFoundError: No module named 'electrochem'</error></testcase><testcase classname="" name="tests.test_stage8c_nonlinear" time="0.000"><error message="collection failure">ImportError while importing test module '/mnt/data/8cvnext/work/source/PHYSIMESH_MVP03_SOURCE/tests/test_stage8c_nonlinear.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_stage8c_nonlinear.py:3: in &lt;module&gt;
+    from electrochem.nonlinear_uncertainty import run, summarize, study, reference_request, sha
+E   ModuleNotFoundError: No module named 'electrochem'</error></testcase><testcase classname="" name="tests.test_stage8c_uncertainty" time="0.000"><error message="collection failure">ImportError while importing test module '/mnt/data/8cvnext/work/source/PHYSIMESH_MVP03_SOURCE/tests/test_stage8c_uncertainty.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_stage8c_uncertainty.py:3: in &lt;module&gt;
+    from electrochem.sensitivity_uncertainty import propagate,study,reference_request
+E   ModuleNotFoundError: No module named 'electrochem'</error></testcase><testcase classname="" name="tests.test_stage8c" time="0.000"><error message="collection failure">ImportError while importing test module '/mnt/data/8cvnext/work/source/PHYSIMESH_MVP03_SOURCE/tests/test_stage8c.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_stage8c.py:2: in &lt;module&gt;
+    from electrochem.sensitivity import study,sha,elasticity
+E   ModuleNotFoundError: No module named 'electrochem'</error></testcase></testsuite></testsuites>

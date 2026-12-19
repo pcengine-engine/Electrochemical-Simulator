@@ -1,0 +1,8 @@
+tests/test_stage5ev.py::test_equilibrium[chain]
+tests/test_stage5ev.py::test_equilibrium[merge]
+tests/test_stage5ev.py::test_ideal[chain]
+tests/test_stage5ev.py::test_ideal[merge]
+tests/test_stage5ev.py::test_reference[chain]
+tests/test_stage5ev.py::test_reference[merge]
+tests/test_stage5ev.py::test_screening[chain]
+tests/test_stage5ev.py::test_screening[merge]

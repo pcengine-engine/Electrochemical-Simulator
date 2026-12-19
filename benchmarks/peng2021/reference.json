@@ -1,0 +1,160 @@
+{
+  "status": "Public-manuscript candidate matching A/C/E; confirm against user-supplied paper",
+  "title": "Decoupling Conductivity and Solubility in Electrolytes Using Microemulsions",
+  "doi": "10.1149/1945-7111/ac180b",
+  "url": "https://www.osti.gov/servlets/purl/1860729",
+  "source_sha256": "cb98c7c687f672addeeaa87ad2f7bbdf768a76e67e974393a7f8565486326e57",
+  "data_kind": "published peak table plus approximate graph digitization; no experimental raw time series",
+  "pixel_anchors": {
+    "figure7_D_log10_cm2_s": {
+      "y31.5": -6,
+      "y418": -8
+    },
+    "figure7_water_percent": {
+      "x183": 20,
+      "x577": 60
+    },
+    "figure6_conductivity_log10_mS_cm": {
+      "y36": 2,
+      "y424.5": -2
+    },
+    "figure6_resistance_log10_ohm": {
+      "y38": 4,
+      "y424": 2
+    }
+  },
+  "records": [
+    {
+      "case": "A",
+      "source_doi": "10.1149/1945-7111/ac180b",
+      "source_table": "Table 1; Figures 4, 6 and 7",
+      "composition_basis": "mass_fraction",
+      "components": {
+        "Tween20": 0.3036,
+        "1_butanol": 0.0644,
+        "aqueous_KNO3_stock": 0.552,
+        "toluene_Fc_stock": 0.08
+      },
+      "combined_S_mass_fraction": 0.368,
+      "aqueous_stock_molality_mol_kg_solvent": 0.5,
+      "Fc_stock_molality_mol_kg_toluene": 0.5,
+      "Fc_loading_mol_kg_mixture": 0.04,
+      "temperature_K": 293.15,
+      "scan_rate_V_s": 0.01,
+      "area_cm2": 0.07065,
+      "reference": "SCE",
+      "experimental_anodic_peak_mA_cm2": 0.39,
+      "experimental_cathodic_peak_mA_cm2": -0.3,
+      "experimental_separation_V": 0.06,
+      "apparent_diffusion_m2_s": 1.6529476593179965e-11,
+      "conductivity_S_m": 1.129190076301399,
+      "resistance_ohm": 275.6858702663332,
+      "figure7_marker_xy": [
+        541.5714285714286,
+        182.57142857142856
+      ],
+      "figure7_reported_water_volume_percent": 56.40319071791153,
+      "figure6_kappa_xy": [
+        401.5,
+        128.0
+      ],
+      "figure6_R_xy": [
+        1053.5,
+        339.0
+      ],
+      "digitization_pixel_uncertainty": 2.0,
+      "experimental_uncertainty": "not supplied; graph reading errors do not represent experimental repeatability",
+      "diffusion_provenance": "CV-calibrated apparent diffusion, Figure 7; NOT an independent molecular-diffusion measurement",
+      "density_provenance": "NOT FOUND in accessible manuscript; conditional model below explicitly assumes 1000 kg/m3 for every case",
+      "table_caveats": "E anodic current is printed 066 in accepted-manuscript table; interpreted 0.66 using Figure 4 bar. Printed ratio column is inconsistent with its label; not used."
+    },
+    {
+      "case": "C",
+      "source_doi": "10.1149/1945-7111/ac180b",
+      "source_table": "Table 1; Figures 4, 6 and 7",
+      "composition_basis": "mass_fraction",
+      "components": {
+        "Tween20": 0.4554,
+        "1_butanol": 0.0966,
+        "aqueous_KNO3_stock": 0.367,
+        "toluene_Fc_stock": 0.081
+      },
+      "combined_S_mass_fraction": 0.552,
+      "aqueous_stock_molality_mol_kg_solvent": 0.5,
+      "Fc_stock_molality_mol_kg_toluene": 0.5,
+      "Fc_loading_mol_kg_mixture": 0.0405,
+      "temperature_K": 293.15,
+      "scan_rate_V_s": 0.01,
+      "area_cm2": 0.07065,
+      "reference": "SCE",
+      "experimental_anodic_peak_mA_cm2": 0.9,
+      "experimental_cathodic_peak_mA_cm2": -0.72,
+      "experimental_separation_V": 0.093,
+      "apparent_diffusion_m2_s": 4.7812524426122937e-11,
+      "conductivity_S_m": 0.21995930680300746,
+      "resistance_ohm": 787.7221489203166,
+      "figure7_marker_xy": [
+        351.42857142857144,
+        93.42857142857143
+      ],
+      "figure7_reported_water_volume_percent": 37.09934735315446,
+      "figure6_kappa_xy": [
+        306.0,
+        197.0
+      ],
+      "figure6_R_xy": [
+        931.0,
+        251.0
+      ],
+      "digitization_pixel_uncertainty": 2.0,
+      "experimental_uncertainty": "not supplied; graph reading errors do not represent experimental repeatability",
+      "diffusion_provenance": "CV-calibrated apparent diffusion, Figure 7; NOT an independent molecular-diffusion measurement",
+      "density_provenance": "NOT FOUND in accessible manuscript; conditional model below explicitly assumes 1000 kg/m3 for every case",
+      "table_caveats": "E anodic current is printed 066 in accepted-manuscript table; interpreted 0.66 using Figure 4 bar. Printed ratio column is inconsistent with its label; not used."
+    },
+    {
+      "case": "E",
+      "source_doi": "10.1149/1945-7111/ac180b",
+      "source_table": "Table 1; Figures 4, 6 and 7",
+      "composition_basis": "mass_fraction",
+      "components": {
+        "Tween20": 0.6072,
+        "1_butanol": 0.1288,
+        "aqueous_KNO3_stock": 0.184,
+        "toluene_Fc_stock": 0.08
+      },
+      "combined_S_mass_fraction": 0.736,
+      "aqueous_stock_molality_mol_kg_solvent": 0.5,
+      "Fc_stock_molality_mol_kg_toluene": 0.5,
+      "Fc_loading_mol_kg_mixture": 0.04,
+      "temperature_K": 293.15,
+      "scan_rate_V_s": 0.01,
+      "area_cm2": 0.07065,
+      "reference": "SCE",
+      "experimental_anodic_peak_mA_cm2": 0.66,
+      "experimental_cathodic_peak_mA_cm2": -0.48,
+      "experimental_separation_V": 0.241,
+      "apparent_diffusion_m2_s": 9.085014671036614e-12,
+      "conductivity_S_m": 0.027308222725459432,
+      "resistance_ohm": 4660.084400020711,
+      "figure7_marker_xy": [
+        169.91071428571428,
+        232.80357142857142
+      ],
+      "figure7_reported_water_volume_percent": 18.671138506163885,
+      "figure6_kappa_xy": [
+        213.0,
+        285.0
+      ],
+      "figure6_R_xy": [
+        814.0,
+        102.0
+      ],
+      "digitization_pixel_uncertainty": 2.0,
+      "experimental_uncertainty": "not supplied; graph reading errors do not represent experimental repeatability",
+      "diffusion_provenance": "CV-calibrated apparent diffusion, Figure 7; NOT an independent molecular-diffusion measurement",
+      "density_provenance": "NOT FOUND in accessible manuscript; conditional model below explicitly assumes 1000 kg/m3 for every case",
+      "table_caveats": "E anodic current is printed 066 in accepted-manuscript table; interpreted 0.66 using Figure 4 bar. Printed ratio column is inconsistent with its label; not used."
+    }
+  ]
+}

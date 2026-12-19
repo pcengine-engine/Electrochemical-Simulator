@@ -1,0 +1,21 @@
+{
+  "stage": "7A",
+  "status": "BOUNDED_INCREMENT_PASSED",
+  "next": "7B",
+  "source_archive_sha256": "7519ba61ca4abe3ed2c3dbdbd77c909009b12a472dc0401edb804299ed386341",
+  "v7_archive_sha256": "9fa9bc769f46bf9304e7d03378c499afe1b384e05a49614e1caebc18891e5390",
+  "original_files_preserved": 546,
+  "new_files": {
+    "STAGE7A_PLAN.md": "1bb3b46997181edb3ba03c3cdc8e1a8b61fbbad3aac86851440ec65ade6e7994",
+    "electrochem/orchestration/__init__.py": "8593998fe63cc9d443bf884691839787fb3f2f870b54989d60ba3e7f6d1ddcc9",
+    "electrochem/orchestration/selection.py": "d4e9c527aea3432c6e047708455b662e91675aef374fa0f5a6cc56dc085a1fd7",
+    "tests/test_stage7a.py": "25bf7efb834d7b64b1bfb54fb6ab8de579c63bdc67f0ebabe9293f67fe83d34d"
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q tests/test_stage7a.py tests/test_stage5a.py tests/test_stage5b.py",
+  "tests_passed": 52,
+  "full_regression": "NOT_RUN",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "limitations": "Proposal only; full parameter validation and readiness enforcement pending. Only two single-pair routes selectable; legacy interfaces unchanged. Local integrity, no external authentication."
+}

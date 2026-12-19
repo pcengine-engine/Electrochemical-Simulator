@@ -1,0 +1,36 @@
+{
+  "policy": "reference-cv.scientific-verification.v1",
+  "status": "BOUNDED_PHYSICS_PASS",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "metrics": {
+    "initial": 0.0,
+    "initial_surface": 0.0,
+    "initial_flux": 0.0,
+    "grid": 0.0,
+    "waveform": 3.122502256758253e-16,
+    "inventory": 0.0,
+    "species_balance": 6.597462043990088e-14,
+    "reported_balance": 2.3555804764524747e-16,
+    "faradaic": 0.0,
+    "integrated_charge": 9.98042864169205e-17,
+    "discrete_transport": 5.456205754767704e-16,
+    "face_transport": 3.7234234726431757e-16,
+    "kinetics": 1.986115255149337e-15,
+    "roundoff": 0.0
+  },
+  "checks": {
+    "positive": true,
+    "charge_stoichiometry": true,
+    "all_residuals": true
+  },
+  "passed": true,
+  "limit": 1e-07,
+  "configuration_sha256": "7a1ffd737377301cb4c1b7c5c9886476a5dc19e03a6afc290a45cad35a9e54b5",
+  "result_sha256": "aefd54f202b0f0789ee88de7930769988c9308e941ab3a569512ceff7e8e18c9",
+  "estimated_path": "/species/0/diffusivity",
+  "interval": [
+    1.8099558345575696e-13,
+    2.721846544053068e-13
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "Borah 2021 ME2h 100 mV/s \u2014 conditional literature replay, not independent experimental validation",
+  "electrolyte": {
+    "type": "microemulsion",
+    "temperature_K": 298.15,
+    "conductivity_S_m": 0.672,
+    "redox_accessible_fraction": 1.0,
+    "chemical_loss_rate_s": 0.0,
+    "background": {
+      "cathodic_onset_V": -1.8,
+      "cathodic_scale_A_m2": 0.0,
+      "cathodic_slope_V": 0.1
+    },
+    "composition_basis": "mass_fraction",
+    "components": {
+      "toluene": 0.31,
+      "water": 0.4,
+      "SDS": 0.097,
+      "butanol": 0.193
+    },
+    "redox_concentration_M_total": 0.01,
+    "redox_species": "ferrocene/ferrocenium"
+  },
+  "electrode": {
+    "material": "glassy carbon",
+    "geometry": "planar_disk",
+    "radius_mm": 1.5,
+    "kinetic_active_fraction": 1.0,
+    "electron_transfer_k0_m_s": 1.43e-05,
+    "transfer_coefficient": 0.5,
+    "double_layer_capacitance_F_m2": 0.0
+  },
+  "cell": {
+    "electrolyte_volume_mL": 20,
+    "diffusion_domain_um": 828.3912119282774,
+    "electrode_spacing_mm": 3,
+    "uncompensated_resistance_ohm": 0.0,
+    "resistance_mode": "manual"
+  },
+  "cv": {
+    "reference_electrode": "Ag/AgCl, saturated KCl (source scale; no conversion)",
+    "start_V": -0.1,
+    "vertex_V": 0.8,
+    "end_V": -0.1,
+    "scan_rate_V_s": 0.1,
+    "cycles": 3
+  },
+  "redox": {
+    "electrons": 1,
+    "formal_potential_V": 0.3,
+    "diffusion_oxidized_m2_s": 3.53e-10,
+    "diffusion_reduced_m2_s": 3.53e-10,
+    "initial_state": "reduced",
+    "initial_reduced_fraction": 1.0
+  },
+  "numerics": {
+    "grid_points": 960,
+    "time_step_s": 0.001,
+    "electrode_boundary": "linear_face",
+    "potential_root_tolerance_V": 1e-13
+  },
+  "transport": {
+    "mode": "phase_resolved",
+    "reference_environment": "bulk",
+    "electrode_environment": "bulk",
+    "environments": [
+      {
+        "name": "bulk",
+        "fraction": 1.0,
+        "partition_oxidized": 1.0,
+        "partition_reduced": 1.0,
+        "diffusion_oxidized_m2_s": 3.53e-10,
+        "diffusion_reduced_m2_s": 3.53e-10
+      }
+    ],
+    "exchange": []
+  },
+  "parameter_provenance": {
+    "source": "https://arxiv.org/abs/2106.10791",
+    "source_tables": "Table 1 mass recipes/conductivities; Table 2 apparent D and k0; SI electrochemical methods",
+    "literature_supplied": {
+      "D_cm2_s": 3.53e-06,
+      "k0_cm_s": 0.00143,
+      "bulk_concentration_M": 0.01,
+      "temperature_K": 298.15,
+      "disk_diameter_mm": 3,
+      "reference": "Ag/AgCl sat KCl",
+      "analysis_cycle": 3,
+      "instrument_iR_compensation_percent": 85
+    },
+    "assumed": {
+      "D_oxidized_equals_D_reduced": true,
+      "formal_potential_V": 0.3,
+      "formal_potential_note": "Common illustrative value fixed before comparisons; not fitted or inferred from target peaks",
+      "alpha": 0.5,
+      "effective_remaining_Ru_ohm": 0.0,
+      "Ru_note": "Residual uncompensated resistance and instrument control details unavailable; zero is a conditional omission, not a source measurement",
+      "double_layer_F_m2": 0.0,
+      "single_effective_bulk_environment": true,
+      "10mM_interpreted_as_total_bulk_concentration": true,
+      "initial_state": "all ferrocene reduced",
+      "cell_volume_mL": 20
+    },
+    "derived": {
+      "D_m2_s": 3.53e-10,
+      "k0_m_s": 1.43e-05,
+      "domain_um": 828.3912119282774,
+      "domain_rule": "6 sqrt(D \u00d7 duration of all three cycles); checked independently at fixed dx"
+    },
+    "fitted_in_this_audit": false,
+    "validation_caveat": "D and k0 were inferred by source authors from these CVs; comparisons are conditional replays, not independent property validation. No composition-to-property prediction."
+  }
+}

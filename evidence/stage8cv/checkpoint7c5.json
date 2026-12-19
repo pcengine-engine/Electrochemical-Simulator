@@ -1,0 +1,22 @@
+{
+  "stage": "7C5",
+  "status": "BOUNDED_INCREMENT_PASSED_STAGE_OPEN",
+  "parent_sha256": "8cb8776926beea5e957b2ccc613078fea9b2a650ddaf7230c912e2d7436ed59f",
+  "parent_entries_preserved": 592,
+  "new_files": {
+    "source/PHYSIMESH_MVP03_SOURCE/STAGE7C5_PLAN.md": "7c3d14f0547dee82dd461f4dc93a4ae5bcfd126e39492d09518906250fe24913",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/dependency_graph.py": "ec2d620367c181f61b998c553df64f278d90ffc039b401a9be7b22670aadf428",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7c5.py": "77f7a0b55bc0629af8eb81110e30ede8540388b4f0d9bbfb951feb993ab920dc",
+    "stage7c5.log": "9b50f17ee093a6fa49d9b3473a9ab952a87b2a960f7e0795490f9bbfe1e15760",
+    "stage7c5.xml": "5d249c7f90d504d89a5b61af9a5f2798282c071433f7c2d8c47e16d216a1d827"
+  },
+  "passed": 115,
+  "failed": 0,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "limitations": [
+    "only conductivity effective output to resistance binding; context token is caller declaration, not independent physical qualification",
+    "full regression not run",
+    "no solver authorization"
+  ]
+}

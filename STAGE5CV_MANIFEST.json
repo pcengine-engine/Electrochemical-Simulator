@@ -1,0 +1,4967 @@
+{
+  "totals": {
+    "passed": 436,
+    "failed": 1,
+    "skipped": 5,
+    "errors": 0,
+    "collection_skipped": 1
+  },
+  "unique_collected": 442,
+  "duplicate_count": 0,
+  "missing_count": 0,
+  "shards": [
+    {
+      "name": "test_alpha_qualification",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_alpha_qualification.py",
+          "--junitxml=/mnt/data/stage5cv/test_alpha_qualification.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_alpha_qualification.py::test_sixteen_input_paths",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path0]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path1]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path2]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path3]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path0]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path1]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path2]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path3]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path0]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path1]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path2]",
+          "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path3]",
+          "tests/test_alpha_qualification.py::test_ui_input_change_reexecutes_and_exports_actual_arrays",
+          "tests/test_alpha_qualification.py::test_third_cycle_peaks_and_charge_use_selected_cycle",
+          "tests/test_alpha_qualification.py::test_ui_executes_numerical_qualification_and_selected_export",
+          "tests/test_alpha_qualification.py::test_literature_units_and_mass_basis_are_frozen",
+          "tests/test_alpha_qualification.py::test_coarse_side_GCI_qualifies_the_reference_grid_not_the_finer_grid"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "2",
+        "tests": "18",
+        "time": "1.091",
+        "timestamp": "2026-12-02T03:05:51.342510+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_sixteen_input_paths",
+          "name": "test_sixteen_input_paths",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path0]",
+          "name": "test_nonfinite_rejected[nan-path0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path1]",
+          "name": "test_nonfinite_rejected[nan-path1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path2]",
+          "name": "test_nonfinite_rejected[nan-path2]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path3]",
+          "name": "test_nonfinite_rejected[nan-path3]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path0]",
+          "name": "test_nonfinite_rejected[inf-path0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path1]",
+          "name": "test_nonfinite_rejected[inf-path1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path2]",
+          "name": "test_nonfinite_rejected[inf-path2]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path3]",
+          "name": "test_nonfinite_rejected[inf-path3]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path0]",
+          "name": "test_nonfinite_rejected[-inf-path0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path1]",
+          "name": "test_nonfinite_rejected[-inf-path1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path2]",
+          "name": "test_nonfinite_rejected[-inf-path2]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path3]",
+          "name": "test_nonfinite_rejected[-inf-path3]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_ui_input_change_reexecutes_and_exports_actual_arrays",
+          "name": "test_ui_input_change_reexecutes_and_exports_actual_arrays",
+          "status": "skipped",
+          "detail": {
+            "type": "pytest.skip",
+            "message": "could not import 'streamlit.testing.v1': No module named 'streamlit'"
+          }
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_third_cycle_peaks_and_charge_use_selected_cycle",
+          "name": "test_third_cycle_peaks_and_charge_use_selected_cycle",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_ui_executes_numerical_qualification_and_selected_export",
+          "name": "test_ui_executes_numerical_qualification_and_selected_export",
+          "status": "skipped",
+          "detail": {
+            "type": "pytest.skip",
+            "message": "could not import 'streamlit.testing.v1': No module named 'streamlit'"
+          }
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_literature_units_and_mass_basis_are_frozen",
+          "name": "test_literature_units_and_mass_basis_are_frozen",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_alpha_qualification.py::test_coarse_side_GCI_qualifies_the_reference_grid_not_the_finer_grid",
+          "name": "test_coarse_side_GCI_qualifies_the_reference_grid_not_the_finer_grid",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "9c96e211633328b432e22244bf628a6247091b0b8132cc7a08824a66d9d3801b",
+      "xml_sha256": "75aee86866a2ac76ea822ec190117cc4b702b86f0e12242fc4b2f8d02744e42c"
+    },
+    {
+      "name": "test_complete_verification_corrections",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_complete_verification_corrections.py",
+          "--junitxml=/mnt/data/stage5cv/test_complete_verification_corrections.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_complete_verification_corrections.py::test_removed_diagnostics_switch_is_explicit",
+          "tests/test_complete_verification_corrections.py::test_export_method_follows_actual_route[legacy-cell_center-legacy_cell_center_BE_split_exact_exchange_exponential_EC]",
+          "tests/test_complete_verification_corrections.py::test_export_method_follows_actual_route[phase_resolved-cell_center-phase_cell_center_Schur_backward_Euler]",
+          "tests/test_complete_verification_corrections.py::test_export_method_follows_actual_route[phase_resolved-linear_face-stable_face_Schur_v03]",
+          "tests/test_complete_verification_corrections.py::test_generic_first_cycle_is_not_selected_cycle",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-bv_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-linear_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-face_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-mass_balance_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-redox_charge_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-iR_residual_V]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-bv_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-linear_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-face_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-mass_balance_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-redox_charge_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-iR_residual_V]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-bv_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-linear_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-face_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-mass_balance_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-redox_charge_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-iR_residual_V]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-bv_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-linear_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-face_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-mass_balance_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-redox_charge_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-iR_residual_V]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-bv_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-linear_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-face_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-mass_balance_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-redox_charge_residual_scaled]",
+          "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-iR_residual_V]",
+          "tests/test_complete_verification_corrections.py::test_bad_control_residual_blocks_selection[space_control]",
+          "tests/test_complete_verification_corrections.py::test_bad_control_residual_blocks_selection[time_control]",
+          "tests/test_complete_verification_corrections.py::test_bad_control_residual_blocks_selection[domain_control]",
+          "tests/test_complete_verification_corrections.py::test_verified_export_labels_qualification_metrics"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "39",
+        "time": "11.598",
+        "timestamp": "2026-12-02T03:05:54.331247+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_removed_diagnostics_switch_is_explicit",
+          "name": "test_removed_diagnostics_switch_is_explicit",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_export_method_follows_actual_route[legacy-cell_center-legacy_cell_center_BE_split_exact_exchange_exponential_EC]",
+          "name": "test_export_method_follows_actual_route[legacy-cell_center-legacy_cell_center_BE_split_exact_exchange_exponential_EC]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_export_method_follows_actual_route[phase_resolved-cell_center-phase_cell_center_Schur_backward_Euler]",
+          "name": "test_export_method_follows_actual_route[phase_resolved-cell_center-phase_cell_center_Schur_backward_Euler]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_export_method_follows_actual_route[phase_resolved-linear_face-stable_face_Schur_v03]",
+          "name": "test_export_method_follows_actual_route[phase_resolved-linear_face-stable_face_Schur_v03]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_generic_first_cycle_is_not_selected_cycle",
+          "name": "test_generic_first_cycle_is_not_selected_cycle",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-bv_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-bv_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-linear_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-linear_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-face_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-face_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-mass_balance_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-mass_balance_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-redox_charge_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-redox_charge_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-iR_residual_V]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-iR_residual_V]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-bv_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-bv_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-linear_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-linear_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-face_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-face_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-mass_balance_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-mass_balance_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-redox_charge_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-redox_charge_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-iR_residual_V]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-iR_residual_V]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-bv_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-bv_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-linear_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-linear_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-face_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-face_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-mass_balance_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-mass_balance_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-redox_charge_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-redox_charge_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-iR_residual_V]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-iR_residual_V]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-bv_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-bv_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-linear_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-linear_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-face_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-face_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-mass_balance_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-mass_balance_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-redox_charge_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-redox_charge_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-iR_residual_V]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-iR_residual_V]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-bv_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-bv_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-linear_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-linear_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-face_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-face_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-mass_balance_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-mass_balance_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-redox_charge_residual_scaled]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-redox_charge_residual_scaled]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-iR_residual_V]",
+          "name": "test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-iR_residual_V]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_bad_control_residual_blocks_selection[space_control]",
+          "name": "test_bad_control_residual_blocks_selection[space_control]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_bad_control_residual_blocks_selection[time_control]",
+          "name": "test_bad_control_residual_blocks_selection[time_control]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_bad_control_residual_blocks_selection[domain_control]",
+          "name": "test_bad_control_residual_blocks_selection[domain_control]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_complete_verification_corrections.py::test_verified_export_labels_qualification_metrics",
+          "name": "test_verified_export_labels_qualification_metrics",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "1889baba3f418dca2476ace17b705341d1a1f58032eacad771d0f5f62cc436cc",
+      "xml_sha256": "11e8c32216e50bd4c33e62c4efd5b86d89781ed7a1a868b3b9b3ee685854d47f"
+    },
+    {
+      "name": "test_coupled_transport",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_coupled_transport.py",
+          "--junitxml=/mnt/data/stage5cv/test_coupled_transport.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_coupled_transport.py::test_detailed_balance[oxidized-2]",
+          "tests/test_coupled_transport.py::test_detailed_balance[reduced-3]",
+          "tests/test_coupled_transport.py::test_coupled_mass_charge_nonnegative[0.0]",
+          "tests/test_coupled_transport.py::test_coupled_mass_charge_nonnegative[0.3]",
+          "tests/test_coupled_transport.py::test_one_environment_reduces_to_legacy",
+          "tests/test_coupled_transport.py::test_partition_equilibrium_no_electrode_perturbation",
+          "tests/test_coupled_transport.py::test_separate_partition_and_transport_influence",
+          "tests/test_coupled_transport.py::test_coupled_refinement",
+          "tests/test_coupled_transport.py::test_partition_transfer_and_finite_validation",
+          "tests/test_coupled_transport.py::test_capacitive_blank_ramp_and_volume_scope",
+          "tests/test_coupled_transport.py::test_export_phase_units_and_implicit_ec"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "11",
+        "time": "2.096",
+        "timestamp": "2026-12-02T03:06:08.068513+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_detailed_balance[oxidized-2]",
+          "name": "test_detailed_balance[oxidized-2]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_detailed_balance[reduced-3]",
+          "name": "test_detailed_balance[reduced-3]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_coupled_mass_charge_nonnegative[0.0]",
+          "name": "test_coupled_mass_charge_nonnegative[0.0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_coupled_mass_charge_nonnegative[0.3]",
+          "name": "test_coupled_mass_charge_nonnegative[0.3]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_one_environment_reduces_to_legacy",
+          "name": "test_one_environment_reduces_to_legacy",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_partition_equilibrium_no_electrode_perturbation",
+          "name": "test_partition_equilibrium_no_electrode_perturbation",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_separate_partition_and_transport_influence",
+          "name": "test_separate_partition_and_transport_influence",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_coupled_refinement",
+          "name": "test_coupled_refinement",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_partition_transfer_and_finite_validation",
+          "name": "test_partition_transfer_and_finite_validation",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_capacitive_blank_ramp_and_volume_scope",
+          "name": "test_capacitive_blank_ramp_and_volume_scope",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_coupled_transport.py::test_export_phase_units_and_implicit_ec",
+          "name": "test_export_phase_units_and_implicit_ec",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "dc1cf1114100aa29163761877f81eb4b2a73a29c74c82bbf6336ba84d926b548",
+      "xml_sha256": "e2d0d4d5bb8f63e27dd006dd29bb778e2e10f3e36f6361d25ecd591d576c6fa0"
+    },
+    {
+      "name": "test_equation_audit",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_equation_audit.py",
+          "--junitxml=/mnt/data/stage5cv/test_equation_audit.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_equation_audit.py::test_ferrocene_initialization_and_face_boundary",
+          "tests/test_equation_audit.py::test_first_cycle_and_endpoint_detection",
+          "tests/test_equation_audit.py::test_mass_basis_is_not_volume_basis",
+          "tests/test_equation_audit.py::test_initial_state_legacy_and_invalid_face",
+          "tests/test_equation_audit.py::test_fast_exchange_diffusion_limit",
+          "tests/test_equation_audit.py::test_transfer_electrochemical_potential_balance",
+          "tests/test_equation_audit.py::test_mass_based_ferrocene_ui_connection"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "1",
+        "tests": "7",
+        "time": "0.543",
+        "timestamp": "2026-12-02T03:06:12.015629+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_equation_audit.py::test_ferrocene_initialization_and_face_boundary",
+          "name": "test_ferrocene_initialization_and_face_boundary",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_equation_audit.py::test_first_cycle_and_endpoint_detection",
+          "name": "test_first_cycle_and_endpoint_detection",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_equation_audit.py::test_mass_basis_is_not_volume_basis",
+          "name": "test_mass_basis_is_not_volume_basis",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_equation_audit.py::test_initial_state_legacy_and_invalid_face",
+          "name": "test_initial_state_legacy_and_invalid_face",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_equation_audit.py::test_fast_exchange_diffusion_limit",
+          "name": "test_fast_exchange_diffusion_limit",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_equation_audit.py::test_transfer_electrochemical_potential_balance",
+          "name": "test_transfer_electrochemical_potential_balance",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_equation_audit.py::test_mass_based_ferrocene_ui_connection",
+          "name": "test_mass_based_ferrocene_ui_connection",
+          "status": "skipped",
+          "detail": {
+            "type": "pytest.skip",
+            "message": "could not import 'streamlit.testing.v1': No module named 'streamlit'"
+          }
+        }
+      ],
+      "log_sha256": "f57a1074366f71aa258fd7edfa643d1c3ab150d0715efede5d06c2d475b221c7",
+      "xml_sha256": "19ffcfeb2151add191c88e97edfe6084ebb76912453eaa4ec1ceddac03d70508"
+    },
+    {
+      "name": "test_inference",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_inference.py",
+          "--junitxml=/mnt/data/stage5cv/test_inference.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_inference.py::test_joint_recovery_across_rates",
+          "tests/test_inference.py::test_blank_and_waveform_validation",
+          "tests/test_inference.py::test_csv_import_and_invalid",
+          "tests/test_inference.py::test_conductivity_calibration"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "4",
+        "time": "1.010",
+        "timestamp": "2026-12-02T03:06:14.263458+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_inference.py::test_joint_recovery_across_rates",
+          "name": "test_joint_recovery_across_rates",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_inference.py::test_blank_and_waveform_validation",
+          "name": "test_blank_and_waveform_validation",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_inference.py::test_csv_import_and_invalid",
+          "name": "test_csv_import_and_invalid",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_inference.py::test_conductivity_calibration",
+          "name": "test_conductivity_calibration",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "00313f812180a456ffe7937fb2b03b4b821aaf1ef4e4604dbf9ca8f66d21b731",
+      "xml_sha256": "a07af99f9fa599594d74b728afb6f9cfa343131c111e81e17adca703bfa2edea"
+    },
+    {
+      "name": "test_installer",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_installer.py",
+          "--junitxml=/mnt/data/stage5cv/test_installer.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_installer.py::test_installer_prerequisites"
+        ]
+      },
+      "exit_code": 1,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "1",
+        "skipped": "0",
+        "tests": "1",
+        "time": "0.817",
+        "timestamp": "2026-12-02T03:06:16.842127+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_installer.py::test_installer_prerequisites",
+          "name": "test_installer_prerequisites",
+          "status": "failed",
+          "detail": {
+            "message": "AssertionError: assert 2 == 0\n +  where 2 = CompletedProcess(args=['/opt/pyvenv/bin/python', '/tmp/s5cv/PHYSIMESH_MVP03_SOURCE/install_physimesh.py', '--check'], ... stdout='', stderr='Please install Python 3.12 from https://www.python.org/downloads/ and run this installer again.\\n').returncode"
+          }
+        }
+      ],
+      "log_sha256": "2e1bf3f8fbecc2be8702111daad5cc488707e1daffb5f8e2850741859e8d6e78",
+      "xml_sha256": "d255962fd8d746e78434d53e6de98a61d978600c5db1ab837651ed550772b1f2"
+    },
+    {
+      "name": "test_model",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_model.py",
+          "--junitxml=/mnt/data/stage5cv/test_model.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_model.py::test_loading_and_nominal_concentration",
+          "tests/test_model.py::test_fraction_validation",
+          "tests/test_model.py::test_waveform",
+          "tests/test_model.py::test_conservation_no_loss",
+          "tests/test_model.py::test_loss_reduces_inventory",
+          "tests/test_model.py::test_conductivity"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "6",
+        "time": "0.583",
+        "timestamp": "2026-12-02T03:06:19.341341+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_model.py::test_loading_and_nominal_concentration",
+          "name": "test_loading_and_nominal_concentration",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_model.py::test_fraction_validation",
+          "name": "test_fraction_validation",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_model.py::test_waveform",
+          "name": "test_waveform",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_model.py::test_conservation_no_loss",
+          "name": "test_conservation_no_loss",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_model.py::test_loss_reduces_inventory",
+          "name": "test_loss_reduces_inventory",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_model.py::test_conductivity",
+          "name": "test_conductivity",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "83ef11ace12d1ef8964708e04e58196db7ea23f86721f1686aa707958b594b11",
+      "xml_sha256": "24e4b7c527dd4886792e6ada4c6ea36adacb6836c965c7ca01498833673a8536"
+    },
+    {
+      "name": "test_mvp02_package",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_mvp02_package.py",
+          "--junitxml=/mnt/data/stage5cv/test_mvp02_package.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_mvp02_package.py::test_partition_mass_balance",
+          "tests/test_mvp02_package.py::test_transfer_standard_states",
+          "tests/test_mvp02_package.py::test_conductivity_units_and_geometry",
+          "tests/test_mvp02_package.py::test_conductivity_coupling",
+          "tests/test_mvp02_package.py::test_invalid_morphology"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "5",
+        "time": "0.301",
+        "timestamp": "2026-12-02T03:06:21.744667+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_mvp02_package.py::test_partition_mass_balance",
+          "name": "test_partition_mass_balance",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp02_package.py::test_transfer_standard_states",
+          "name": "test_transfer_standard_states",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp02_package.py::test_conductivity_units_and_geometry",
+          "name": "test_conductivity_units_and_geometry",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp02_package.py::test_conductivity_coupling",
+          "name": "test_conductivity_coupling",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp02_package.py::test_invalid_morphology",
+          "name": "test_invalid_morphology",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "d750c6b5c659a924d0d725e172c3aa31d18a3378e9696a5ccd110b8e346a1587",
+      "xml_sha256": "b55344d8739e76b79fba2d0ffa54e1afcca4cd50019cf794620be7518b244584"
+    },
+    {
+      "name": "test_mvp03_acceptance",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_mvp03_acceptance.py",
+          "--junitxml=/mnt/data/stage5cv/test_mvp03_acceptance.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_mvp03_acceptance.py::test_A01_baseline",
+          "tests/test_mvp03_acceptance.py::test_A02_initial_states",
+          "tests/test_mvp03_acceptance.py::test_A03_constant_diffusion",
+          "tests/test_mvp03_acceptance.py::test_A04_analytic_refinement",
+          "tests/test_mvp03_acceptance.py::test_A05_face_flux_both_signs",
+          "tests/test_mvp03_acceptance.py::test_A06_BV_equilibrium",
+          "tests/test_mvp03_acceptance.py::test_A07_kinetics_and_extremes",
+          "tests/test_mvp03_acceptance.py::test_A08_coupled_iR_background_capacitance",
+          "tests/test_mvp03_acceptance.py::test_A09_complete_conservation",
+          "tests/test_mvp03_acceptance.py::test_A10_reversible_peak_separation",
+          "tests/test_mvp03_acceptance.py::test_A11_Randles_Sevcik_scaling",
+          "tests/test_mvp03_acceptance.py::test_A12_spatial_and_guarded_GCI",
+          "tests/test_mvp03_acceptance.py::test_A13_independent_time",
+          "tests/test_mvp03_acceptance.py::test_A14_domain_spacing_fixed",
+          "tests/test_mvp03_acceptance.py::test_A15_graded_mesh",
+          "tests/test_mvp03_acceptance.py::test_A16_peak_resolution_and_nonuniform_sampling",
+          "tests/test_mvp03_acceptance.py::test_A17_deterministic_selection_and_refusal",
+          "tests/test_mvp03_acceptance.py::test_A18_immutable_reproducibility",
+          "tests/test_mvp03_acceptance.py::test_A19_regression_evidence",
+          "tests/test_mvp03_acceptance.py::test_A20_errors_and_inconclusive"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "1",
+        "tests": "20",
+        "time": "1.480",
+        "timestamp": "2026-12-02T03:06:23.738991+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A01_baseline",
+          "name": "test_A01_baseline",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A02_initial_states",
+          "name": "test_A02_initial_states",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A03_constant_diffusion",
+          "name": "test_A03_constant_diffusion",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A04_analytic_refinement",
+          "name": "test_A04_analytic_refinement",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A05_face_flux_both_signs",
+          "name": "test_A05_face_flux_both_signs",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A06_BV_equilibrium",
+          "name": "test_A06_BV_equilibrium",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A07_kinetics_and_extremes",
+          "name": "test_A07_kinetics_and_extremes",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A08_coupled_iR_background_capacitance",
+          "name": "test_A08_coupled_iR_background_capacitance",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A09_complete_conservation",
+          "name": "test_A09_complete_conservation",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A10_reversible_peak_separation",
+          "name": "test_A10_reversible_peak_separation",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A11_Randles_Sevcik_scaling",
+          "name": "test_A11_Randles_Sevcik_scaling",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A12_spatial_and_guarded_GCI",
+          "name": "test_A12_spatial_and_guarded_GCI",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A13_independent_time",
+          "name": "test_A13_independent_time",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A14_domain_spacing_fixed",
+          "name": "test_A14_domain_spacing_fixed",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A15_graded_mesh",
+          "name": "test_A15_graded_mesh",
+          "status": "skipped",
+          "detail": {
+            "type": "pytest.skip",
+            "message": "A15 conditional: graded mesh deliberately not implemented; uniform Alpha only"
+          }
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A16_peak_resolution_and_nonuniform_sampling",
+          "name": "test_A16_peak_resolution_and_nonuniform_sampling",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A17_deterministic_selection_and_refusal",
+          "name": "test_A17_deterministic_selection_and_refusal",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A18_immutable_reproducibility",
+          "name": "test_A18_immutable_reproducibility",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A19_regression_evidence",
+          "name": "test_A19_regression_evidence",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_acceptance.py::test_A20_errors_and_inconclusive",
+          "name": "test_A20_errors_and_inconclusive",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "39968b4a5d2f20bdfa21abadf8715086a35ed9ac6658460d7e0a2460af78725b",
+      "xml_sha256": "5cef9eda3d105026f84d10132aa6d527296083b9addffe785e0355e174df2eb3"
+    },
+    {
+      "name": "test_mvp03_integration",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_mvp03_integration.py",
+          "--junitxml=/mnt/data/stage5cv/test_mvp03_integration.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_mvp03_integration.py::test_verified_reference_and_actual_optimiser",
+          "tests/test_mvp03_integration.py::test_cli_forward_and_visible_invalid_config",
+          "tests/test_mvp03_integration.py::test_alpha_ui_preserves_unverified_forward_label"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "1",
+        "tests": "3",
+        "time": "3.254",
+        "timestamp": "2026-12-02T03:06:26.919091+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_mvp03_integration.py::test_verified_reference_and_actual_optimiser",
+          "name": "test_verified_reference_and_actual_optimiser",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_integration.py::test_cli_forward_and_visible_invalid_config",
+          "name": "test_cli_forward_and_visible_invalid_config",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_mvp03_integration.py::test_alpha_ui_preserves_unverified_forward_label",
+          "name": "test_alpha_ui_preserves_unverified_forward_label",
+          "status": "skipped",
+          "detail": {
+            "type": "pytest.skip",
+            "message": "could not import 'streamlit.testing.v1': No module named 'streamlit'"
+          }
+        }
+      ],
+      "log_sha256": "92d080ca07228bd70620d7180a8ea2b5d3d83e265ee22e8f3581d917dd879da7",
+      "xml_sha256": "bc96b3cdbc6ef819c6b656e7e5975caeb1069f9fbbaf77f6b8a6710751ff47fa"
+    },
+    {
+      "name": "test_optional_frontend_metadata",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_optional_frontend_metadata.py",
+          "--junitxml=/mnt/data/stage5cv/test_optional_frontend_metadata.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_optional_frontend_metadata.py::test_missing_streamlit_metadata",
+          "tests/test_optional_frontend_metadata.py::test_installed_streamlit_metadata"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "2",
+        "time": "0.283",
+        "timestamp": "2026-12-02T03:06:31.910406+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_optional_frontend_metadata.py::test_missing_streamlit_metadata",
+          "name": "test_missing_streamlit_metadata",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_optional_frontend_metadata.py::test_installed_streamlit_metadata",
+          "name": "test_installed_streamlit_metadata",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "92a008925f96648e3b59dfa05639da80fb0fe814a2b8c5ac4f49c054b800fd07",
+      "xml_sha256": "5dfe2bee30ec9e7a0b5cc120623c54806dddd9a27bdd136e8b20cd9dce4b83f9"
+    },
+    {
+      "name": "test_stage2_schemas",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage2_schemas.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage2_schemas.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage2_schemas.py::test_legacy_roundtrip_and_parity[conventional]",
+          "tests/test_stage2_schemas.py::test_legacy_roundtrip_and_parity[mvp03_alpha]",
+          "tests/test_stage2_schemas.py::test_units",
+          "tests/test_stage2_schemas.py::test_unresolved",
+          "tests/test_stage2_schemas.py::test_reaction",
+          "tests/test_stage2_schemas.py::test_phase",
+          "tests/test_stage2_schemas.py::test_strict_version_and_metadata",
+          "tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_microemulsion]",
+          "tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_mvp02]",
+          "tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_mvp02_package]",
+          "tests/test_stage2_schemas.py::test_mass_loading_and_conflicts",
+          "tests/test_stage2_schemas.py::test_mesh_dt_adapter"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "12",
+        "time": "9.409",
+        "timestamp": "2026-12-02T03:06:34.004138+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_legacy_roundtrip_and_parity[conventional]",
+          "name": "test_legacy_roundtrip_and_parity[conventional]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_legacy_roundtrip_and_parity[mvp03_alpha]",
+          "name": "test_legacy_roundtrip_and_parity[mvp03_alpha]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_units",
+          "name": "test_units",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_unresolved",
+          "name": "test_unresolved",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_reaction",
+          "name": "test_reaction",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_phase",
+          "name": "test_phase",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_strict_version_and_metadata",
+          "name": "test_strict_version_and_metadata",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_microemulsion]",
+          "name": "test_other_yaml_roundtrip[nmpi_microemulsion]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_mvp02]",
+          "name": "test_other_yaml_roundtrip[nmpi_mvp02]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_mvp02_package]",
+          "name": "test_other_yaml_roundtrip[nmpi_mvp02_package]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_mass_loading_and_conflicts",
+          "name": "test_mass_loading_and_conflicts",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2_schemas.py::test_mesh_dt_adapter",
+          "name": "test_mesh_dt_adapter",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "475a202be7eab1ff3a593ca3df5d9aedb8c74ec83a6d9cbb8fb34d087ef98474",
+      "xml_sha256": "d64e434b8f2d006653a775ed2db85a48f3f37b644b5b413b9b39e76fb1ef88df"
+    },
+    {
+      "name": "test_stage2b",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage2b.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage2b.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage2b.py::test_coverage[path0]",
+          "tests/test_stage2b.py::test_coverage[path1]",
+          "tests/test_stage2b.py::test_coverage[path2]",
+          "tests/test_stage2b.py::test_coverage[path3]",
+          "tests/test_stage2b.py::test_coverage[path4]",
+          "tests/test_stage2b.py::test_tampering",
+          "tests/test_stage2b.py::test_bounds",
+          "tests/test_stage2b.py::test_constitutive_modes"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "8",
+        "time": "5.810",
+        "timestamp": "2026-12-02T03:06:45.441576+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage2b.py::test_coverage[path0]",
+          "name": "test_coverage[path0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2b.py::test_coverage[path1]",
+          "name": "test_coverage[path1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2b.py::test_coverage[path2]",
+          "name": "test_coverage[path2]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2b.py::test_coverage[path3]",
+          "name": "test_coverage[path3]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2b.py::test_coverage[path4]",
+          "name": "test_coverage[path4]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2b.py::test_tampering",
+          "name": "test_tampering",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2b.py::test_bounds",
+          "name": "test_bounds",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2b.py::test_constitutive_modes",
+          "name": "test_constitutive_modes",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "88552f8de52db082ab23d254cc5b62e00ff1f6360e7377bf1409a717173067f5",
+      "xml_sha256": "cbc7fef0ea8f615cd2b40af39ca4eb016195b6efe6d4ef31aaf3b5b8d75548e4"
+    },
+    {
+      "name": "test_stage2c",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage2c.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage2c.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage2c.py::test_inventory[path0]",
+          "tests/test_stage2c.py::test_inventory[path1]",
+          "tests/test_stage2c.py::test_inventory[path2]",
+          "tests/test_stage2c.py::test_inventory[path3]",
+          "tests/test_stage2c.py::test_inventory[path4]",
+          "tests/test_stage2c.py::test_unused_and_clamp",
+          "tests/test_stage2c.py::test_identity_migration"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "7",
+        "time": "13.658",
+        "timestamp": "2026-12-02T03:06:52.922139+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage2c.py::test_inventory[path0]",
+          "name": "test_inventory[path0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c.py::test_inventory[path1]",
+          "name": "test_inventory[path1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c.py::test_inventory[path2]",
+          "name": "test_inventory[path2]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c.py::test_inventory[path3]",
+          "name": "test_inventory[path3]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c.py::test_inventory[path4]",
+          "name": "test_inventory[path4]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c.py::test_unused_and_clamp",
+          "name": "test_unused_and_clamp",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c.py::test_identity_migration",
+          "name": "test_identity_migration",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "f234335b4c571f880a32215a0040c79862e4093b7593539bc6cd2298353ecf9a",
+      "xml_sha256": "b4de0de74f21382e9124c408d9d4918755b9d29552961ff57eade9db6285ef33"
+    },
+    {
+      "name": "test_stage2c_bounded",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage2c_bounded.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage2c_bounded.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage2c_bounded.py::test_route[False-manual-False-cell_center]",
+          "tests/test_stage2c_bounded.py::test_route[False-manual-True-cell_center]",
+          "tests/test_stage2c_bounded.py::test_route[False-manual-True-linear_face]",
+          "tests/test_stage2c_bounded.py::test_route[False-conductivity-False-cell_center]",
+          "tests/test_stage2c_bounded.py::test_route[False-conductivity-True-cell_center]",
+          "tests/test_stage2c_bounded.py::test_route[False-conductivity-True-linear_face]",
+          "tests/test_stage2c_bounded.py::test_route[True-manual-False-cell_center]",
+          "tests/test_stage2c_bounded.py::test_route[True-manual-True-cell_center]",
+          "tests/test_stage2c_bounded.py::test_route[True-manual-True-linear_face]",
+          "tests/test_stage2c_bounded.py::test_route[True-conductivity-False-cell_center]",
+          "tests/test_stage2c_bounded.py::test_route[True-conductivity-True-cell_center]",
+          "tests/test_stage2c_bounded.py::test_route[True-conductivity-True-linear_face]",
+          "tests/test_stage2c_bounded.py::test_unknown_basis_related_ion"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "13",
+        "time": "23.468",
+        "timestamp": "2026-12-02T03:07:08.273420+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[False-manual-False-cell_center]",
+          "name": "test_route[False-manual-False-cell_center]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[False-manual-True-cell_center]",
+          "name": "test_route[False-manual-True-cell_center]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[False-manual-True-linear_face]",
+          "name": "test_route[False-manual-True-linear_face]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[False-conductivity-False-cell_center]",
+          "name": "test_route[False-conductivity-False-cell_center]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[False-conductivity-True-cell_center]",
+          "name": "test_route[False-conductivity-True-cell_center]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[False-conductivity-True-linear_face]",
+          "name": "test_route[False-conductivity-True-linear_face]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[True-manual-False-cell_center]",
+          "name": "test_route[True-manual-False-cell_center]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[True-manual-True-cell_center]",
+          "name": "test_route[True-manual-True-cell_center]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[True-manual-True-linear_face]",
+          "name": "test_route[True-manual-True-linear_face]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[True-conductivity-False-cell_center]",
+          "name": "test_route[True-conductivity-False-cell_center]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[True-conductivity-True-cell_center]",
+          "name": "test_route[True-conductivity-True-cell_center]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_route[True-conductivity-True-linear_face]",
+          "name": "test_route[True-conductivity-True-linear_face]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage2c_bounded.py::test_unknown_basis_related_ion",
+          "name": "test_unknown_basis_related_ion",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "ae0ed2de84a091c7b9e7f9af8fd7a6d857108adc573f45a617fb48fd80788885",
+      "xml_sha256": "14e0026fbee4fb0b53c60d63a92cee6ef28c62373e872fa239f1f677da41a2d8"
+    },
+    {
+      "name": "test_stage3a",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage3a.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage3a.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage3a.py::test_unresolved[phase_assessment]",
+          "tests/test_stage3a.py::test_unresolved[diffusivity]",
+          "tests/test_stage3a.py::test_unresolved[partitioning]",
+          "tests/test_stage3a.py::test_unresolved[exchange]",
+          "tests/test_stage3a.py::test_unresolved[conductivity]",
+          "tests/test_stage3a.py::test_unresolved[formal_potential]",
+          "tests/test_stage3a.py::test_unresolved[kinetics]",
+          "tests/test_stage3a.py::test_tamper",
+          "tests/test_stage3a.py::test_wrong_kind",
+          "tests/test_stage3a.py::test_output_tamper"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "10",
+        "time": "17.882",
+        "timestamp": "2026-12-02T03:07:33.540785+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage3a.py::test_unresolved[phase_assessment]",
+          "name": "test_unresolved[phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3a.py::test_unresolved[diffusivity]",
+          "name": "test_unresolved[diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3a.py::test_unresolved[partitioning]",
+          "name": "test_unresolved[partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3a.py::test_unresolved[exchange]",
+          "name": "test_unresolved[exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3a.py::test_unresolved[conductivity]",
+          "name": "test_unresolved[conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3a.py::test_unresolved[formal_potential]",
+          "name": "test_unresolved[formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3a.py::test_unresolved[kinetics]",
+          "name": "test_unresolved[kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3a.py::test_tamper",
+          "name": "test_tamper",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3a.py::test_wrong_kind",
+          "name": "test_wrong_kind",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3a.py::test_output_tamper",
+          "name": "test_output_tamper",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "2ae349acdf418b7aa592967ffa00bd137e16ff05ef46abea7c99783a8b8bb2e5",
+      "xml_sha256": "ee421c434e8c39670eee542976ae8d366ae7cef1d0b9cca4d53efe6f9d578de8"
+    },
+    {
+      "name": "test_stage3b",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage3b.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage3b.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage3b.py::test_match[valid]",
+          "tests/test_stage3b.py::test_match[empty]",
+          "tests/test_stage3b.py::test_match[route]",
+          "tests/test_stage3b.py::test_match[identity]",
+          "tests/test_stage3b.py::test_match[basis]",
+          "tests/test_stage3b.py::test_match[dependency]",
+          "tests/test_stage3b.py::test_match[applicability]",
+          "tests/test_stage3b.py::test_match[conflict]",
+          "tests/test_stage3b.py::test_match[units]",
+          "tests/test_stage3b.py::test_match[unknown_related]",
+          "tests/test_stage3b.py::test_no_production_qualification"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "11",
+        "time": "0.355",
+        "timestamp": "2026-12-02T03:07:53.113777+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage3b.py::test_match[valid]",
+          "name": "test_match[valid]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3b.py::test_match[empty]",
+          "name": "test_match[empty]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3b.py::test_match[route]",
+          "name": "test_match[route]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3b.py::test_match[identity]",
+          "name": "test_match[identity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3b.py::test_match[basis]",
+          "name": "test_match[basis]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3b.py::test_match[dependency]",
+          "name": "test_match[dependency]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3b.py::test_match[applicability]",
+          "name": "test_match[applicability]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3b.py::test_match[conflict]",
+          "name": "test_match[conflict]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3b.py::test_match[units]",
+          "name": "test_match[units]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3b.py::test_match[unknown_related]",
+          "name": "test_match[unknown_related]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3b.py::test_no_production_qualification",
+          "name": "test_no_production_qualification",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "1e29590c734e3070c508ee1346ac2050ae707789b5b91f7bb2c7f9972ef5cadf",
+      "xml_sha256": "1bc2e749488988dc95b014b436cb28d857464e8711a691c33576cc92f4ff1216"
+    },
+    {
+      "name": "test_stage3c",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage3c.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage3c.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage3c.py::test_qualification[valid-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[valid-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[valid-partitioning]",
+          "tests/test_stage3c.py::test_qualification[valid-exchange]",
+          "tests/test_stage3c.py::test_qualification[valid-conductivity]",
+          "tests/test_stage3c.py::test_qualification[valid-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[valid-kinetics]",
+          "tests/test_stage3c.py::test_qualification[empty-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[empty-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[empty-partitioning]",
+          "tests/test_stage3c.py::test_qualification[empty-exchange]",
+          "tests/test_stage3c.py::test_qualification[empty-conductivity]",
+          "tests/test_stage3c.py::test_qualification[empty-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[empty-kinetics]",
+          "tests/test_stage3c.py::test_qualification[conflict-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[conflict-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[conflict-partitioning]",
+          "tests/test_stage3c.py::test_qualification[conflict-exchange]",
+          "tests/test_stage3c.py::test_qualification[conflict-conductivity]",
+          "tests/test_stage3c.py::test_qualification[conflict-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[conflict-kinetics]",
+          "tests/test_stage3c.py::test_qualification[units-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[units-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[units-partitioning]",
+          "tests/test_stage3c.py::test_qualification[units-exchange]",
+          "tests/test_stage3c.py::test_qualification[units-conductivity]",
+          "tests/test_stage3c.py::test_qualification[units-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[units-kinetics]",
+          "tests/test_stage3c.py::test_qualification[conditions-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[conditions-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[conditions-partitioning]",
+          "tests/test_stage3c.py::test_qualification[conditions-exchange]",
+          "tests/test_stage3c.py::test_qualification[conditions-conductivity]",
+          "tests/test_stage3c.py::test_qualification[conditions-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[conditions-kinetics]",
+          "tests/test_stage3c.py::test_qualification[identity-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[identity-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[identity-partitioning]",
+          "tests/test_stage3c.py::test_qualification[identity-exchange]",
+          "tests/test_stage3c.py::test_qualification[identity-conductivity]",
+          "tests/test_stage3c.py::test_qualification[identity-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[identity-kinetics]",
+          "tests/test_stage3c.py::test_qualification[user_confirmed-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[user_confirmed-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[user_confirmed-partitioning]",
+          "tests/test_stage3c.py::test_qualification[user_confirmed-exchange]",
+          "tests/test_stage3c.py::test_qualification[user_confirmed-conductivity]",
+          "tests/test_stage3c.py::test_qualification[user_confirmed-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[user_confirmed-kinetics]",
+          "tests/test_stage3c.py::test_qualification[basis-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[basis-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[basis-partitioning]",
+          "tests/test_stage3c.py::test_qualification[basis-exchange]",
+          "tests/test_stage3c.py::test_qualification[basis-conductivity]",
+          "tests/test_stage3c.py::test_qualification[basis-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[basis-kinetics]",
+          "tests/test_stage3c.py::test_qualification[dependency-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[dependency-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[dependency-partitioning]",
+          "tests/test_stage3c.py::test_qualification[dependency-exchange]",
+          "tests/test_stage3c.py::test_qualification[dependency-conductivity]",
+          "tests/test_stage3c.py::test_qualification[dependency-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[dependency-kinetics]",
+          "tests/test_stage3c.py::test_qualification[unapproved-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[unapproved-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[unapproved-partitioning]",
+          "tests/test_stage3c.py::test_qualification[unapproved-exchange]",
+          "tests/test_stage3c.py::test_qualification[unapproved-conductivity]",
+          "tests/test_stage3c.py::test_qualification[unapproved-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[unapproved-kinetics]",
+          "tests/test_stage3c.py::test_qualification[outside-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[outside-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[outside-partitioning]",
+          "tests/test_stage3c.py::test_qualification[outside-exchange]",
+          "tests/test_stage3c.py::test_qualification[outside-conductivity]",
+          "tests/test_stage3c.py::test_qualification[outside-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[outside-kinetics]",
+          "tests/test_stage3c.py::test_qualification[production-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[production-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[production-partitioning]",
+          "tests/test_stage3c.py::test_qualification[production-exchange]",
+          "tests/test_stage3c.py::test_qualification[production-conductivity]",
+          "tests/test_stage3c.py::test_qualification[production-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[production-kinetics]",
+          "tests/test_stage3c.py::test_qualification[applicability-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[applicability-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[applicability-partitioning]",
+          "tests/test_stage3c.py::test_qualification[applicability-exchange]",
+          "tests/test_stage3c.py::test_qualification[applicability-conductivity]",
+          "tests/test_stage3c.py::test_qualification[applicability-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[applicability-kinetics]",
+          "tests/test_stage3c.py::test_qualification[dependency_units-phase_assessment]",
+          "tests/test_stage3c.py::test_qualification[dependency_units-diffusivity]",
+          "tests/test_stage3c.py::test_qualification[dependency_units-partitioning]",
+          "tests/test_stage3c.py::test_qualification[dependency_units-exchange]",
+          "tests/test_stage3c.py::test_qualification[dependency_units-conductivity]",
+          "tests/test_stage3c.py::test_qualification[dependency_units-formal_potential]",
+          "tests/test_stage3c.py::test_qualification[dependency_units-kinetics]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "98",
+        "time": "3.610",
+        "timestamp": "2026-12-02T03:07:55.021416+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[valid-phase_assessment]",
+          "name": "test_qualification[valid-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[valid-diffusivity]",
+          "name": "test_qualification[valid-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[valid-partitioning]",
+          "name": "test_qualification[valid-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[valid-exchange]",
+          "name": "test_qualification[valid-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[valid-conductivity]",
+          "name": "test_qualification[valid-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[valid-formal_potential]",
+          "name": "test_qualification[valid-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[valid-kinetics]",
+          "name": "test_qualification[valid-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[empty-phase_assessment]",
+          "name": "test_qualification[empty-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[empty-diffusivity]",
+          "name": "test_qualification[empty-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[empty-partitioning]",
+          "name": "test_qualification[empty-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[empty-exchange]",
+          "name": "test_qualification[empty-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[empty-conductivity]",
+          "name": "test_qualification[empty-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[empty-formal_potential]",
+          "name": "test_qualification[empty-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[empty-kinetics]",
+          "name": "test_qualification[empty-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conflict-phase_assessment]",
+          "name": "test_qualification[conflict-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conflict-diffusivity]",
+          "name": "test_qualification[conflict-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conflict-partitioning]",
+          "name": "test_qualification[conflict-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conflict-exchange]",
+          "name": "test_qualification[conflict-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conflict-conductivity]",
+          "name": "test_qualification[conflict-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conflict-formal_potential]",
+          "name": "test_qualification[conflict-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conflict-kinetics]",
+          "name": "test_qualification[conflict-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[units-phase_assessment]",
+          "name": "test_qualification[units-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[units-diffusivity]",
+          "name": "test_qualification[units-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[units-partitioning]",
+          "name": "test_qualification[units-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[units-exchange]",
+          "name": "test_qualification[units-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[units-conductivity]",
+          "name": "test_qualification[units-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[units-formal_potential]",
+          "name": "test_qualification[units-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[units-kinetics]",
+          "name": "test_qualification[units-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conditions-phase_assessment]",
+          "name": "test_qualification[conditions-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conditions-diffusivity]",
+          "name": "test_qualification[conditions-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conditions-partitioning]",
+          "name": "test_qualification[conditions-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conditions-exchange]",
+          "name": "test_qualification[conditions-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conditions-conductivity]",
+          "name": "test_qualification[conditions-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conditions-formal_potential]",
+          "name": "test_qualification[conditions-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[conditions-kinetics]",
+          "name": "test_qualification[conditions-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[identity-phase_assessment]",
+          "name": "test_qualification[identity-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[identity-diffusivity]",
+          "name": "test_qualification[identity-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[identity-partitioning]",
+          "name": "test_qualification[identity-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[identity-exchange]",
+          "name": "test_qualification[identity-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[identity-conductivity]",
+          "name": "test_qualification[identity-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[identity-formal_potential]",
+          "name": "test_qualification[identity-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[identity-kinetics]",
+          "name": "test_qualification[identity-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[user_confirmed-phase_assessment]",
+          "name": "test_qualification[user_confirmed-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[user_confirmed-diffusivity]",
+          "name": "test_qualification[user_confirmed-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[user_confirmed-partitioning]",
+          "name": "test_qualification[user_confirmed-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[user_confirmed-exchange]",
+          "name": "test_qualification[user_confirmed-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[user_confirmed-conductivity]",
+          "name": "test_qualification[user_confirmed-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[user_confirmed-formal_potential]",
+          "name": "test_qualification[user_confirmed-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[user_confirmed-kinetics]",
+          "name": "test_qualification[user_confirmed-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[basis-phase_assessment]",
+          "name": "test_qualification[basis-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[basis-diffusivity]",
+          "name": "test_qualification[basis-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[basis-partitioning]",
+          "name": "test_qualification[basis-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[basis-exchange]",
+          "name": "test_qualification[basis-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[basis-conductivity]",
+          "name": "test_qualification[basis-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[basis-formal_potential]",
+          "name": "test_qualification[basis-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[basis-kinetics]",
+          "name": "test_qualification[basis-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency-phase_assessment]",
+          "name": "test_qualification[dependency-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency-diffusivity]",
+          "name": "test_qualification[dependency-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency-partitioning]",
+          "name": "test_qualification[dependency-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency-exchange]",
+          "name": "test_qualification[dependency-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency-conductivity]",
+          "name": "test_qualification[dependency-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency-formal_potential]",
+          "name": "test_qualification[dependency-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency-kinetics]",
+          "name": "test_qualification[dependency-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[unapproved-phase_assessment]",
+          "name": "test_qualification[unapproved-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[unapproved-diffusivity]",
+          "name": "test_qualification[unapproved-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[unapproved-partitioning]",
+          "name": "test_qualification[unapproved-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[unapproved-exchange]",
+          "name": "test_qualification[unapproved-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[unapproved-conductivity]",
+          "name": "test_qualification[unapproved-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[unapproved-formal_potential]",
+          "name": "test_qualification[unapproved-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[unapproved-kinetics]",
+          "name": "test_qualification[unapproved-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[outside-phase_assessment]",
+          "name": "test_qualification[outside-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[outside-diffusivity]",
+          "name": "test_qualification[outside-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[outside-partitioning]",
+          "name": "test_qualification[outside-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[outside-exchange]",
+          "name": "test_qualification[outside-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[outside-conductivity]",
+          "name": "test_qualification[outside-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[outside-formal_potential]",
+          "name": "test_qualification[outside-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[outside-kinetics]",
+          "name": "test_qualification[outside-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[production-phase_assessment]",
+          "name": "test_qualification[production-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[production-diffusivity]",
+          "name": "test_qualification[production-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[production-partitioning]",
+          "name": "test_qualification[production-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[production-exchange]",
+          "name": "test_qualification[production-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[production-conductivity]",
+          "name": "test_qualification[production-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[production-formal_potential]",
+          "name": "test_qualification[production-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[production-kinetics]",
+          "name": "test_qualification[production-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[applicability-phase_assessment]",
+          "name": "test_qualification[applicability-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[applicability-diffusivity]",
+          "name": "test_qualification[applicability-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[applicability-partitioning]",
+          "name": "test_qualification[applicability-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[applicability-exchange]",
+          "name": "test_qualification[applicability-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[applicability-conductivity]",
+          "name": "test_qualification[applicability-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[applicability-formal_potential]",
+          "name": "test_qualification[applicability-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[applicability-kinetics]",
+          "name": "test_qualification[applicability-kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency_units-phase_assessment]",
+          "name": "test_qualification[dependency_units-phase_assessment]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency_units-diffusivity]",
+          "name": "test_qualification[dependency_units-diffusivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency_units-partitioning]",
+          "name": "test_qualification[dependency_units-partitioning]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency_units-exchange]",
+          "name": "test_qualification[dependency_units-exchange]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency_units-conductivity]",
+          "name": "test_qualification[dependency_units-conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency_units-formal_potential]",
+          "name": "test_qualification[dependency_units-formal_potential]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3c.py::test_qualification[dependency_units-kinetics]",
+          "name": "test_qualification[dependency_units-kinetics]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "ad0bae072f662dfdd25c0d461670c0150679ba28c39467234b355579247955b1",
+      "xml_sha256": "88de0d8423235c6b55797e853b73bc4d9dcf3919dfeb9b1e2c15baf88a07f65c"
+    },
+    {
+      "name": "test_stage3d",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage3d.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage3d.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage3d.py::test_retired",
+          "tests/test_stage3d.py::test_resistance",
+          "tests/test_stage3d.py::test_ne[valid]",
+          "tests/test_stage3d.py::test_ne[basis]",
+          "tests/test_stage3d.py::test_ne[zero_temperature]",
+          "tests/test_stage3d.py::test_ne[missing]",
+          "tests/test_stage3d.py::test_ne[charge]",
+          "tests/test_stage3d.py::test_partition[0]",
+          "tests/test_stage3d.py::test_partition[1000000000.0]",
+          "tests/test_stage3d.py::test_mixture[distribution]",
+          "tests/test_stage3d.py::test_mixture[fast_exchange_diffusion]",
+          "tests/test_stage3d.py::test_mixture[feed_volume]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "12",
+        "time": "1.412",
+        "timestamp": "2026-12-02T03:08:00.642295+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage3d.py::test_retired",
+          "name": "test_retired",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_resistance",
+          "name": "test_resistance",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_ne[valid]",
+          "name": "test_ne[valid]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_ne[basis]",
+          "name": "test_ne[basis]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_ne[zero_temperature]",
+          "name": "test_ne[zero_temperature]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_ne[missing]",
+          "name": "test_ne[missing]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_ne[charge]",
+          "name": "test_ne[charge]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_partition[0]",
+          "name": "test_partition[0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_partition[1000000000.0]",
+          "name": "test_partition[1000000000.0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_mixture[distribution]",
+          "name": "test_mixture[distribution]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_mixture[fast_exchange_diffusion]",
+          "name": "test_mixture[fast_exchange_diffusion]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3d.py::test_mixture[feed_volume]",
+          "name": "test_mixture[feed_volume]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "60a458be3c16b8fa671600b1eb45e97954ca2ef046ff62278d765d859f093994",
+      "xml_sha256": "359ecb4306fae00fdcfa97b0bb0620572244fbe13bce57aaec9d7e1b6a182bd9"
+    },
+    {
+      "name": "test_stage3e",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage3e.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage3e.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage3e.py::test_dimension_and_provenance",
+          "tests/test_stage3e.py::test_scaling[0-2-2]",
+          "tests/test_stage3e.py::test_scaling[1-2-0.5]",
+          "tests/test_stage3e.py::test_scaling[2-2-0.5]",
+          "tests/test_stage3e.py::test_missing[0]",
+          "tests/test_stage3e.py::test_missing[1]",
+          "tests/test_stage3e.py::test_missing[2]",
+          "tests/test_stage3e.py::test_nonphysical[0-0]",
+          "tests/test_stage3e.py::test_nonphysical[1-0]",
+          "tests/test_stage3e.py::test_nonphysical[2-0]",
+          "tests/test_stage3e.py::test_nonphysical[0--1]",
+          "tests/test_stage3e.py::test_nonphysical[1--1]",
+          "tests/test_stage3e.py::test_nonphysical[2--1]",
+          "tests/test_stage3e.py::test_wrong_units[0]",
+          "tests/test_stage3e.py::test_wrong_units[1]",
+          "tests/test_stage3e.py::test_wrong_units[2]",
+          "tests/test_stage3e.py::test_basis",
+          "tests/test_stage3e.py::test_domain[structured_microemulsion]",
+          "tests/test_stage3e.py::test_domain[unknown]",
+          "tests/test_stage3e.py::test_domain[bicontinuous]",
+          "tests/test_stage3e.py::test_context[identity]",
+          "tests/test_stage3e.py::test_context[entered]",
+          "tests/test_stage3e.py::test_context[assumptions]",
+          "tests/test_stage3e.py::test_context[phase]",
+          "tests/test_stage3e.py::test_context[radius_identity]",
+          "tests/test_stage3e.py::test_context[applicability]",
+          "tests/test_stage3e.py::test_interval",
+          "tests/test_stage3e.py::test_invalid_interval"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "28",
+        "time": "1.195",
+        "timestamp": "2026-12-02T03:08:03.799938+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage3e.py::test_dimension_and_provenance",
+          "name": "test_dimension_and_provenance",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_scaling[0-2-2]",
+          "name": "test_scaling[0-2-2]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_scaling[1-2-0.5]",
+          "name": "test_scaling[1-2-0.5]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_scaling[2-2-0.5]",
+          "name": "test_scaling[2-2-0.5]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_missing[0]",
+          "name": "test_missing[0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_missing[1]",
+          "name": "test_missing[1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_missing[2]",
+          "name": "test_missing[2]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_nonphysical[0-0]",
+          "name": "test_nonphysical[0-0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_nonphysical[1-0]",
+          "name": "test_nonphysical[1-0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_nonphysical[2-0]",
+          "name": "test_nonphysical[2-0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_nonphysical[0--1]",
+          "name": "test_nonphysical[0--1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_nonphysical[1--1]",
+          "name": "test_nonphysical[1--1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_nonphysical[2--1]",
+          "name": "test_nonphysical[2--1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_wrong_units[0]",
+          "name": "test_wrong_units[0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_wrong_units[1]",
+          "name": "test_wrong_units[1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_wrong_units[2]",
+          "name": "test_wrong_units[2]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_basis",
+          "name": "test_basis",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_domain[structured_microemulsion]",
+          "name": "test_domain[structured_microemulsion]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_domain[unknown]",
+          "name": "test_domain[unknown]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_domain[bicontinuous]",
+          "name": "test_domain[bicontinuous]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_context[identity]",
+          "name": "test_context[identity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_context[entered]",
+          "name": "test_context[entered]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_context[assumptions]",
+          "name": "test_context[assumptions]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_context[phase]",
+          "name": "test_context[phase]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_context[radius_identity]",
+          "name": "test_context[radius_identity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_context[applicability]",
+          "name": "test_context[applicability]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_interval",
+          "name": "test_interval",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage3e.py::test_invalid_interval",
+          "name": "test_invalid_interval",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "9f73531fa42a8f2b1031333a2626505e57d3fdb9eb8f7b0503fe737fdd4481cc",
+      "xml_sha256": "f4f3674e369c8fa4ba0b6e290bc2836bbae561c4f2c7c7d57e65f94418ef1d34"
+    },
+    {
+      "name": "test_stage4a",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage4a.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage4a.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage4a.py::test_roundtrip",
+          "tests/test_stage4a.py::test_legacy[conventional]",
+          "tests/test_stage4a.py::test_legacy[mvp03_alpha]",
+          "tests/test_stage4a.py::test_legacy[nmpi_microemulsion]",
+          "tests/test_stage4a.py::test_legacy[nmpi_mvp02]",
+          "tests/test_stage4a.py::test_legacy[nmpi_mvp02_package]",
+          "tests/test_stage4a.py::test_conflict",
+          "tests/test_stage4a.py::test_unsupported[recipe percentages]",
+          "tests/test_stage4a.py::test_unsupported[AI inference]",
+          "tests/test_stage4a.py::test_unsupported[visual guess]",
+          "tests/test_stage4a.py::test_states[unknown]",
+          "tests/test_stage4a.py::test_states[not_measured]",
+          "tests/test_stage4a.py::test_states[conflicting]",
+          "tests/test_stage4a.py::test_states[out_of_scope]",
+          "tests/test_stage4a.py::test_fraction_basis",
+          "tests/test_stage4a.py::test_map",
+          "tests/test_stage4a.py::test_no_value_in_unknown",
+          "tests/test_stage4a.py::test_no_authorization",
+          "tests/test_stage4a.py::test_revision",
+          "tests/test_stage4a.py::test_recipe_cannot_establish_count",
+          "tests/test_stage4a.py::test_migration_preserves_old_claim_without_promoting",
+          "tests/test_stage4a.py::test_incomplete_total"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "22",
+        "time": "2.043",
+        "timestamp": "2026-12-02T03:08:06.766455+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage4a.py::test_roundtrip",
+          "name": "test_roundtrip",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_legacy[conventional]",
+          "name": "test_legacy[conventional]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_legacy[mvp03_alpha]",
+          "name": "test_legacy[mvp03_alpha]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_legacy[nmpi_microemulsion]",
+          "name": "test_legacy[nmpi_microemulsion]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_legacy[nmpi_mvp02]",
+          "name": "test_legacy[nmpi_mvp02]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_legacy[nmpi_mvp02_package]",
+          "name": "test_legacy[nmpi_mvp02_package]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_conflict",
+          "name": "test_conflict",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_unsupported[recipe percentages]",
+          "name": "test_unsupported[recipe percentages]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_unsupported[AI inference]",
+          "name": "test_unsupported[AI inference]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_unsupported[visual guess]",
+          "name": "test_unsupported[visual guess]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_states[unknown]",
+          "name": "test_states[unknown]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_states[not_measured]",
+          "name": "test_states[not_measured]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_states[conflicting]",
+          "name": "test_states[conflicting]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_states[out_of_scope]",
+          "name": "test_states[out_of_scope]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_fraction_basis",
+          "name": "test_fraction_basis",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_map",
+          "name": "test_map",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_no_value_in_unknown",
+          "name": "test_no_value_in_unknown",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_no_authorization",
+          "name": "test_no_authorization",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_revision",
+          "name": "test_revision",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_recipe_cannot_establish_count",
+          "name": "test_recipe_cannot_establish_count",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_migration_preserves_old_claim_without_promoting",
+          "name": "test_migration_preserves_old_claim_without_promoting",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4a.py::test_incomplete_total",
+          "name": "test_incomplete_total",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "59db344260cd3009b78b522b4be48a04c3b6b9f3c2803fb4c01e7191a4d37a65",
+      "xml_sha256": "c989f0214259fe3c81e7901f213d25da38afee8399935584fd957cff77bc6395"
+    },
+    {
+      "name": "test_stage4b",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage4b.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage4b.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage4b.py::test_valid",
+          "tests/test_stage4b.py::test_unreviewed",
+          "tests/test_stage4b.py::test_invalid[{}]",
+          "tests/test_stage4b.py::test_invalid[{]",
+          "tests/test_stage4b.py::test_invalid[{\"record_id\":\"a\",\"record_id\":\"b\"}]",
+          "tests/test_stage4b.py::test_invalid[[]]",
+          "tests/test_stage4b.py::test_states[unknown]",
+          "tests/test_stage4b.py::test_states[not_measured]",
+          "tests/test_stage4b.py::test_states[conflicting]",
+          "tests/test_stage4b.py::test_states[out_of_scope]",
+          "tests/test_stage4b.py::test_mismatch[feed]",
+          "tests/test_stage4b.py::test_mismatch[temperature]",
+          "tests/test_stage4b.py::test_mismatch[preparation]",
+          "tests/test_stage4b.py::test_mismatch[equilibration]",
+          "tests/test_stage4b.py::test_method[recipe percentages]",
+          "tests/test_stage4b.py::test_method[conductivity]",
+          "tests/test_stage4b.py::test_method[AI inference]",
+          "tests/test_stage4b.py::test_fraction_method",
+          "tests/test_stage4b.py::test_fraction_basis",
+          "tests/test_stage4b.py::test_missing_fraction",
+          "tests/test_stage4b.py::test_conflict",
+          "tests/test_stage4b.py::test_batch_conflict",
+          "tests/test_stage4b.py::test_no_records",
+          "tests/test_stage4b.py::test_unknown_feed_basis",
+          "tests/test_stage4b.py::test_conditions_observation",
+          "tests/test_stage4b.py::test_environments_not_phases",
+          "tests/test_stage4b.py::test_missing_conditions"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "27",
+        "time": "3.263",
+        "timestamp": "2026-12-02T03:08:10.481495+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage4b.py::test_valid",
+          "name": "test_valid",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_unreviewed",
+          "name": "test_unreviewed",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_invalid[{}]",
+          "name": "test_invalid[{}]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_invalid[{]",
+          "name": "test_invalid[{]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_invalid[{\"record_id\":\"a\",\"record_id\":\"b\"}]",
+          "name": "test_invalid[{\"record_id\":\"a\",\"record_id\":\"b\"}]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_invalid[[]]",
+          "name": "test_invalid[[]]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_states[unknown]",
+          "name": "test_states[unknown]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_states[not_measured]",
+          "name": "test_states[not_measured]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_states[conflicting]",
+          "name": "test_states[conflicting]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_states[out_of_scope]",
+          "name": "test_states[out_of_scope]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_mismatch[feed]",
+          "name": "test_mismatch[feed]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_mismatch[temperature]",
+          "name": "test_mismatch[temperature]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_mismatch[preparation]",
+          "name": "test_mismatch[preparation]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_mismatch[equilibration]",
+          "name": "test_mismatch[equilibration]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_method[recipe percentages]",
+          "name": "test_method[recipe percentages]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_method[conductivity]",
+          "name": "test_method[conductivity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_method[AI inference]",
+          "name": "test_method[AI inference]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_fraction_method",
+          "name": "test_fraction_method",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_fraction_basis",
+          "name": "test_fraction_basis",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_missing_fraction",
+          "name": "test_missing_fraction",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_conflict",
+          "name": "test_conflict",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_batch_conflict",
+          "name": "test_batch_conflict",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_no_records",
+          "name": "test_no_records",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_unknown_feed_basis",
+          "name": "test_unknown_feed_basis",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_conditions_observation",
+          "name": "test_conditions_observation",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_environments_not_phases",
+          "name": "test_environments_not_phases",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage4b.py::test_missing_conditions",
+          "name": "test_missing_conditions",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "686dbfc25cb3a2b5be812d6e5dbe226674dd37006867627042b3a93c70c510ff",
+      "xml_sha256": "830fa5789acf8dd5404948ad37451f887a378c5291d179b920b57bbcdafb4371"
+    },
+    {
+      "name": "test_stage5a",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5a.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage5a.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5a.py::test_roundtrip_and_conservation",
+          "tests/test_stage5a.py::test_refusal[charge]",
+          "tests/test_stage5a.py::test_refusal[atoms]",
+          "tests/test_stage5a.py::test_refusal[unknown_charge]",
+          "tests/test_stage5a.py::test_refusal[unknown_identity]",
+          "tests/test_stage5a.py::test_refusal[unknown_stoich]",
+          "tests/test_stage5a.py::test_refusal[activity]",
+          "tests/test_stage5a.py::test_refusal[standard]",
+          "tests/test_stage5a.py::test_refusal[missing_k]",
+          "tests/test_stage5a.py::test_refusal[wrong_units]",
+          "tests/test_stage5a.py::test_refusal[wrong_basis]",
+          "tests/test_stage5a.py::test_refusal[phase]",
+          "tests/test_stage5a.py::test_refusal[network]",
+          "tests/test_stage5a.py::test_refusal[version]",
+          "tests/test_stage5a.py::test_refusal[assumptions]",
+          "tests/test_stage5a.py::test_equilibrium_face",
+          "tests/test_stage5a.py::test_slow_kinetics",
+          "tests/test_stage5a.py::test_refinement[mesh]",
+          "tests/test_stage5a.py::test_refinement[time]",
+          "tests/test_stage5a.py::test_alpha_homogeneous_limit",
+          "tests/test_stage5a.py::test_two_electron_pair",
+          "tests/test_stage5a.py::test_reverse_initial_state"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "22",
+        "time": "4.508",
+        "timestamp": "2026-12-02T03:08:15.887753+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5a.py::test_roundtrip_and_conservation",
+          "name": "test_roundtrip_and_conservation",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[charge]",
+          "name": "test_refusal[charge]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[atoms]",
+          "name": "test_refusal[atoms]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[unknown_charge]",
+          "name": "test_refusal[unknown_charge]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[unknown_identity]",
+          "name": "test_refusal[unknown_identity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[unknown_stoich]",
+          "name": "test_refusal[unknown_stoich]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[activity]",
+          "name": "test_refusal[activity]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[standard]",
+          "name": "test_refusal[standard]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[missing_k]",
+          "name": "test_refusal[missing_k]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[wrong_units]",
+          "name": "test_refusal[wrong_units]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[wrong_basis]",
+          "name": "test_refusal[wrong_basis]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[phase]",
+          "name": "test_refusal[phase]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[network]",
+          "name": "test_refusal[network]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[version]",
+          "name": "test_refusal[version]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refusal[assumptions]",
+          "name": "test_refusal[assumptions]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_equilibrium_face",
+          "name": "test_equilibrium_face",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_slow_kinetics",
+          "name": "test_slow_kinetics",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refinement[mesh]",
+          "name": "test_refinement[mesh]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_refinement[time]",
+          "name": "test_refinement[time]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_alpha_homogeneous_limit",
+          "name": "test_alpha_homogeneous_limit",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_two_electron_pair",
+          "name": "test_two_electron_pair",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5a.py::test_reverse_initial_state",
+          "name": "test_reverse_initial_state",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "475f9e2650389852ac4ef687d105e4637dc3cebd50d21b9479bb11305755143a",
+      "xml_sha256": "e0172611553368e2629bd9595ff82fd674d14dcd340a87bd65dea9c2b71fc457"
+    },
+    {
+      "name": "test_stage5b",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5b.py",
+          "--junitxml=/mnt/data/stage5cv/test_stage5b.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5b.py::test_ideal",
+          "tests/test_stage5b.py::test_nonideal",
+          "tests/test_stage5b.py::test_equilibrium_and_limits",
+          "tests/test_stage5b.py::test_refusal[missing_gamma]",
+          "tests/test_stage5b.py::test_refusal[zero_gamma]",
+          "tests/test_stage5b.py::test_refusal[wrong_units]",
+          "tests/test_stage5b.py::test_refusal[wrong_basis]",
+          "tests/test_stage5b.py::test_refusal[reference]",
+          "tests/test_stage5b.py::test_refusal[quotient]",
+          "tests/test_stage5b.py::test_refusal[standard]",
+          "tests/test_stage5b.py::test_refusal[formal]",
+          "tests/test_stage5b.py::test_refusal[kinetics]",
+          "tests/test_stage5b.py::test_refusal[assumptions]",
+          "tests/test_stage5b.py::test_refusal[phase]",
+          "tests/test_stage5b.py::test_refusal[charge]",
+          "tests/test_stage5b.py::test_refusal[version]",
+          "tests/test_stage5b.py::test_refusal[missing_k]",
+          "tests/test_stage5b.py::test_refusal[conflicting_gamma]",
+          "tests/test_stage5b.py::test_asymmetric_two_electron",
+          "tests/test_stage5b.py::test_equilibrium_in_actual_first_step"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "20",
+        "time": "3.987",
+        "timestamp": "2026-12-02T03:08:22.106931+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5b.py::test_ideal",
+          "name": "test_ideal",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_nonideal",
+          "name": "test_nonideal",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_equilibrium_and_limits",
+          "name": "test_equilibrium_and_limits",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[missing_gamma]",
+          "name": "test_refusal[missing_gamma]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[zero_gamma]",
+          "name": "test_refusal[zero_gamma]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[wrong_units]",
+          "name": "test_refusal[wrong_units]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[wrong_basis]",
+          "name": "test_refusal[wrong_basis]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[reference]",
+          "name": "test_refusal[reference]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[quotient]",
+          "name": "test_refusal[quotient]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[standard]",
+          "name": "test_refusal[standard]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[formal]",
+          "name": "test_refusal[formal]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[kinetics]",
+          "name": "test_refusal[kinetics]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[assumptions]",
+          "name": "test_refusal[assumptions]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[phase]",
+          "name": "test_refusal[phase]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[charge]",
+          "name": "test_refusal[charge]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[version]",
+          "name": "test_refusal[version]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[missing_k]",
+          "name": "test_refusal[missing_k]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_refusal[conflicting_gamma]",
+          "name": "test_refusal[conflicting_gamma]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_asymmetric_two_electron",
+          "name": "test_asymmetric_two_electron",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_stage5b.py::test_equilibrium_in_actual_first_step",
+          "name": "test_equilibrium_in_actual_first_step",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "59aba3aaa79a914d655b6cefc4a7b1e3e6eda71b8501264027a39a4eed3ce745",
+      "xml_sha256": "f957a311602a010da35127da03f166d949bb584644007095a3f18c50e2e9ee9d"
+    },
+    {
+      "name": "test_verification",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_verification.py",
+          "--junitxml=/mnt/data/stage5cv/test_verification.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_verification.py::test_invalid[path0-0]",
+          "tests/test_verification.py::test_invalid[path1-1.5]",
+          "tests/test_verification.py::test_invalid[path2--1]",
+          "tests/test_verification.py::test_invalid[path3-nan]",
+          "tests/test_verification.py::test_invalid[path4-1.5]",
+          "tests/test_verification.py::test_cycles",
+          "tests/test_verification.py::test_diffusion_neumann",
+          "tests/test_verification.py::test_charge_and_mass[0]",
+          "tests/test_verification.py::test_charge_and_mass[0.3]",
+          "tests/test_verification.py::test_reversible_benchmark_and_refinement",
+          "tests/test_verification.py::test_ir_and_export",
+          "tests/test_verification.py::test_zero_analyte",
+          "tests/test_verification.py::test_mass_basis_and_config_roundtrip"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "13",
+        "time": "14.838",
+        "timestamp": "2026-12-02T03:08:27.769454+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_verification.py::test_invalid[path0-0]",
+          "name": "test_invalid[path0-0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_invalid[path1-1.5]",
+          "name": "test_invalid[path1-1.5]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_invalid[path2--1]",
+          "name": "test_invalid[path2--1]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_invalid[path3-nan]",
+          "name": "test_invalid[path3-nan]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_invalid[path4-1.5]",
+          "name": "test_invalid[path4-1.5]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_cycles",
+          "name": "test_cycles",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_diffusion_neumann",
+          "name": "test_diffusion_neumann",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_charge_and_mass[0]",
+          "name": "test_charge_and_mass[0]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_charge_and_mass[0.3]",
+          "name": "test_charge_and_mass[0.3]",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_reversible_benchmark_and_refinement",
+          "name": "test_reversible_benchmark_and_refinement",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_ir_and_export",
+          "name": "test_ir_and_export",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_zero_analyte",
+          "name": "test_zero_analyte",
+          "status": "passed",
+          "detail": null
+        },
+        {
+          "nodeid": "tests/test_verification.py::test_mass_basis_and_config_roundtrip",
+          "name": "test_mass_basis_and_config_roundtrip",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "169e41a7a39ea3949ac67a70759813349b6f42204000f61992a23d86eca853c2",
+      "xml_sha256": "f9b5a5fae0cb2931546df35ef26278fd7f2ed53712aa67fd0d62c3bc8f7b2e67"
+    },
+    {
+      "name": "test_stage5c_0",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_single",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_0.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_single"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.517",
+        "timestamp": "2026-12-02T03:08:44.454608+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_single",
+          "name": "test_single",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "a447b0ef6625e5f28651aff634c1379f233d8e6c96a9490bcd361bc624dc0b5f",
+      "xml_sha256": "92dbeac55ffb51c844d2f906abe844c48baafe4e1d150e4e2d2abcd62e286589"
+    },
+    {
+      "name": "test_stage5c_1",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_superposition[False]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_1.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_superposition[False]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "2.146",
+        "timestamp": "2026-12-02T03:08:47.665547+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_superposition[False]",
+          "name": "test_superposition[False]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "01b75beb7b0597f640ac9f620561b3967e0cb9c22b749c45c463e054acf44ace",
+      "xml_sha256": "7176b75975fec37dfacb9f790b15256db2093601953a494ee79837a8ab2bee27"
+    },
+    {
+      "name": "test_stage5c_2",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_superposition[True]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_2.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_superposition[True]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "2.273",
+        "timestamp": "2026-12-02T03:08:51.501504+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_superposition[True]",
+          "name": "test_superposition[True]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "653a4be89e5143db9f8d3b1731f1e0a5ac9eaa419f7ef21c42f76641e5de69ea",
+      "xml_sha256": "a8d30a28742a23aebde235e276e510da51d7de907e23a2e4e07f21e319f3f7b6"
+    },
+    {
+      "name": "test_stage5c_3",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_equilibrium",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_3.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_equilibrium"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.806",
+        "timestamp": "2026-12-02T03:08:55.497524+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_equilibrium",
+          "name": "test_equilibrium",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "117fc97efab587b02a2738f5b524caed8febb1be274d8e11bdb4e245c4ebed78",
+      "xml_sha256": "25522b446ab721bcd54ca95752a9747ca8ed190681ac322eb134aec991783939"
+    },
+    {
+      "name": "test_stage5c_4",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[shared]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_4.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[shared]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "2.257",
+        "timestamp": "2026-12-02T03:08:59.153582+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[shared]",
+          "name": "test_reject[shared]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "4c1d70bc70c2221300b17f315e1384e26ab66137234ed663e4093b48bfadd9ca",
+      "xml_sha256": "7cbe276940b091c8ab0f1943a624bfeef8848a5476b4be98651ce5904f3d2997"
+    },
+    {
+      "name": "test_stage5c_5",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[duplicate_reaction]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_5.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[duplicate_reaction]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.594",
+        "timestamp": "2026-12-02T03:09:03.034727+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[duplicate_reaction]",
+          "name": "test_reject[duplicate_reaction]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "0cd644fd40330429ec4c9aedb5c39f6dfd25770b8a253697bc892efb822968d7",
+      "xml_sha256": "fdbc1c961f7b2cff260b58df776d6a607f223f9bdfe29b9b39544b01ac82fb55"
+    },
+    {
+      "name": "test_stage5c_6",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[phase]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_6.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[phase]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.564",
+        "timestamp": "2026-12-02T03:09:06.428293+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[phase]",
+          "name": "test_reject[phase]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "8964ec0c2d96a99a0012763cb299d0385e0125f9a98c492b18fdae2e013f728a",
+      "xml_sha256": "7f28875c5b3e2b2eaaca88b4b59bc18dba4d420db3100b6e0529c8824a8ec2c8"
+    },
+    {
+      "name": "test_stage5c_7",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[reference]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_7.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[reference]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.598",
+        "timestamp": "2026-12-02T03:09:09.588531+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[reference]",
+          "name": "test_reject[reference]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "1a66abe03b6728e6f464afeaafc29f0b4ee7a563d2b6a2dc77c82c9c357a9fe3",
+      "xml_sha256": "184b06f4cf2a73550df07d6264cc4937ea7e872ec89345f33b2ffabf5722e8dd"
+    },
+    {
+      "name": "test_stage5c_8",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[grid]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_8.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[grid]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.661",
+        "timestamp": "2026-12-02T03:09:12.912865+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[grid]",
+          "name": "test_reject[grid]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "e14a6292fe4346dd292bd6fdc0609de743f05184b6b9322a46f58b2459874476",
+      "xml_sha256": "562d4e77f5d3359440a94eca42c20454baaad0f34c934b8ac97c3ec05fb7570e"
+    },
+    {
+      "name": "test_stage5c_9",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[assumptions]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_9.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[assumptions]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.749",
+        "timestamp": "2026-12-02T03:09:16.405136+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[assumptions]",
+          "name": "test_reject[assumptions]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "31f2b12d852981175b117bcecb0662b3991c4d27286072f1b4554ac21ab115c7",
+      "xml_sha256": "bdbc1a7edd50f792e6d22662c2bb9371b4dc2c793e9aeec3a8ec4d18edd0f082"
+    },
+    {
+      "name": "test_stage5c_10",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[charge]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_10.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[charge]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.301",
+        "timestamp": "2026-12-02T03:09:19.994867+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[charge]",
+          "name": "test_reject[charge]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "e6c649e59e5603dcfdc2e052cedf668eafc0625e294a29d30d2bfdf64660ab10",
+      "xml_sha256": "a05f92e070286e301b288b77fc21726cdd134b08df622065d8be1853db6c54d1"
+    },
+    {
+      "name": "test_stage5c_11",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[atoms]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_11.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[atoms]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.179",
+        "timestamp": "2026-12-02T03:09:23.192123+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[atoms]",
+          "name": "test_reject[atoms]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "392b582e7c6e6f786f0689272be7632a2d498c4c99ce93770c01f072300a79fe",
+      "xml_sha256": "e88b5a1602fa279b6c7a1dbb410442be14f16e4574c4a3b2161191b6cf89a5a4"
+    },
+    {
+      "name": "test_stage5c_12",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[standard]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_12.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[standard]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.560",
+        "timestamp": "2026-12-02T03:09:26.188656+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[standard]",
+          "name": "test_reject[standard]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "8964ec0c2d96a99a0012763cb299d0385e0125f9a98c492b18fdae2e013f728a",
+      "xml_sha256": "47a3b8ca0b987f324f89cc7ee278340a51b712081f5853d1b3fa6a5568b0c269"
+    },
+    {
+      "name": "test_stage5c_13",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[missing_gamma]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_13.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[missing_gamma]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.865",
+        "timestamp": "2026-12-02T03:09:29.423000+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[missing_gamma]",
+          "name": "test_reject[missing_gamma]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "73ab25e5a09c8277c54b97bb33c5b1bc964033e409a0798d74ea5db724db749b",
+      "xml_sha256": "4a07451a364ed20c27f56bfbd27b840567ba612049c630c2198aa740c50c87bd"
+    },
+    {
+      "name": "test_stage5c_14",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_reject[version]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_14.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_reject[version]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.754",
+        "timestamp": "2026-12-02T03:09:33.155769+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_reject[version]",
+          "name": "test_reject[version]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "31f2b12d852981175b117bcecb0662b3991c4d27286072f1b4554ac21ab115c7",
+      "xml_sha256": "9e907b9f648bd6fa404c3b060f49b989a52be12004ef87edc95d842cce053823"
+    },
+    {
+      "name": "test_stage5c_15",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_refinement[mesh]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_15.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_refinement[mesh]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "5.389",
+        "timestamp": "2026-12-02T03:09:36.772684+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_refinement[mesh]",
+          "name": "test_refinement[mesh]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "bb2a38164262bf4ca527b4464e0643f1a742c472f988bc9bd5cc227267c7a754",
+      "xml_sha256": "02c7c22be64233bca02dbbdceb03b23170f1c5ba3b76f7a81da978b3d00a9781"
+    },
+    {
+      "name": "test_stage5c_16",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5c.py::test_refinement[time]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5c_16.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5c.py::test_refinement[time]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "4.961",
+        "timestamp": "2026-12-02T03:09:43.968107+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5c.py::test_refinement[time]",
+          "name": "test_refinement[time]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "937c27c94da10c3de820b808e59f44a35e7cbe8d37b4cacc359af64e29ae6d67",
+      "xml_sha256": "1150c424a83e8af44aaf36da55cbbe100af3c113c2b655d824b841ae8b630c5d"
+    },
+    {
+      "name": "test_stage5cv_0",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5cv.py::test_domain[True]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5cv_0.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5cv.py::test_domain[True]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "6.231",
+        "timestamp": "2026-12-02T03:09:50.711002+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5cv.py::test_domain[True]",
+          "name": "test_domain[True]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "3505c63614e0e7a148de9b04c6f41b033d99179a5f2761e50bb62432044da326",
+      "xml_sha256": "ca5d1045a6a59ec57ac7d9ac8a8d6cdabe07cce7d0943d9b9067d0fffcc97df5"
+    },
+    {
+      "name": "test_stage5cv_1",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5cv.py::test_domain[False]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5cv_1.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5cv.py::test_domain[False]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "6.169",
+        "timestamp": "2026-12-02T03:09:58.874709+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5cv.py::test_domain[False]",
+          "name": "test_domain[False]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "273fb7482d38aa3f7fa2816aa6395f925aacc0af6a3cd2d28120aabe56b76788",
+      "xml_sha256": "b9012624fb076a34214bb14356c34d3631ae999d09185d5ffbb756a7b2aaa485"
+    },
+    {
+      "name": "test_stage5cv_2",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5cv.py::test_counts[1]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5cv_2.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5cv.py::test_counts[1]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "1.490",
+        "timestamp": "2026-12-02T03:10:06.783658+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5cv.py::test_counts[1]",
+          "name": "test_counts[1]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "7b0ddc0b4048defd352f92b4341837f207c70d0027eba8f89af2aee50355f0fb",
+      "xml_sha256": "2298c9175454459336fc662da6d8960d8d98bcb9a98ea1fc5bdb4b0e9419ba58"
+    },
+    {
+      "name": "test_stage5cv_3",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5cv.py::test_counts[2]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5cv_3.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5cv.py::test_counts[2]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "2.103",
+        "timestamp": "2026-12-02T03:10:09.925606+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5cv.py::test_counts[2]",
+          "name": "test_counts[2]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "207d75cc7cdb9d37eeda57d787b238701f7288959f0c55ac0839b7988e96d460",
+      "xml_sha256": "90e3f5e9c2df37765293c98d411ac454d8d790eccf6e49dd4842d73d0292e07f"
+    },
+    {
+      "name": "test_stage5cv_4",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5cv.py::test_counts[3]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5cv_4.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5cv.py::test_counts[3]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "2.893",
+        "timestamp": "2026-12-02T03:10:13.801211+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5cv.py::test_counts[3]",
+          "name": "test_counts[3]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "b6e707f3e23368c94164977409331ba729325920ef6a37d4381a34a5da4d4bca",
+      "xml_sha256": "a5d31117a05eee6a11a07302e839171f7315b1a970bd84f81192c70126057509"
+    },
+    {
+      "name": "test_stage5cv_5",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_stage5cv.py::test_counts[8]",
+          "--junitxml=/mnt/data/stage5cv/test_stage5cv_5.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": [
+          "tests/test_stage5cv.py::test_counts[8]"
+        ]
+      },
+      "exit_code": 0,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "6.514",
+        "timestamp": "2026-12-02T03:10:18.633559+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": "tests/test_stage5cv.py::test_counts[8]",
+          "name": "test_counts[8]",
+          "status": "passed",
+          "detail": null
+        }
+      ],
+      "log_sha256": "d834d42e66e9c8a50b7c3bc6a3dc1be8488d7c025defa94b62ad19b15117c433",
+      "xml_sha256": "d56f59b66611b5ace10088be476671f306fadc3a5ad0d5153cb01f1c2cc4abca"
+    },
+    {
+      "name": "test_app",
+      "command": {
+        "argv": [
+          "/opt/pyvenv/bin/python",
+          "-m",
+          "pytest",
+          "-q",
+          "-ra",
+          "tests/test_app.py",
+          "--junitxml=/mnt/data/stage5cv/test_app.xml"
+        ],
+        "cwd": "/tmp/s5cv/PHYSIMESH_MVP03_SOURCE",
+        "env": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "expected": []
+      },
+      "exit_code": 5,
+      "junit": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "1",
+        "tests": "1",
+        "time": "0.014",
+        "timestamp": "2026-12-02T03:10:26.928399+00:00",
+        "hostname": "cd972b263235"
+      },
+      "cases": [
+        {
+          "nodeid": null,
+          "name": "tests.test_app",
+          "status": "collection_skipped",
+          "detail": {
+            "message": "collection skipped"
+          }
+        }
+      ],
+      "log_sha256": "902496c49f148de8a0f36f1877a80474f3d4f0f2af74072ebda382becea21f7e",
+      "xml_sha256": "8b97c0c3eb39235decacb4e4fba31227f082ad32802b447b53c5ab52901d4d61"
+    }
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pytest": "9.0.2",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "pyyaml": "6.0.3"
+  },
+  "source_archive_sha256": "2b9abe4393c2cc013e12eb1f4c222b8725c5537fb452e4d88c4a05d9c1850295",
+  "closure_archive_sha256": "cf7042998b79d6eaabed35523b3aa9dd5c5fe1ba78fd905053119d9e429233b3",
+  "original_files_verified": 486,
+  "test_generated_observations_restored": [],
+  "certificate_sha256": "76050d65558a42e9cc6a8ad761e9d3015f2c6784666a14b84984f0c779712251",
+  "reference_sha256": "8e916ba388c918ff1e2784c53f360d41aa69572bb5fa14128834c6f68e0a0d44",
+  "locked_runtime_qualified": false,
+  "experimental_validation": false,
+  "predictive_readiness": false,
+  "route_coverage_sha256": "fd4732251bd320afec3628171e26a946653f1eaa3d6774ea5f3b86da99ea557a",
+  "study_output_environment": {
+    "STAGE5CV_OUTPUT": "/mnt/data/stage5cv/raw"
+  },
+  "collection_command": [
+    "python",
+    "-m",
+    "pytest",
+    "--collect-only",
+    "-q"
+  ],
+  "collection_exit_code": 0,
+  "raw_sha256": {
+    "raw/count_1.json": "37c0077c57e41e53a891b92685cb834a4746c79c9050d5ce032836e847dd321f",
+    "raw/count_1.npz": "e8cc5ba6d6ddbe30eb9d9604383d4c0c2a85376fb21a08269b523e93332926cf",
+    "raw/count_1_audit.json": "ee68a871cc2bff3c12807839de7a572f6476dbf4b23b09956ad6a14b31369c4b",
+    "raw/count_2.json": "704d7d5f21e8be5c981e0dcf69569c15b6b867a1a2a196f112fb97a1a98085bf",
+    "raw/count_2.npz": "41452a4b69bf456d6c35120a8d7a5f86a0a1a3ed480de111ee65e60088826b6f",
+    "raw/count_2_audit.json": "2e3af615ecfb3f204a190a1f3f1f3abcb0d91ccfb64e81d351d28bd4d899aeee",
+    "raw/count_3.json": "d3da3489458f5f067a2c5aec63164622fb4b85ac9e1c17fe9d543168c8da1e82",
+    "raw/count_3.npz": "74e35447143e73dbf7d13509b3fd8ae21ad818175a917df58a67c3c70a4d4502",
+    "raw/count_3_audit.json": "bb78071cb2cd1216f2ae25a9e5f3f7a11bec025cd6c2bf49b71795c60f7e0048",
+    "raw/count_8.json": "d359e37f5103c90ceb43a6d2d9fc8821012d2a5f4812432fb49fd862443b95b4",
+    "raw/count_8.npz": "5e1d4b58d60e173cc1358224e59f75ad94209357dde80b3145c0772289d541a3",
+    "raw/count_8_audit.json": "2a24ad2aa0666b1fa5453e81f5d84007dfd388326465faa75844332f56356405",
+    "raw/ideal_120.json": "7ebaa6f4985ad259ce24bdb4cbb8564f1590bb28b33b7686c996f00bd1983383",
+    "raw/ideal_120.npz": "7afe8d6d966f37a7194e606f2b70675d8f3bb06920e43f16ed2a9cc7b42d83f1",
+    "raw/ideal_120_audit.json": "2a60b744ef8501b958f9ced3b8a10a2965daac6e51b045751705e55587384af2",
+    "raw/ideal_240.json": "625c713c2efad61881f12243084851fe3607890e2253552bf0cd3b0d1b3aca2c",
+    "raw/ideal_240.npz": "1d089dd18fe909add08f20834e2bac02d727d6f10394dcc4d4e0f58a4fcee560",
+    "raw/ideal_240_audit.json": "63e6f6f4196218683c9e5c780a51de439a95acde5e734cd669c80da92af8c57c",
+    "raw/ideal_480.json": "01a2653d89fd7349d498a6152ff764976ecdc83e03cbae156e641f05deb80ea7",
+    "raw/ideal_480.npz": "320e399da8d6e44c03d623a1983dfc5d23a134a470611984c039b1f30f02f41b",
+    "raw/ideal_480_audit.json": "55d0bd0d99bc34bfaa0dd9a4d7334663949156eb7ef776455ba69607f196a674",
+    "raw/ideal_comparison.json": "469cde69c03071528a335d7a5242cb722a5d5a0cc0a32ce03e5a272306bdc7fc",
+    "raw/nonideal_120.json": "2ee6cb7ec8195697b91a62d734ba1319f0a34db33f1ff16b67a9dbcb8a8bb3b1",
+    "raw/nonideal_120.npz": "16956d8328d5918d67f26c52c68ecfa5e9ae9b4ee5118925290a38c96b611068",
+    "raw/nonideal_120_audit.json": "7c6881f7e3a7d2a5f84e4496220a534c09237c46dac44aeac0844ede3561e135",
+    "raw/nonideal_240.json": "bef65cc2869a937afd8aa1c1753785b31ecf61fabc0345449b5ade8393a7fd06",
+    "raw/nonideal_240.npz": "c3445185bd88e26958bea1f57140b9697d6fca01c490908f6fcbfa86cfce6337",
+    "raw/nonideal_240_audit.json": "e5f3595168c2d7576e8d1812e36a58b0abb264366f3513674710842d71dd01ed",
+    "raw/nonideal_480.json": "0b16cada68e669d8b675ae20dbf54430ba17c94384a190429806affc94b84113",
+    "raw/nonideal_480.npz": "a1f057b6bbb7b73d9af82b3683343a63d00befbe01caa8d6755c0173176436f8",
+    "raw/nonideal_480_audit.json": "b7ba827a73f7c83128d21c95b19e93bfe6777fa2caf5a875ee3aeab41c96d5ed",
+    "raw/nonideal_comparison.json": "41e5771caf57414139381bd9f477109a52ffdf1c77e70a26707cceece24a5787"
+  },
+  "new_files": {
+    "tests/test_stage5cv.py": "f84dd8a4cb5ba53d32a18d790dcdf9168299a652ce4253751d37b89d92c00ca8",
+    "scripts/stage5cv_coverage.py": "5b7578c44172f2053de3111354d0097c90d8d5788f8719528d80c0e0ef2efedc",
+    "STAGE5CV_README.md": "cfe1b5f6f1d3de7579953015a22d35c42dfceb25185fa96f01bf4c257a62e100",
+    "STAGE5CV_SOURCE_COVERAGE.json": "fd4732251bd320afec3628171e26a946653f1eaa3d6774ea5f3b86da99ea557a"
+  },
+  "closure_archive_sha256_note": "Historical closure archive hash retained for provenance; not used to reconstruct Stage 5C-V."
+}

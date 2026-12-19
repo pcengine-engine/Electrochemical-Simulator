@@ -1,0 +1,19 @@
+{
+  "relative_mass_balance_error": 1.964801369691059e-13,
+  "inventory": {
+    "nominal_redox_M": 0.001,
+    "redox_moles": 2e-05,
+    "single_side_theoretical_C": 1.9297066424000002,
+    "single_side_theoretical_mAh": 0.5360296228888889,
+    "single_side_utilized_mAh": 0.5360296228888889,
+    "warning": "A full battery requires both half-cells, membrane, flow, SOC and polarization models."
+  },
+  "conductivity_S_m": 1.0,
+  "uncompensated_resistance_ohm": 0.0,
+  "conductivity_provenance": "illustrative input",
+  "electrical_closure_max_error_V": 0.0,
+  "parameter_provenance": {
+    "status": "illustrative until documented"
+  },
+  "solver_mode": "legacy"
+}

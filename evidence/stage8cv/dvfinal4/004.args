@@ -1,0 +1,1 @@
+["tests/test_stage5dv5.py::test_envelope_and_parity", "tests/test_stage5dv5.py::test_equilibrium_and_zero_concentration", "tests/test_stage5dv5.py::test_extreme_coefficients_json"]

@@ -1,0 +1,14 @@
+{
+  "parent_sha256": "088f90f0cf1342c612f7ac5291a42c310bbdab1b98231a2e16499816fda58903",
+  "changed_existing": [],
+  "new_files": {
+    "electrochem/presolver/qualification.py": "bdf88223cce4535c1dbbe06beb15fa868939a81db59a96a6c1f4fc8b4d0dcfeb",
+    "tests/test_stage3c.py": "9045874e1cc36be9aafc18ce7bb44cb74fc0d7260995495c045f729b4ead0b0f",
+    "STAGE3C_README.md": "d4a78cd2f9281c5e6c964efbb5ac88dc18ec55658d2c333807f3ac83ddbb981b"
+  },
+  "tests": {
+    "matching": 109,
+    "parity": 1
+  },
+  "production_registry": []
+}

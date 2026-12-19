@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="0.768" timestamp="2026-12-03T23:27:10.767934+00:00" hostname="3ee31076f5cc"><testcase classname="tests.test_stage2c_bounded" name="test_unknown_basis_related_ion" time="0.403" /></testsuite></testsuites>

@@ -1,0 +1,10 @@
+{
+  "executed": true,
+  "stable_under_candidate_permutation": true,
+  "first_status": "VERIFIED",
+  "second_status": "VERIFIED",
+  "candidate_count": 9,
+  "selected_configuration_sha256": "9fd5392225362461efb8189c937360da578788d2889156adaf8b63e5b031983b",
+  "cost_model": "uniform unknowns per species \u00d7 time steps; deterministic tie-break N,dt,configuration hash",
+  "source": "actual tested candidate/control solves; repeat explicitly reuses identical-configuration run cache"
+}

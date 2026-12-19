@@ -1,0 +1,1 @@
+["tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path0]", "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path1]", "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path2]", "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path3]", "tests/test_alpha_qualification.py::test_sixteen_input_paths"]

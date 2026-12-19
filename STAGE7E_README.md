@@ -1,0 +1,5 @@
+# Stage 7E bounded local API
+Install requirements-api.txt in the supported environment. Run from source root:
+`python -m uvicorn electrochem.api.service:app --host 127.0.0.1 --port 8000 --workers 1`
+GET /v1/status; GET /v1/reference returns raw canonical JSON and fingerprint.
+POST /v1/interpret accepts raw and format (json/yaml/text). POST /v1/qualify accepts raw, expected_sha256, exploratory_consent, assumed_consent, qualification_consent. All consent fields must be actual booleans. Qualification is synchronous, one in-flight worker per process. 400 invalid envelope, 413 oversized, 415 content type, 422 authorization denied, 429 busy, 503 qualification failure. OpenAPI route exists but manual envelope schemas are documented here. No network deployment, authentication, persistent jobs, cancellation or cross-process quota. Do not expose publicly. Existing worker Linux/prlimit requirements remain. No arbitrary solver execution. No experimental validation or predictive authorization.

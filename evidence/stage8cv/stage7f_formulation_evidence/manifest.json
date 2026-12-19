@@ -1,0 +1,18 @@
+{
+  "parent_sha256": "8f3987ace9616a2a4754a8a34328c15d9ac6e5646a7e9966a19aa4fc733bb8a0",
+  "tests_passed": 16,
+  "new_tests": 9,
+  "regression_tests": 7,
+  "status": "BOUNDED_FORMULATION_INTAKE_PASS",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "browser_tested": false,
+  "modified": [
+    "source/PHYSIMESH_MVP03_SOURCE/app_stage7f.py"
+  ],
+  "limitations": [
+    "intake only",
+    "property evidence API only; no UI editor",
+    "no browser qualification"
+  ]
+}

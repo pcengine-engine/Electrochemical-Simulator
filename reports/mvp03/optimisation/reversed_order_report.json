@@ -1,0 +1,3499 @@
+{
+  "status": "VERIFIED",
+  "selection": {
+    "label": "candidate_8",
+    "configuration": {
+      "cell": {
+        "diffusion_domain_um": 600.0,
+        "electrode_spacing_mm": 3,
+        "electrolyte_volume_mL": 20,
+        "resistance_mode": "manual",
+        "uncompensated_resistance_ohm": 0.0
+      },
+      "cv": {
+        "cycles": 1,
+        "end_V": 0.25,
+        "reference_electrode": "configured theoretical reference (no conversion)",
+        "scan_rate_V_s": 0.1,
+        "start_V": 0.25,
+        "vertex_V": -0.25
+      },
+      "electrode": {
+        "double_layer_capacitance_F_m2": 0.0,
+        "electron_transfer_k0_m_s": 0.01,
+        "geometry": "planar_disk",
+        "kinetic_active_fraction": 1.0,
+        "material": "glassy_carbon",
+        "radius_mm": 1.5,
+        "transfer_coefficient": 0.5
+      },
+      "electrolyte": {
+        "background": {
+          "cathodic_onset_V": -1.8,
+          "cathodic_scale_A_m2": 0.0,
+          "cathodic_slope_V": 0.1
+        },
+        "chemical_loss_rate_s": 0.0,
+        "conductivity_S_m": 1.0,
+        "redox_accessible_fraction": 1.0,
+        "redox_concentration_M": 0.001,
+        "temperature_K": 298.15,
+        "type": "conventional"
+      },
+      "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+      "numerics": {
+        "electrode_boundary": "linear_face",
+        "grid_points": 120,
+        "potential_root_tolerance_V": 1e-13,
+        "time_step_s": 0.01
+      },
+      "parameter_provenance": {
+        "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+        "status": "illustrative physical inputs, no experimental calibration"
+      },
+      "redox": {
+        "diffusion_oxidized_m2_s": 1e-09,
+        "diffusion_reduced_m2_s": 1e-09,
+        "electrons": 1,
+        "formal_potential_V": 0.0,
+        "initial_reduced_fraction": 0.0,
+        "initial_state": "oxidized"
+      },
+      "transport": {
+        "electrode_environment": "bulk",
+        "environments": [
+          {
+            "diffusion_oxidized_m2_s": 1e-09,
+            "diffusion_reduced_m2_s": 1e-09,
+            "fraction": 1.0,
+            "name": "bulk",
+            "partition_oxidized": 1.0,
+            "partition_reduced": 1.0
+          }
+        ],
+        "exchange": [],
+        "mode": "phase_resolved",
+        "reference_environment": "bulk"
+      }
+    },
+    "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+    "configuration_sha256": "9fd5392225362461efb8189c937360da578788d2889156adaf8b63e5b031983b",
+    "qois": {
+      "anodic_peak_A": 1.3667761930942569e-05,
+      "cathodic_peak_A": -1.897306116004166e-05,
+      "anodic_potential_V": 0.03005177846609928,
+      "cathodic_potential_V": -0.02922280384418487,
+      "peak_separation_V": 0.05927458231028415,
+      "faradaic_charge_C": -2.8315078486545712e-05
+    },
+    "peaks": {
+      "anodic": {
+        "current_A": 1.3667761930942569e-05,
+        "potential_V": 0.03005177846609928,
+        "time_s": 7.800517784660993,
+        "sample_index": 780,
+        "resolved": true,
+        "method": "local_quadratic_time",
+        "status": "RESOLVED",
+        "sampling_resolution_V": 0.0010000000000000009,
+        "potential_interval_V": [
+          0.029000000000000026,
+          0.031000000000000028
+        ]
+      },
+      "cathodic": {
+        "current_A": -1.897306116004166e-05,
+        "potential_V": -0.02922280384418487,
+        "time_s": 2.7922280384418485,
+        "sample_index": 279,
+        "resolved": true,
+        "method": "local_quadratic_time",
+        "status": "RESOLVED",
+        "sampling_resolution_V": 0.0010000000000000009,
+        "potential_interval_V": [
+          -0.030000000000000027,
+          -0.028000000000000025
+        ]
+      },
+      "peak_separation_V": 0.05927458231028415,
+      "first_cycle_end_index": 1000,
+      "current_series": "current_A",
+      "potential_coordinate": "potential_V",
+      "status": "RESOLVED",
+      "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+    },
+    "residuals": {
+      "bv_residual_scaled": 2.416630413406037e-16,
+      "linear_residual_scaled": 6.661338147750938e-16,
+      "face_residual_scaled": 3.3306690738754696e-16,
+      "mass_balance_scaled": 7.664948762046716e-14,
+      "redox_charge_residual_scaled": 7.923372607077553e-16,
+      "iR_residual_V": 0.0
+    },
+    "runtime_s": 0.0301512079895474,
+    "result_storage_bytes": 314280,
+    "process_peak_rss_bytes": 126582784,
+    "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+    "deterministic_work_units": 120000,
+    "unknowns_per_species": 120,
+    "time_steps": 1000,
+    "actual_dt_range_s": [
+      0.00999999999999801,
+      0.010000000000001563
+    ],
+    "dx_m": 4.9999999999999996e-06,
+    "roundoff_corrections": 0,
+    "roundoff_inventory_added_mol": 0.0,
+    "reused_execution_label": "candidate_0",
+    "accepted": true,
+    "qoi_assessments": {
+      "anodic_peak_A": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.00011969894677400231,
+        "time_difference_plus_reference_gci": 8.159691634908542e-05,
+        "domain_difference": 0.0,
+        "combined_difference_plus_reference_estimates": 0.00013822101118176396,
+        "combined_limit": 0.015
+      },
+      "cathodic_peak_A": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 8.800134800473393e-05,
+        "time_difference_plus_reference_gci": 5.968269929224032e-05,
+        "domain_difference": 0.0,
+        "combined_difference_plus_reference_estimates": 0.00010127324939668044,
+        "combined_limit": 0.015
+      },
+      "anodic_potential_V": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.0003221332342555396,
+        "time_difference_plus_reference_gci": 0.00026377887441752205,
+        "domain_difference": 0.0,
+        "combined_difference_plus_reference_estimates": 0.0005807123534693592,
+        "combined_limit": 0.001
+      },
+      "cathodic_potential_V": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.0003200690824604917,
+        "time_difference_plus_reference_gci": 0.0002622969523280848,
+        "domain_difference": 0.0,
+        "combined_difference_plus_reference_estimates": 0.000579026729577916,
+        "combined_limit": 0.001
+      },
+      "peak_separation_V": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.0006422023148780502,
+        "time_difference_plus_reference_gci": 0.0005260750116609282,
+        "domain_difference": 0.0,
+        "combined_difference_plus_reference_estimates": 0.0011597382661246223,
+        "combined_limit": 0.002
+      },
+      "faradaic_charge_C": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.00037343530946668386,
+        "time_difference_plus_reference_gci": 0.0003014493139089087,
+        "domain_difference": 0.0,
+        "combined_difference_plus_reference_estimates": 0.00011807533004934889,
+        "combined_limit": 0.015
+      }
+    },
+    "curve_assessment": {
+      "accepted": true,
+      "space_difference_plus_reference_gci": 0.003235262022931533,
+      "time_difference_plus_reference_gci": 0.0026273364624240176,
+      "domain_difference": 0.0
+    },
+    "equation_residuals_accepted": true,
+    "control_residuals_accepted": true,
+    "residual_assessments": {
+      "candidate": {
+        "accepted": true,
+        "checks": {
+          "bv_residual_scaled": {
+            "value": 2.416630413406037e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "linear_residual_scaled": {
+            "value": 6.661338147750938e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "face_residual_scaled": {
+            "value": 3.3306690738754696e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "mass_balance_scaled": {
+            "value": 7.664948762046716e-14,
+            "limit": 1e-06,
+            "accepted": true
+          },
+          "redox_charge_residual_scaled": {
+            "value": 7.923372607077553e-16,
+            "limit": 1e-06,
+            "accepted": true
+          },
+          "iR_residual_V": {
+            "value": 0.0,
+            "limit": 1e-09,
+            "accepted": true
+          }
+        }
+      },
+      "space_control": {
+        "accepted": true,
+        "checks": {
+          "bv_residual_scaled": {
+            "value": 2.7419704704877323e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "linear_residual_scaled": {
+            "value": 1.731947918415102e-14,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "face_residual_scaled": {
+            "value": 4.440892098500626e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "mass_balance_scaled": {
+            "value": 2.617394717217988e-13,
+            "limit": 1e-06,
+            "accepted": true
+          },
+          "redox_charge_residual_scaled": {
+            "value": 6.582494165879814e-15,
+            "limit": 1e-06,
+            "accepted": true
+          },
+          "iR_residual_V": {
+            "value": 0.0,
+            "limit": 1e-09,
+            "accepted": true
+          }
+        }
+      },
+      "time_control": {
+        "accepted": true,
+        "checks": {
+          "bv_residual_scaled": {
+            "value": 3.239328016893415e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "linear_residual_scaled": {
+            "value": 5.551115123125783e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "face_residual_scaled": {
+            "value": 4.440892098500626e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "mass_balance_scaled": {
+            "value": 7.378244571710618e-13,
+            "limit": 1e-06,
+            "accepted": true
+          },
+          "redox_charge_residual_scaled": {
+            "value": 2.882888648575141e-14,
+            "limit": 1e-06,
+            "accepted": true
+          },
+          "iR_residual_V": {
+            "value": 0.0,
+            "limit": 1e-09,
+            "accepted": true
+          }
+        }
+      },
+      "domain_control": {
+        "accepted": true,
+        "checks": {
+          "bv_residual_scaled": {
+            "value": 2.416630413406037e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "linear_residual_scaled": {
+            "value": 6.661338147750938e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "face_residual_scaled": {
+            "value": 3.3306690738754696e-16,
+            "limit": 1e-08,
+            "accepted": true
+          },
+          "mass_balance_scaled": {
+            "value": 6.475223890583994e-14,
+            "limit": 1e-06,
+            "accepted": true
+          },
+          "redox_charge_residual_scaled": {
+            "value": 3.9616863035387766e-16,
+            "limit": 1e-06,
+            "accepted": true
+          },
+          "iR_residual_V": {
+            "value": 0.0,
+            "limit": 1e-09,
+            "accepted": true
+          }
+        }
+      }
+    },
+    "reference_comparison_note": "Engineering estimates conditional on reference asymptotic assumptions; not rigorous universal absolute-error bounds"
+  },
+  "cost_model": "uniform unknowns per species \u00d7 time steps; deterministic tie-break N,dt,configuration hash",
+  "global_optimum_claimed": false,
+  "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+  "candidates": [
+    {
+      "label": "candidate_0",
+      "configuration": {
+        "cell": {
+          "diffusion_domain_um": 600.0,
+          "electrode_spacing_mm": 3,
+          "electrolyte_volume_mL": 20,
+          "resistance_mode": "manual",
+          "uncompensated_resistance_ohm": 0.0
+        },
+        "cv": {
+          "cycles": 1,
+          "end_V": 0.25,
+          "reference_electrode": "configured theoretical reference (no conversion)",
+          "scan_rate_V_s": 0.1,
+          "start_V": 0.25,
+          "vertex_V": -0.25
+        },
+        "electrode": {
+          "double_layer_capacitance_F_m2": 0.0,
+          "electron_transfer_k0_m_s": 0.01,
+          "geometry": "planar_disk",
+          "kinetic_active_fraction": 1.0,
+          "material": "glassy_carbon",
+          "radius_mm": 1.5,
+          "transfer_coefficient": 0.5
+        },
+        "electrolyte": {
+          "background": {
+            "cathodic_onset_V": -1.8,
+            "cathodic_scale_A_m2": 0.0,
+            "cathodic_slope_V": 0.1
+          },
+          "chemical_loss_rate_s": 0.0,
+          "conductivity_S_m": 1.0,
+          "redox_accessible_fraction": 1.0,
+          "redox_concentration_M": 0.001,
+          "temperature_K": 298.15,
+          "type": "conventional"
+        },
+        "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+        "numerics": {
+          "electrode_boundary": "linear_face",
+          "grid_points": 480,
+          "potential_root_tolerance_V": 1e-13,
+          "time_step_s": 0.000625
+        },
+        "parameter_provenance": {
+          "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+          "status": "illustrative physical inputs, no experimental calibration"
+        },
+        "redox": {
+          "diffusion_oxidized_m2_s": 1e-09,
+          "diffusion_reduced_m2_s": 1e-09,
+          "electrons": 1,
+          "formal_potential_V": 0.0,
+          "initial_reduced_fraction": 0.0,
+          "initial_state": "oxidized"
+        },
+        "transport": {
+          "electrode_environment": "bulk",
+          "environments": [
+            {
+              "diffusion_oxidized_m2_s": 1e-09,
+              "diffusion_reduced_m2_s": 1e-09,
+              "fraction": 1.0,
+              "name": "bulk",
+              "partition_oxidized": 1.0,
+              "partition_reduced": 1.0
+            }
+          ],
+          "exchange": [],
+          "mode": "phase_resolved",
+          "reference_environment": "bulk"
+        }
+      },
+      "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+      "configuration_sha256": "64d3e32639e4165dc85a019c3026c225787f08adaf1123cdb5ac043788ce3747",
+      "qois": {
+        "anodic_peak_A": 1.3669628891537839e-05,
+        "cathodic_peak_A": -1.897496025642624e-05,
+        "anodic_potential_V": 0.029511315529495995,
+        "cathodic_potential_V": -0.028683796388502325,
+        "peak_separation_V": 0.058195111917998324,
+        "faradaic_charge_C": -2.8313090260125205e-05
+      },
+      "peaks": {
+        "anodic": {
+          "current_A": 1.3669628891537839e-05,
+          "potential_V": 0.029511315529495995,
+          "time_s": 7.79511315529496,
+          "sample_index": 12472,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 6.250000000002087e-05,
+          "potential_interval_V": [
+            0.029437500000000005,
+            0.02956249999999999
+          ]
+        },
+        "cathodic": {
+          "current_A": -1.897496025642624e-05,
+          "potential_V": -0.028683796388502325,
+          "time_s": 2.786837963885023,
+          "sample_index": 4459,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 6.250000000002087e-05,
+          "potential_interval_V": [
+            -0.028749999999999998,
+            -0.02862500000000001
+          ]
+        },
+        "peak_separation_V": 0.058195111917998324,
+        "first_cycle_end_index": 16000,
+        "current_series": "current_A",
+        "potential_coordinate": "potential_V",
+        "status": "RESOLVED",
+        "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+      },
+      "residuals": {
+        "bv_residual_scaled": 3.069585238551412e-16,
+        "linear_residual_scaled": 6.661338147750939e-16,
+        "face_residual_scaled": 4.440892098500626e-16,
+        "mass_balance_scaled": 1.485790831279183e-12,
+        "redox_charge_residual_scaled": 7.931905469885175e-14,
+        "iR_residual_V": 0.0
+      },
+      "runtime_s": 0.5770137920044363,
+      "result_storage_bytes": 3560040,
+      "process_peak_rss_bytes": 138772480,
+      "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+      "deterministic_work_units": 7680000,
+      "unknowns_per_species": 480,
+      "time_steps": 16000,
+      "actual_dt_range_s": [
+        0.0006249999999994316,
+        0.0006250000000012079
+      ],
+      "dx_m": 1.2499999999999999e-06,
+      "roundoff_corrections": 0,
+      "roundoff_inventory_added_mol": 0.0,
+      "reused_execution_label": "time_control_6",
+      "accepted": true,
+      "qoi_assessments": {
+        "anodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 1.0080914993023326e-06,
+          "time_difference_plus_reference_gci": 6.357610446532979e-07,
+          "domain_difference": 5.328950381246766e-15,
+          "combined_difference_plus_reference_estimates": 1.6438525439556306e-06,
+          "combined_limit": 0.015
+        },
+        "cathodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 7.364246037507813e-07,
+          "time_difference_plus_reference_gci": 4.525438504166219e-07,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 1.188968454167403e-06,
+          "combined_limit": 0.015
+        },
+        "anodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.0767286416789784e-05,
+          "time_difference_plus_reference_gci": 1.9482130449286333e-05,
+          "domain_difference": 4.6275483445157306e-14,
+          "combined_difference_plus_reference_estimates": 4.0249416866076116e-05,
+          "combined_limit": 0.001
+        },
+        "cathodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.0776807506335394e-05,
+          "time_difference_plus_reference_gci": 1.9242466389035868e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 4.0019273895371265e-05,
+          "combined_limit": 0.001
+        },
+        "peak_separation_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 4.154409208515109e-05,
+          "time_difference_plus_reference_gci": 3.872378175364353e-05,
+          "domain_difference": 4.6282422339061213e-14,
+          "combined_difference_plus_reference_estimates": 8.026787383879461e-05,
+          "combined_limit": 0.002
+        },
+        "faradaic_charge_C": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.4631329316376626e-05,
+          "time_difference_plus_reference_gci": 2.32199108422607e-05,
+          "domain_difference": 1.6753618018712541e-15,
+          "combined_difference_plus_reference_estimates": 4.785124015863733e-05,
+          "combined_limit": 0.015
+        }
+      },
+      "curve_assessment": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.00021435705693080413,
+        "time_difference_plus_reference_gci": 0.00020996998759427343,
+        "domain_difference": 1.6662363135414336e-15
+      },
+      "equation_residuals_accepted": true,
+      "control_residuals_accepted": true,
+      "residual_assessments": {
+        "candidate": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.069585238551412e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 6.661338147750939e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 1.485790831279183e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 7.931905469885175e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "space_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.9195391118689756e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 1.2212453270876722e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 6.397209144914308e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 4.488285836809162e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "time_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.069585238551412e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 6.661338147750939e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 1.485790831279183e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 7.931905469885175e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "domain_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.069585238551412e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 6.661338147750939e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 1.306746989967252e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 3.978142538953476e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        }
+      },
+      "reference_comparison_note": "Engineering estimates conditional on reference asymptotic assumptions; not rigorous universal absolute-error bounds"
+    },
+    {
+      "label": "candidate_1",
+      "configuration": {
+        "cell": {
+          "diffusion_domain_um": 600.0,
+          "electrode_spacing_mm": 3,
+          "electrolyte_volume_mL": 20,
+          "resistance_mode": "manual",
+          "uncompensated_resistance_ohm": 0.0
+        },
+        "cv": {
+          "cycles": 1,
+          "end_V": 0.25,
+          "reference_electrode": "configured theoretical reference (no conversion)",
+          "scan_rate_V_s": 0.1,
+          "start_V": 0.25,
+          "vertex_V": -0.25
+        },
+        "electrode": {
+          "double_layer_capacitance_F_m2": 0.0,
+          "electron_transfer_k0_m_s": 0.01,
+          "geometry": "planar_disk",
+          "kinetic_active_fraction": 1.0,
+          "material": "glassy_carbon",
+          "radius_mm": 1.5,
+          "transfer_coefficient": 0.5
+        },
+        "electrolyte": {
+          "background": {
+            "cathodic_onset_V": -1.8,
+            "cathodic_scale_A_m2": 0.0,
+            "cathodic_slope_V": 0.1
+          },
+          "chemical_loss_rate_s": 0.0,
+          "conductivity_S_m": 1.0,
+          "redox_accessible_fraction": 1.0,
+          "redox_concentration_M": 0.001,
+          "temperature_K": 298.15,
+          "type": "conventional"
+        },
+        "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+        "numerics": {
+          "electrode_boundary": "linear_face",
+          "grid_points": 480,
+          "potential_root_tolerance_V": 1e-13,
+          "time_step_s": 0.005
+        },
+        "parameter_provenance": {
+          "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+          "status": "illustrative physical inputs, no experimental calibration"
+        },
+        "redox": {
+          "diffusion_oxidized_m2_s": 1e-09,
+          "diffusion_reduced_m2_s": 1e-09,
+          "electrons": 1,
+          "formal_potential_V": 0.0,
+          "initial_reduced_fraction": 0.0,
+          "initial_state": "oxidized"
+        },
+        "transport": {
+          "electrode_environment": "bulk",
+          "environments": [
+            {
+              "diffusion_oxidized_m2_s": 1e-09,
+              "diffusion_reduced_m2_s": 1e-09,
+              "fraction": 1.0,
+              "name": "bulk",
+              "partition_oxidized": 1.0,
+              "partition_reduced": 1.0
+            }
+          ],
+          "exchange": [],
+          "mode": "phase_resolved",
+          "reference_environment": "bulk"
+        }
+      },
+      "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+      "configuration_sha256": "744a3428f0744a7026381d5dd8e561d3bb2af70cf90c06360c59d510c9c48a73",
+      "qois": {
+        "anodic_peak_A": 1.3669526941807678e-05,
+        "cathodic_peak_A": -1.8974854769001732e-05,
+        "anodic_potential_V": 0.02962200570944839,
+        "cathodic_potential_V": -0.028794009748369317,
+        "peak_separation_V": 0.0584160154578177,
+        "faradaic_charge_C": -2.830940941612353e-05
+      },
+      "peaks": {
+        "anodic": {
+          "current_A": 1.3669526941807678e-05,
+          "potential_V": 0.02962200570944839,
+          "time_s": 7.796220057094484,
+          "sample_index": 1559,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0005000000000000004,
+          "potential_interval_V": [
+            0.029000000000000026,
+            0.030000000000000027
+          ]
+        },
+        "cathodic": {
+          "current_A": -1.8974854769001732e-05,
+          "potential_V": -0.028794009748369317,
+          "time_s": 2.787940097483693,
+          "sample_index": 558,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0005000000000000004,
+          "potential_interval_V": [
+            -0.029500000000000026,
+            -0.028500000000000025
+          ]
+        },
+        "peak_separation_V": 0.0584160154578177,
+        "first_cycle_end_index": 2000,
+        "current_series": "current_A",
+        "potential_coordinate": "potential_V",
+        "status": "RESOLVED",
+        "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+      },
+      "residuals": {
+        "bv_residual_scaled": 2.912783072025409e-16,
+        "linear_residual_scaled": 2.220446049250313e-15,
+        "face_residual_scaled": 3.3306690738754696e-16,
+        "mass_balance_scaled": 5.929120670896187e-13,
+        "redox_charge_residual_scaled": 2.797560020498921e-14,
+        "iR_residual_V": 0.0
+      },
+      "runtime_s": 0.07180575001984835,
+      "result_storage_bytes": 872040,
+      "process_peak_rss_bytes": 140705792,
+      "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+      "deterministic_work_units": 960000,
+      "unknowns_per_species": 480,
+      "time_steps": 2000,
+      "actual_dt_range_s": [
+        0.004999999999999005,
+        0.005000000000002558
+      ],
+      "dx_m": 1.2499999999999999e-06,
+      "roundoff_corrections": 0,
+      "roundoff_inventory_added_mol": 0.0,
+      "reused_execution_label": "candidate_7",
+      "accepted": true,
+      "qoi_assessments": {
+        "anodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.3883084696501336e-06,
+          "time_difference_plus_reference_gci": 8.093874785510052e-06,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 9.101966284812385e-06,
+          "combined_limit": 0.015
+        },
+        "cathodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 1.7551751879392001e-06,
+          "time_difference_plus_reference_gci": 6.011836741494594e-06,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 6.748261345245376e-06,
+          "combined_limit": 0.015
+        },
+        "anodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.0813681651558382e-05,
+          "time_difference_plus_reference_gci": 0.0001301723104016797,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00015093959681846948,
+          "combined_limit": 0.001
+        },
+        "cathodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.095520253566754e-05,
+          "time_difference_plus_reference_gci": 0.0001294558262560276,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.000150232633762363,
+          "combined_limit": 0.001
+        },
+        "peak_separation_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 4.1768882349241425e-05,
+          "time_difference_plus_reference_gci": 0.0002596273215730217,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0003011714136581728,
+          "combined_limit": 0.002
+        },
+        "faradaic_charge_C": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.4639029061181652e-05,
+          "time_difference_plus_reference_gci": 0.0001532271964215665,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00014307878122443778,
+          "combined_limit": 0.015
+        }
+      },
+      "curve_assessment": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.00021420098064675738,
+        "time_difference_plus_reference_gci": 0.001339100258848159,
+        "domain_difference": 0.0
+      },
+      "equation_residuals_accepted": true,
+      "control_residuals_accepted": true,
+      "residual_assessments": {
+        "candidate": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.912783072025409e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 2.220446049250313e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 3.3306690738754696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 5.929120670896187e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 2.797560020498921e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "space_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.140888872518696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 9.325873406842497e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 3.3306690738754696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 3.1305367068603523e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 1.486424701087749e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "time_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.069585238551412e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 6.661338147750939e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 1.485790831279183e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 7.931905469885175e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "domain_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.912783072025409e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 2.2204460492503127e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 3.3306690738754696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 3.6822959956092114e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 1.3987800102494604e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        }
+      },
+      "reference_comparison_note": "Engineering estimates conditional on reference asymptotic assumptions; not rigorous universal absolute-error bounds"
+    },
+    {
+      "label": "candidate_2",
+      "configuration": {
+        "cell": {
+          "diffusion_domain_um": 600.0,
+          "electrode_spacing_mm": 3,
+          "electrolyte_volume_mL": 20,
+          "resistance_mode": "manual",
+          "uncompensated_resistance_ohm": 0.0
+        },
+        "cv": {
+          "cycles": 1,
+          "end_V": 0.25,
+          "reference_electrode": "configured theoretical reference (no conversion)",
+          "scan_rate_V_s": 0.1,
+          "start_V": 0.25,
+          "vertex_V": -0.25
+        },
+        "electrode": {
+          "double_layer_capacitance_F_m2": 0.0,
+          "electron_transfer_k0_m_s": 0.01,
+          "geometry": "planar_disk",
+          "kinetic_active_fraction": 1.0,
+          "material": "glassy_carbon",
+          "radius_mm": 1.5,
+          "transfer_coefficient": 0.5
+        },
+        "electrolyte": {
+          "background": {
+            "cathodic_onset_V": -1.8,
+            "cathodic_scale_A_m2": 0.0,
+            "cathodic_slope_V": 0.1
+          },
+          "chemical_loss_rate_s": 0.0,
+          "conductivity_S_m": 1.0,
+          "redox_accessible_fraction": 1.0,
+          "redox_concentration_M": 0.001,
+          "temperature_K": 298.15,
+          "type": "conventional"
+        },
+        "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+        "numerics": {
+          "electrode_boundary": "linear_face",
+          "grid_points": 480,
+          "potential_root_tolerance_V": 1e-13,
+          "time_step_s": 0.01
+        },
+        "parameter_provenance": {
+          "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+          "status": "illustrative physical inputs, no experimental calibration"
+        },
+        "redox": {
+          "diffusion_oxidized_m2_s": 1e-09,
+          "diffusion_reduced_m2_s": 1e-09,
+          "electrons": 1,
+          "formal_potential_V": 0.0,
+          "initial_reduced_fraction": 0.0,
+          "initial_state": "oxidized"
+        },
+        "transport": {
+          "electrode_environment": "bulk",
+          "environments": [
+            {
+              "diffusion_oxidized_m2_s": 1e-09,
+              "diffusion_reduced_m2_s": 1e-09,
+              "fraction": 1.0,
+              "name": "bulk",
+              "partition_oxidized": 1.0,
+              "partition_reduced": 1.0
+            }
+          ],
+          "exchange": [],
+          "mode": "phase_resolved",
+          "reference_environment": "bulk"
+        }
+      },
+      "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+      "configuration_sha256": "04a4194ce54593a796808c344489ffc3de3a8564fa83646205ad8ebdbd769958",
+      "qois": {
+        "anodic_peak_A": 1.3669343930892622e-05,
+        "cathodic_peak_A": -1.897467571527233e-05,
+        "anodic_potential_V": 0.02975073599449744,
+        "cathodic_potential_V": -0.028923735482288326,
+        "peak_separation_V": 0.05867447147678577,
+        "faradaic_charge_C": -2.830520340725969e-05
+      },
+      "peaks": {
+        "anodic": {
+          "current_A": 1.3669343930892622e-05,
+          "potential_V": 0.02975073599449744,
+          "time_s": 7.797507359944975,
+          "sample_index": 780,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0010000000000000009,
+          "potential_interval_V": [
+            0.029000000000000026,
+            0.031000000000000028
+          ]
+        },
+        "cathodic": {
+          "current_A": -1.897467571527233e-05,
+          "potential_V": -0.028923735482288326,
+          "time_s": 2.789237354822883,
+          "sample_index": 279,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0010000000000000009,
+          "potential_interval_V": [
+            -0.030000000000000027,
+            -0.028000000000000025
+          ]
+        },
+        "peak_separation_V": 0.05867447147678577,
+        "first_cycle_end_index": 1000,
+        "current_series": "current_A",
+        "potential_coordinate": "potential_V",
+        "status": "RESOLVED",
+        "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+      },
+      "residuals": {
+        "bv_residual_scaled": 2.4028838875446466e-16,
+        "linear_residual_scaled": 4.440892098500626e-15,
+        "face_residual_scaled": 3.3306690738754696e-16,
+        "mass_balance_scaled": 2.2000158278851643e-13,
+        "redox_charge_residual_scaled": 8.606001631687311e-15,
+        "iR_residual_V": 0.0
+      },
+      "runtime_s": 0.040161000040825456,
+      "result_storage_bytes": 680040,
+      "process_peak_rss_bytes": 134135808,
+      "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+      "deterministic_work_units": 480000,
+      "unknowns_per_species": 480,
+      "time_steps": 1000,
+      "actual_dt_range_s": [
+        0.00999999999999801,
+        0.010000000000001563
+      ],
+      "dx_m": 1.2499999999999999e-06,
+      "roundoff_corrections": 0,
+      "roundoff_inventory_added_mol": 0.0,
+      "reused_execution_label": "candidate_6",
+      "accepted": true,
+      "qoi_assessments": {
+        "anodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 3.968031675555822e-06,
+          "time_difference_plus_reference_gci": 2.1482004584015156e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 2.2490096083317487e-05,
+          "combined_limit": 0.015
+        },
+        "cathodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.912670770880149e-06,
+          "time_difference_plus_reference_gci": 1.544814755907587e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 1.6184572162826652e-05,
+          "combined_limit": 0.015
+        },
+        "anodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.109076265370079e-05,
+          "time_difference_plus_reference_gci": 0.00025890259545073053,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00027966988186752033,
+          "combined_limit": 0.001
+        },
+        "cathodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.1000720563948134e-05,
+          "time_difference_plus_reference_gci": 0.0002591815601750372,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0002799583676813726,
+          "combined_limit": 0.001
+        },
+        "peak_separation_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 4.20914813796679e-05,
+          "time_difference_plus_reference_gci": 0.0005180833405410891,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0005596274326262401,
+          "combined_limit": 0.002
+        },
+        "faradaic_charge_C": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.464784325725563e-05,
+          "time_difference_plus_reference_gci": 0.00030178328716097736,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0002916348719638487,
+          "combined_limit": 0.015
+        }
+      },
+      "curve_assessment": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.0002141905182514937,
+        "time_difference_plus_reference_gci": 0.0026282080325599005,
+        "domain_difference": 0.0
+      },
+      "equation_residuals_accepted": true,
+      "control_residuals_accepted": true,
+      "residual_assessments": {
+        "candidate": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.4028838875446466e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 4.440892098500626e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 3.3306690738754696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 2.2000158278851643e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 8.606001631687311e-15,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "space_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.7419704704877323e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 1.731947918415102e-14,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 2.617394717217988e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 6.582494165879814e-15,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "time_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.069585238551412e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 6.661338147750939e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 1.485790831279183e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 7.931905469885175e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "domain_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.4028838875446466e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 4.440892098500626e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 3.3306690738754696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 2.455514119953388e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 4.296905913838212e-15,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        }
+      },
+      "reference_comparison_note": "Engineering estimates conditional on reference asymptotic assumptions; not rigorous universal absolute-error bounds"
+    },
+    {
+      "label": "candidate_3",
+      "configuration": {
+        "cell": {
+          "diffusion_domain_um": 600.0,
+          "electrode_spacing_mm": 3,
+          "electrolyte_volume_mL": 20,
+          "resistance_mode": "manual",
+          "uncompensated_resistance_ohm": 0.0
+        },
+        "cv": {
+          "cycles": 1,
+          "end_V": 0.25,
+          "reference_electrode": "configured theoretical reference (no conversion)",
+          "scan_rate_V_s": 0.1,
+          "start_V": 0.25,
+          "vertex_V": -0.25
+        },
+        "electrode": {
+          "double_layer_capacitance_F_m2": 0.0,
+          "electron_transfer_k0_m_s": 0.01,
+          "geometry": "planar_disk",
+          "kinetic_active_fraction": 1.0,
+          "material": "glassy_carbon",
+          "radius_mm": 1.5,
+          "transfer_coefficient": 0.5
+        },
+        "electrolyte": {
+          "background": {
+            "cathodic_onset_V": -1.8,
+            "cathodic_scale_A_m2": 0.0,
+            "cathodic_slope_V": 0.1
+          },
+          "chemical_loss_rate_s": 0.0,
+          "conductivity_S_m": 1.0,
+          "redox_accessible_fraction": 1.0,
+          "redox_concentration_M": 0.001,
+          "temperature_K": 298.15,
+          "type": "conventional"
+        },
+        "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+        "numerics": {
+          "electrode_boundary": "linear_face",
+          "grid_points": 240,
+          "potential_root_tolerance_V": 1e-13,
+          "time_step_s": 0.000625
+        },
+        "parameter_provenance": {
+          "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+          "status": "illustrative physical inputs, no experimental calibration"
+        },
+        "redox": {
+          "diffusion_oxidized_m2_s": 1e-09,
+          "diffusion_reduced_m2_s": 1e-09,
+          "electrons": 1,
+          "formal_potential_V": 0.0,
+          "initial_reduced_fraction": 0.0,
+          "initial_state": "oxidized"
+        },
+        "transport": {
+          "electrode_environment": "bulk",
+          "environments": [
+            {
+              "diffusion_oxidized_m2_s": 1e-09,
+              "diffusion_reduced_m2_s": 1e-09,
+              "fraction": 1.0,
+              "name": "bulk",
+              "partition_oxidized": 1.0,
+              "partition_reduced": 1.0
+            }
+          ],
+          "exchange": [],
+          "mode": "phase_resolved",
+          "reference_environment": "bulk"
+        }
+      },
+      "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+      "configuration_sha256": "461e9364f80084b60df4ea2bf2170032da5b50b2d62d69652fc52554c1026bb8",
+      "qois": {
+        "anodic_peak_A": 1.3669558957794872e-05,
+        "cathodic_peak_A": -1.8974889105492932e-05,
+        "anodic_potential_V": 0.02957014324888961,
+        "cathodic_potential_V": -0.028742603387528647,
+        "peak_separation_V": 0.05831274663641826,
+        "faradaic_charge_C": -2.8315060551751038e-05
+      },
+      "peaks": {
+        "anodic": {
+          "current_A": 1.3669558957794872e-05,
+          "potential_V": 0.02957014324888961,
+          "time_s": 7.7957014324888965,
+          "sample_index": 12473,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 6.250000000002087e-05,
+          "potential_interval_V": [
+            0.029500000000000026,
+            0.029625000000000012
+          ]
+        },
+        "cathodic": {
+          "current_A": -1.8974889105492932e-05,
+          "potential_V": -0.028742603387528647,
+          "time_s": 2.7874260338752865,
+          "sample_index": 4460,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 6.250000000002087e-05,
+          "potential_interval_V": [
+            -0.02881250000000002,
+            -0.028687500000000032
+          ]
+        },
+        "peak_separation_V": 0.05831274663641826,
+        "first_cycle_end_index": 16000,
+        "current_series": "current_A",
+        "potential_coordinate": "potential_V",
+        "status": "RESOLVED",
+        "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+      },
+      "residuals": {
+        "bv_residual_scaled": 2.995712248314645e-16,
+        "linear_residual_scaled": 5.551115123125783e-16,
+        "face_residual_scaled": 5.551115123125783e-16,
+        "mass_balance_scaled": 1.6539126081973577e-12,
+        "redox_charge_residual_scaled": 1.2802951152636238e-13,
+        "iR_residual_V": 0.0
+      },
+      "runtime_s": 0.49008499999763444,
+      "result_storage_bytes": 3316200,
+      "process_peak_rss_bytes": 127303680,
+      "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+      "deterministic_work_units": 3840000,
+      "unknowns_per_species": 240,
+      "time_steps": 16000,
+      "actual_dt_range_s": [
+        0.0006249999999994316,
+        0.0006250000000012079
+      ],
+      "dx_m": 2.4999999999999998e-06,
+      "roundoff_corrections": 0,
+      "roundoff_inventory_added_mol": 0.0,
+      "reused_execution_label": "time_control_3",
+      "accepted": true,
+      "qoi_assessments": {
+        "anodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 6.1240815911698904e-06,
+          "time_difference_plus_reference_gci": 6.357610446532979e-07,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 6.759842635823189e-06,
+          "combined_limit": 0.015
+        },
+        "cathodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 4.486150029067206e-06,
+          "time_difference_plus_reference_gci": 4.525438504166219e-07,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 4.938693879483828e-06,
+          "combined_limit": 0.015
+        },
+        "anodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 7.959500581040478e-05,
+          "time_difference_plus_reference_gci": 1.9482130449286333e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 9.907713625969111e-05,
+          "combined_limit": 0.001
+        },
+        "cathodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 7.958380653265692e-05,
+          "time_difference_plus_reference_gci": 1.9242466389035868e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 9.882627292169278e-05,
+          "combined_limit": 0.001
+        },
+        "peak_separation_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.00015917881050508416,
+          "time_difference_plus_reference_gci": 3.872378175364353e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0001979025922587277,
+          "combined_limit": 0.002
+        },
+        "faradaic_charge_C": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 9.422196286609861e-05,
+          "time_difference_plus_reference_gci": 2.32199108422607e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00011744187370835931,
+          "combined_limit": 0.015
+        }
+      },
+      "curve_assessment": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.0008188264030920159,
+        "time_difference_plus_reference_gci": 0.00020996998759427343,
+        "domain_difference": 0.0
+      },
+      "equation_residuals_accepted": true,
+      "control_residuals_accepted": true,
+      "residual_assessments": {
+        "candidate": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.995712248314645e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 1.6539126081973577e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 1.2802951152636238e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "space_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.9195391118689756e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 1.2212453270876722e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 6.397209144914308e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 4.488285836809162e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "time_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.995712248314645e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 1.6539126081973577e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 1.2802951152636238e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "domain_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.995712248314645e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 1.0319400483457805e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 6.401475576318119e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        }
+      },
+      "reference_comparison_note": "Engineering estimates conditional on reference asymptotic assumptions; not rigorous universal absolute-error bounds"
+    },
+    {
+      "label": "candidate_4",
+      "configuration": {
+        "cell": {
+          "diffusion_domain_um": 600.0,
+          "electrode_spacing_mm": 3,
+          "electrolyte_volume_mL": 20,
+          "resistance_mode": "manual",
+          "uncompensated_resistance_ohm": 0.0
+        },
+        "cv": {
+          "cycles": 1,
+          "end_V": 0.25,
+          "reference_electrode": "configured theoretical reference (no conversion)",
+          "scan_rate_V_s": 0.1,
+          "start_V": 0.25,
+          "vertex_V": -0.25
+        },
+        "electrode": {
+          "double_layer_capacitance_F_m2": 0.0,
+          "electron_transfer_k0_m_s": 0.01,
+          "geometry": "planar_disk",
+          "kinetic_active_fraction": 1.0,
+          "material": "glassy_carbon",
+          "radius_mm": 1.5,
+          "transfer_coefficient": 0.5
+        },
+        "electrolyte": {
+          "background": {
+            "cathodic_onset_V": -1.8,
+            "cathodic_scale_A_m2": 0.0,
+            "cathodic_slope_V": 0.1
+          },
+          "chemical_loss_rate_s": 0.0,
+          "conductivity_S_m": 1.0,
+          "redox_accessible_fraction": 1.0,
+          "redox_concentration_M": 0.001,
+          "temperature_K": 298.15,
+          "type": "conventional"
+        },
+        "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+        "numerics": {
+          "electrode_boundary": "linear_face",
+          "grid_points": 240,
+          "potential_root_tolerance_V": 1e-13,
+          "time_step_s": 0.005
+        },
+        "parameter_provenance": {
+          "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+          "status": "illustrative physical inputs, no experimental calibration"
+        },
+        "redox": {
+          "diffusion_oxidized_m2_s": 1e-09,
+          "diffusion_reduced_m2_s": 1e-09,
+          "electrons": 1,
+          "formal_potential_V": 0.0,
+          "initial_reduced_fraction": 0.0,
+          "initial_state": "oxidized"
+        },
+        "transport": {
+          "electrode_environment": "bulk",
+          "environments": [
+            {
+              "diffusion_oxidized_m2_s": 1e-09,
+              "diffusion_reduced_m2_s": 1e-09,
+              "fraction": 1.0,
+              "name": "bulk",
+              "partition_oxidized": 1.0,
+              "partition_reduced": 1.0
+            }
+          ],
+          "exchange": [],
+          "mode": "phase_resolved",
+          "reference_environment": "bulk"
+        }
+      },
+      "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+      "configuration_sha256": "780c9993383195605588f9d7a763626492b9914f5eb3ec6042935cd3730b114e",
+      "qois": {
+        "anodic_peak_A": 1.3669381171057897e-05,
+        "cathodic_peak_A": -1.8974706062657232e-05,
+        "anodic_potential_V": 0.02968094309536538,
+        "cathodic_potential_V": -0.02885348300883621,
+        "peak_separation_V": 0.05853442610420159,
+        "faradaic_charge_C": -2.8311380582049162e-05
+      },
+      "peaks": {
+        "anodic": {
+          "current_A": 1.3669381171057897e-05,
+          "potential_V": 0.02968094309536538,
+          "time_s": 7.796809430953654,
+          "sample_index": 1559,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0005000000000000004,
+          "potential_interval_V": [
+            0.029000000000000026,
+            0.030000000000000027
+          ]
+        },
+        "cathodic": {
+          "current_A": -1.8974706062657232e-05,
+          "potential_V": -0.02885348300883621,
+          "time_s": 2.788534830088362,
+          "sample_index": 558,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0005000000000000004,
+          "potential_interval_V": [
+            -0.029500000000000026,
+            -0.028500000000000025
+          ]
+        },
+        "peak_separation_V": 0.05853442610420159,
+        "first_cycle_end_index": 2000,
+        "current_series": "current_A",
+        "potential_coordinate": "potential_V",
+        "status": "RESOLVED",
+        "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+      },
+      "residuals": {
+        "bv_residual_scaled": 2.848715822717406e-16,
+        "linear_residual_scaled": 8.881784197001252e-16,
+        "face_residual_scaled": 4.440892098500626e-16,
+        "mass_balance_scaled": 2.346293476015827e-13,
+        "redox_charge_residual_scaled": 7.825854174990445e-15,
+        "iR_residual_V": 0.0
+      },
+      "runtime_s": 0.06207033299142495,
+      "result_storage_bytes": 628200,
+      "process_peak_rss_bytes": 127877120,
+      "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+      "deterministic_work_units": 480000,
+      "unknowns_per_species": 240,
+      "time_steps": 2000,
+      "actual_dt_range_s": [
+        0.004999999999999005,
+        0.005000000000002558
+      ],
+      "dx_m": 2.4999999999999998e-06,
+      "roundoff_corrections": 0,
+      "roundoff_inventory_added_mol": 0.0,
+      "accepted": true,
+      "qoi_assessments": {
+        "anodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 1.3052140833399599e-05,
+          "time_difference_plus_reference_gci": 1.3641717057391959e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 1.976579864856185e-05,
+          "combined_limit": 0.015
+        },
+        "cathodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 9.592148435696584e-06,
+          "time_difference_plus_reference_gci": 1.0099084563935555e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 1.458523459300276e-05,
+          "combined_limit": 0.015
+        },
+        "anodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 7.975106756854968e-05,
+          "time_difference_plus_reference_gci": 0.00013028197692505598,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00020987698273546078,
+          "combined_limit": 0.001
+        },
+        "cathodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 8.04284630025595e-05,
+          "time_difference_plus_reference_gci": 0.00013012208769659804,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00020970589422925496,
+          "combined_limit": 0.001
+        },
+        "peak_separation_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.00016017952873313164,
+          "time_difference_plus_reference_gci": 0.00026040324953697884,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.000419582060042063,
+          "combined_limit": 0.002
+        },
+        "faradaic_charge_C": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 9.426054285019723e-05,
+          "time_difference_plus_reference_gci": 0.00015319631618227288,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 7.345726743542222e-05,
+          "combined_limit": 0.015
+        }
+      },
+      "curve_assessment": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.0008185899940745126,
+        "time_difference_plus_reference_gci": 0.001338717632717935,
+        "domain_difference": 0.0
+      },
+      "equation_residuals_accepted": true,
+      "control_residuals_accepted": true,
+      "residual_assessments": {
+        "candidate": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.848715822717406e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 8.881784197001252e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 2.346293476015827e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 7.825854174990445e-15,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "space_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.140888872518696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 9.325873406842497e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 3.3306690738754696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 3.1305367068603523e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 1.486424701087749e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "time_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.995712248314645e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 1.6539126081973577e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 1.2802951152636238e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "domain_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.848715822717406e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 8.881784197001252e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 2.1337032940659306e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 3.919021989500667e-15,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        }
+      },
+      "reference_comparison_note": "Engineering estimates conditional on reference asymptotic assumptions; not rigorous universal absolute-error bounds"
+    },
+    {
+      "label": "candidate_5",
+      "configuration": {
+        "cell": {
+          "diffusion_domain_um": 600.0,
+          "electrode_spacing_mm": 3,
+          "electrolyte_volume_mL": 20,
+          "resistance_mode": "manual",
+          "uncompensated_resistance_ohm": 0.0
+        },
+        "cv": {
+          "cycles": 1,
+          "end_V": 0.25,
+          "reference_electrode": "configured theoretical reference (no conversion)",
+          "scan_rate_V_s": 0.1,
+          "start_V": 0.25,
+          "vertex_V": -0.25
+        },
+        "electrode": {
+          "double_layer_capacitance_F_m2": 0.0,
+          "electron_transfer_k0_m_s": 0.01,
+          "geometry": "planar_disk",
+          "kinetic_active_fraction": 1.0,
+          "material": "glassy_carbon",
+          "radius_mm": 1.5,
+          "transfer_coefficient": 0.5
+        },
+        "electrolyte": {
+          "background": {
+            "cathodic_onset_V": -1.8,
+            "cathodic_scale_A_m2": 0.0,
+            "cathodic_slope_V": 0.1
+          },
+          "chemical_loss_rate_s": 0.0,
+          "conductivity_S_m": 1.0,
+          "redox_accessible_fraction": 1.0,
+          "redox_concentration_M": 0.001,
+          "temperature_K": 298.15,
+          "type": "conventional"
+        },
+        "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+        "numerics": {
+          "electrode_boundary": "linear_face",
+          "grid_points": 240,
+          "potential_root_tolerance_V": 1e-13,
+          "time_step_s": 0.01
+        },
+        "parameter_provenance": {
+          "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+          "status": "illustrative physical inputs, no experimental calibration"
+        },
+        "redox": {
+          "diffusion_oxidized_m2_s": 1e-09,
+          "diffusion_reduced_m2_s": 1e-09,
+          "electrons": 1,
+          "formal_potential_V": 0.0,
+          "initial_reduced_fraction": 0.0,
+          "initial_state": "oxidized"
+        },
+        "transport": {
+          "electrode_environment": "bulk",
+          "environments": [
+            {
+              "diffusion_oxidized_m2_s": 1e-09,
+              "diffusion_reduced_m2_s": 1e-09,
+              "fraction": 1.0,
+              "name": "bulk",
+              "partition_oxidized": 1.0,
+              "partition_reduced": 1.0
+            }
+          ],
+          "exchange": [],
+          "mode": "phase_resolved",
+          "reference_environment": "bulk"
+        }
+      },
+      "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+      "configuration_sha256": "e6617a2f17ebe664e34d085c6cdef1e5213a841d026d191a23ebd049abbd20da",
+      "qois": {
+        "anodic_peak_A": 1.3669111573295297e-05,
+        "cathodic_peak_A": -1.8974438760838007e-05,
+        "anodic_potential_V": 0.029810775693206594,
+        "cathodic_potential_V": -0.028983388061563864,
+        "peak_separation_V": 0.05879416375477046,
+        "faradaic_charge_C": -2.8307175574016434e-05
+      },
+      "peaks": {
+        "anodic": {
+          "current_A": 1.3669111573295297e-05,
+          "potential_V": 0.029810775693206594,
+          "time_s": 7.798107756932066,
+          "sample_index": 780,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0010000000000000009,
+          "potential_interval_V": [
+            0.029000000000000026,
+            0.031000000000000028
+          ]
+        },
+        "cathodic": {
+          "current_A": -1.8974438760838007e-05,
+          "potential_V": -0.028983388061563864,
+          "time_s": 2.7898338806156384,
+          "sample_index": 279,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0010000000000000009,
+          "potential_interval_V": [
+            -0.030000000000000027,
+            -0.028000000000000025
+          ]
+        },
+        "peak_separation_V": 0.05879416375477046,
+        "first_cycle_end_index": 1000,
+        "current_series": "current_A",
+        "potential_coordinate": "potential_V",
+        "status": "RESOLVED",
+        "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+      },
+      "residuals": {
+        "bv_residual_scaled": 2.874179947666659e-16,
+        "linear_residual_scaled": 1.1102230246251565e-15,
+        "face_residual_scaled": 4.440892098500626e-16,
+        "mass_balance_scaled": 3.471656182301057e-14,
+        "redox_charge_residual_scaled": 7.679576526859783e-16,
+        "iR_residual_V": 0.0
+      },
+      "runtime_s": 0.0318072919617407,
+      "result_storage_bytes": 436200,
+      "process_peak_rss_bytes": 126582784,
+      "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+      "deterministic_work_units": 240000,
+      "unknowns_per_species": 240,
+      "time_steps": 1000,
+      "actual_dt_range_s": [
+        0.00999999999999801,
+        0.010000000000001563
+      ],
+      "dx_m": 2.4999999999999998e-06,
+      "roundoff_corrections": 0,
+      "roundoff_inventory_added_mol": 0.0,
+      "reused_execution_label": "candidate_3",
+      "accepted": true,
+      "qoi_assessments": {
+        "anodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 2.0966108930617726e-05,
+          "time_difference_plus_reference_gci": 3.33640917472095e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 3.9488173338379395e-05,
+          "combined_limit": 0.015
+        },
+        "cathodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 1.5400406710880467e-05,
+          "time_difference_plus_reference_gci": 2.4186158073759765e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 2.867230810282697e-05,
+          "combined_limit": 0.015
+        },
+        "anodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 8.113046136285514e-05,
+          "time_difference_plus_reference_gci": 0.0002601145747662699,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0003397095805766747,
+          "combined_limit": 0.001
+        },
+        "cathodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 8.065329983948571e-05,
+          "time_difference_plus_reference_gci": 0.00026002714042425325,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0003396109469569102,
+          "combined_limit": 0.001
+        },
+        "peak_separation_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.00016178375936435637,
+          "time_difference_plus_reference_gci": 0.0005201409001058445,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0006793197106109286,
+          "combined_limit": 0.002
+        },
+        "faradaic_charge_C": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 9.430470636726154e-05,
+          "time_difference_plus_reference_gci": 0.00030171705760069343,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0002219780088538428,
+          "combined_limit": 0.015
+        }
+      },
+      "curve_assessment": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.0008185351327761261,
+        "time_difference_plus_reference_gci": 0.002628003666409433,
+        "domain_difference": 0.0
+      },
+      "equation_residuals_accepted": true,
+      "control_residuals_accepted": true,
+      "residual_assessments": {
+        "candidate": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.874179947666659e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 1.1102230246251565e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 3.471656182301057e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 7.679576526859783e-16,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "space_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.7419704704877323e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 1.731947918415102e-14,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 2.617394717217988e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 6.582494165879814e-15,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "time_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.995712248314645e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 1.6539126081973577e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 1.2802951152636238e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "domain_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.874179947666659e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 1.1102230246251565e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 2.3404423700906005e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 3.7788392433754486e-16,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        }
+      },
+      "reference_comparison_note": "Engineering estimates conditional on reference asymptotic assumptions; not rigorous universal absolute-error bounds"
+    },
+    {
+      "label": "candidate_6",
+      "configuration": {
+        "cell": {
+          "diffusion_domain_um": 600.0,
+          "electrode_spacing_mm": 3,
+          "electrolyte_volume_mL": 20,
+          "resistance_mode": "manual",
+          "uncompensated_resistance_ohm": 0.0
+        },
+        "cv": {
+          "cycles": 1,
+          "end_V": 0.25,
+          "reference_electrode": "configured theoretical reference (no conversion)",
+          "scan_rate_V_s": 0.1,
+          "start_V": 0.25,
+          "vertex_V": -0.25
+        },
+        "electrode": {
+          "double_layer_capacitance_F_m2": 0.0,
+          "electron_transfer_k0_m_s": 0.01,
+          "geometry": "planar_disk",
+          "kinetic_active_fraction": 1.0,
+          "material": "glassy_carbon",
+          "radius_mm": 1.5,
+          "transfer_coefficient": 0.5
+        },
+        "electrolyte": {
+          "background": {
+            "cathodic_onset_V": -1.8,
+            "cathodic_scale_A_m2": 0.0,
+            "cathodic_slope_V": 0.1
+          },
+          "chemical_loss_rate_s": 0.0,
+          "conductivity_S_m": 1.0,
+          "redox_accessible_fraction": 1.0,
+          "redox_concentration_M": 0.001,
+          "temperature_K": 298.15,
+          "type": "conventional"
+        },
+        "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+        "numerics": {
+          "electrode_boundary": "linear_face",
+          "grid_points": 120,
+          "potential_root_tolerance_V": 1e-13,
+          "time_step_s": 0.000625
+        },
+        "parameter_provenance": {
+          "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+          "status": "illustrative physical inputs, no experimental calibration"
+        },
+        "redox": {
+          "diffusion_oxidized_m2_s": 1e-09,
+          "diffusion_reduced_m2_s": 1e-09,
+          "electrons": 1,
+          "formal_potential_V": 0.0,
+          "initial_reduced_fraction": 0.0,
+          "initial_state": "oxidized"
+        },
+        "transport": {
+          "electrode_environment": "bulk",
+          "environments": [
+            {
+              "diffusion_oxidized_m2_s": 1e-09,
+              "diffusion_reduced_m2_s": 1e-09,
+              "fraction": 1.0,
+              "name": "bulk",
+              "partition_oxidized": 1.0,
+              "partition_reduced": 1.0
+            }
+          ],
+          "exchange": [],
+          "mode": "phase_resolved",
+          "reference_environment": "bulk"
+        }
+      },
+      "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+      "configuration_sha256": "c62ab9d816131d0fb442f9d55e02ee09b821ad3ddd5e0a0619a9faac1a910bf4",
+      "qois": {
+        "anodic_peak_A": 1.3668868640792213e-05,
+        "cathodic_peak_A": -1.8974185050556718e-05,
+        "anodic_potential_V": 0.029807481722131043,
+        "cathodic_potential_V": -0.02897974935824582,
+        "peak_separation_V": 0.05878723108037687,
+        "faradaic_charge_C": -2.8322955883760828e-05
+      },
+      "peaks": {
+        "anodic": {
+          "current_A": 1.3668868640792213e-05,
+          "potential_V": 0.029807481722131043,
+          "time_s": 7.798074817221311,
+          "sample_index": 12477,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 6.250000000002087e-05,
+          "potential_interval_V": [
+            0.02975,
+            0.029874999999999985
+          ]
+        },
+        "cathodic": {
+          "current_A": -1.8974185050556718e-05,
+          "potential_V": -0.02897974935824582,
+          "time_s": 2.789797493582458,
+          "sample_index": 4464,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 6.250000000002087e-05,
+          "potential_interval_V": [
+            -0.02906249999999999,
+            -0.028937500000000005
+          ]
+        },
+        "peak_separation_V": 0.05878723108037687,
+        "first_cycle_end_index": 16000,
+        "current_series": "current_A",
+        "potential_coordinate": "potential_V",
+        "status": "RESOLVED",
+        "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+      },
+      "residuals": {
+        "bv_residual_scaled": 3.239328016893415e-16,
+        "linear_residual_scaled": 5.551115123125783e-16,
+        "face_residual_scaled": 4.440892098500626e-16,
+        "mass_balance_scaled": 7.378244571710618e-13,
+        "redox_charge_residual_scaled": 2.882888648575141e-14,
+        "iR_residual_V": 0.0
+      },
+      "runtime_s": 0.4424959160387516,
+      "result_storage_bytes": 3194280,
+      "process_peak_rss_bytes": 126582784,
+      "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+      "deterministic_work_units": 1920000,
+      "unknowns_per_species": 120,
+      "time_steps": 16000,
+      "actual_dt_range_s": [
+        0.0006249999999994316,
+        0.0006250000000012079
+      ],
+      "dx_m": 4.9999999999999996e-06,
+      "roundoff_corrections": 0,
+      "roundoff_inventory_added_mol": 0.0,
+      "reused_execution_label": "time_control_0",
+      "accepted": true,
+      "qoi_assessments": {
+        "anodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 5.662409483267853e-05,
+          "time_difference_plus_reference_gci": 6.357610446532979e-07,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 5.725985587733183e-05,
+          "combined_limit": 0.015
+        },
+        "cathodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 4.159055010444013e-05,
+          "time_difference_plus_reference_gci": 4.525438504166219e-07,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 4.204309395485675e-05,
+          "combined_limit": 0.015
+        },
+        "anodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.0003169334790518371,
+          "time_difference_plus_reference_gci": 1.9482130449286333e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0003364156095011234,
+          "combined_limit": 0.001
+        },
+        "cathodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.00031672977724983136,
+          "time_difference_plus_reference_gci": 1.9242466389035868e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00033597224363886725,
+          "combined_limit": 0.001
+        },
+        "peak_separation_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.0006336632544636943,
+          "time_difference_plus_reference_gci": 3.872378175364353e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0006723870362173378,
+          "combined_limit": 0.002
+        },
+        "faradaic_charge_C": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.00037308482227373617,
+          "time_difference_plus_reference_gci": 2.32199108422607e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0003963047331159969,
+          "combined_limit": 0.015
+        }
+      },
+      "curve_assessment": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.0032360067704436577,
+        "time_difference_plus_reference_gci": 0.00020996998759427343,
+        "domain_difference": 0.0
+      },
+      "equation_residuals_accepted": true,
+      "control_residuals_accepted": true,
+      "residual_assessments": {
+        "candidate": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.239328016893415e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 7.378244571710618e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 2.882888648575141e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "space_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.9195391118689756e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 1.2212453270876722e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 6.397209144914308e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 4.488285836809162e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "time_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.239328016893415e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 7.378244571710618e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 2.882888648575141e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "domain_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.239328016893415e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 4.4408920985006153e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 4.616522575003709e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 1.4402253438864815e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        }
+      },
+      "reference_comparison_note": "Engineering estimates conditional on reference asymptotic assumptions; not rigorous universal absolute-error bounds"
+    },
+    {
+      "label": "candidate_7",
+      "configuration": {
+        "cell": {
+          "diffusion_domain_um": 600.0,
+          "electrode_spacing_mm": 3,
+          "electrolyte_volume_mL": 20,
+          "resistance_mode": "manual",
+          "uncompensated_resistance_ohm": 0.0
+        },
+        "cv": {
+          "cycles": 1,
+          "end_V": 0.25,
+          "reference_electrode": "configured theoretical reference (no conversion)",
+          "scan_rate_V_s": 0.1,
+          "start_V": 0.25,
+          "vertex_V": -0.25
+        },
+        "electrode": {
+          "double_layer_capacitance_F_m2": 0.0,
+          "electron_transfer_k0_m_s": 0.01,
+          "geometry": "planar_disk",
+          "kinetic_active_fraction": 1.0,
+          "material": "glassy_carbon",
+          "radius_mm": 1.5,
+          "transfer_coefficient": 0.5
+        },
+        "electrolyte": {
+          "background": {
+            "cathodic_onset_V": -1.8,
+            "cathodic_scale_A_m2": 0.0,
+            "cathodic_slope_V": 0.1
+          },
+          "chemical_loss_rate_s": 0.0,
+          "conductivity_S_m": 1.0,
+          "redox_accessible_fraction": 1.0,
+          "redox_concentration_M": 0.001,
+          "temperature_K": 298.15,
+          "type": "conventional"
+        },
+        "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+        "numerics": {
+          "electrode_boundary": "linear_face",
+          "grid_points": 120,
+          "potential_root_tolerance_V": 1e-13,
+          "time_step_s": 0.005
+        },
+        "parameter_provenance": {
+          "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+          "status": "illustrative physical inputs, no experimental calibration"
+        },
+        "redox": {
+          "diffusion_oxidized_m2_s": 1e-09,
+          "diffusion_reduced_m2_s": 1e-09,
+          "electrons": 1,
+          "formal_potential_V": 0.0,
+          "initial_reduced_fraction": 0.0,
+          "initial_state": "oxidized"
+        },
+        "transport": {
+          "electrode_environment": "bulk",
+          "environments": [
+            {
+              "diffusion_oxidized_m2_s": 1e-09,
+              "diffusion_reduced_m2_s": 1e-09,
+              "fraction": 1.0,
+              "name": "bulk",
+              "partition_oxidized": 1.0,
+              "partition_reduced": 1.0
+            }
+          ],
+          "exchange": [],
+          "mode": "phase_resolved",
+          "reference_environment": "bulk"
+        }
+      },
+      "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+      "configuration_sha256": "b5946a115443988c95fff18356f5bcf24d2f12619f86801bbb0e6a6c3055c8c8",
+      "qois": {
+        "anodic_peak_A": 1.3668379516712983e-05,
+        "cathodic_peak_A": -1.8973687528206296e-05,
+        "anodic_potential_V": 0.029920180077925063,
+        "cathodic_potential_V": -0.029092227554368202,
+        "peak_separation_V": 0.05901240763229326,
+        "faradaic_charge_C": -2.8319279448498844e-05
+      },
+      "peaks": {
+        "anodic": {
+          "current_A": 1.3668379516712983e-05,
+          "potential_V": 0.029920180077925063,
+          "time_s": 7.799201800779251,
+          "sample_index": 1560,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0005000000000000004,
+          "potential_interval_V": [
+            0.029500000000000026,
+            0.030500000000000027
+          ]
+        },
+        "cathodic": {
+          "current_A": -1.8973687528206296e-05,
+          "potential_V": -0.029092227554368202,
+          "time_s": 2.7909222755436818,
+          "sample_index": 558,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0005000000000000004,
+          "potential_interval_V": [
+            -0.029500000000000026,
+            -0.028500000000000025
+          ]
+        },
+        "peak_separation_V": 0.05901240763229326,
+        "first_cycle_end_index": 2000,
+        "current_series": "current_A",
+        "potential_coordinate": "potential_V",
+        "status": "RESOLVED",
+        "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+      },
+      "residuals": {
+        "bv_residual_scaled": 2.730313938196443e-16,
+        "linear_residual_scaled": 5.551115123125783e-16,
+        "face_residual_scaled": 4.440892098500626e-16,
+        "mass_balance_scaled": 3.959248342736599e-14,
+        "redox_charge_residual_scaled": 4.400519247930764e-15,
+        "iR_residual_V": 0.0
+      },
+      "runtime_s": 0.056379917019512504,
+      "result_storage_bytes": 506280,
+      "process_peak_rss_bytes": 126582784,
+      "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+      "deterministic_work_units": 240000,
+      "unknowns_per_species": 120,
+      "time_steps": 2000,
+      "actual_dt_range_s": [
+        0.004999999999999005,
+        0.005000000000002558
+      ],
+      "dx_m": 4.9999999999999996e-06,
+      "roundoff_corrections": 0,
+      "roundoff_inventory_added_mol": 0.0,
+      "reused_execution_label": "candidate_1",
+      "accepted": true,
+      "qoi_assessments": {
+        "anodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 8.63279800300318e-05,
+          "time_difference_plus_reference_gci": 3.6417543012515514e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 9.304163784519405e-05,
+          "combined_limit": 0.015
+        },
+        "cathodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 6.326993381035381e-05,
+          "time_difference_plus_reference_gci": 2.667246986321987e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 6.826301996765999e-05,
+          "combined_limit": 0.015
+        },
+        "anodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.0003189880501282329,
+          "time_difference_plus_reference_gci": 0.00013218048624330693,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.000449113965295144,
+          "combined_limit": 0.001
+        },
+        "cathodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.0003191730085345532,
+          "time_difference_plus_reference_gci": 0.00013172066251141727,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00044845043976124866,
+          "combined_limit": 0.001
+        },
+        "peak_separation_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.0006381610568248015,
+          "time_difference_plus_reference_gci": 0.0002639003336700386,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0008975635881337329,
+          "combined_limit": 0.002
+        },
+        "faradaic_charge_C": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.00037324823855520203,
+          "time_difference_plus_reference_gci": 0.00015307147988490564,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00026645316407335196,
+          "combined_limit": 0.015
+        }
+      },
+      "curve_assessment": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.003235629926778487,
+        "time_difference_plus_reference_gci": 0.0013381670100580485,
+        "domain_difference": 0.0
+      },
+      "equation_residuals_accepted": true,
+      "control_residuals_accepted": true,
+      "residual_assessments": {
+        "candidate": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.730313938196443e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 3.959248342736599e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 4.400519247930764e-15,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "space_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.140888872518696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 9.325873406842497e-15,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 3.3306690738754696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 3.1305367068603523e-12,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 1.486424701087749e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "time_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.239328016893415e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 7.378244571710618e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 2.882888648575141e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "domain_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.730313938196443e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 2.5159755478473955e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 2.2063545259708263e-15,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        }
+      },
+      "reference_comparison_note": "Engineering estimates conditional on reference asymptotic assumptions; not rigorous universal absolute-error bounds"
+    },
+    {
+      "label": "candidate_8",
+      "configuration": {
+        "cell": {
+          "diffusion_domain_um": 600.0,
+          "electrode_spacing_mm": 3,
+          "electrolyte_volume_mL": 20,
+          "resistance_mode": "manual",
+          "uncompensated_resistance_ohm": 0.0
+        },
+        "cv": {
+          "cycles": 1,
+          "end_V": 0.25,
+          "reference_electrode": "configured theoretical reference (no conversion)",
+          "scan_rate_V_s": 0.1,
+          "start_V": 0.25,
+          "vertex_V": -0.25
+        },
+        "electrode": {
+          "double_layer_capacitance_F_m2": 0.0,
+          "electron_transfer_k0_m_s": 0.01,
+          "geometry": "planar_disk",
+          "kinetic_active_fraction": 1.0,
+          "material": "glassy_carbon",
+          "radius_mm": 1.5,
+          "transfer_coefficient": 0.5
+        },
+        "electrolyte": {
+          "background": {
+            "cathodic_onset_V": -1.8,
+            "cathodic_scale_A_m2": 0.0,
+            "cathodic_slope_V": 0.1
+          },
+          "chemical_loss_rate_s": 0.0,
+          "conductivity_S_m": 1.0,
+          "redox_accessible_fraction": 1.0,
+          "redox_concentration_M": 0.001,
+          "temperature_K": 298.15,
+          "type": "conventional"
+        },
+        "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+        "numerics": {
+          "electrode_boundary": "linear_face",
+          "grid_points": 120,
+          "potential_root_tolerance_V": 1e-13,
+          "time_step_s": 0.01
+        },
+        "parameter_provenance": {
+          "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+          "status": "illustrative physical inputs, no experimental calibration"
+        },
+        "redox": {
+          "diffusion_oxidized_m2_s": 1e-09,
+          "diffusion_reduced_m2_s": 1e-09,
+          "electrons": 1,
+          "formal_potential_V": 0.0,
+          "initial_reduced_fraction": 0.0,
+          "initial_state": "oxidized"
+        },
+        "transport": {
+          "electrode_environment": "bulk",
+          "environments": [
+            {
+              "diffusion_oxidized_m2_s": 1e-09,
+              "diffusion_reduced_m2_s": 1e-09,
+              "fraction": 1.0,
+              "name": "bulk",
+              "partition_oxidized": 1.0,
+              "partition_reduced": 1.0
+            }
+          ],
+          "exchange": [],
+          "mode": "phase_resolved",
+          "reference_environment": "bulk"
+        }
+      },
+      "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+      "configuration_sha256": "9fd5392225362461efb8189c937360da578788d2889156adaf8b63e5b031983b",
+      "qois": {
+        "anodic_peak_A": 1.3667761930942569e-05,
+        "cathodic_peak_A": -1.897306116004166e-05,
+        "anodic_potential_V": 0.03005177846609928,
+        "cathodic_potential_V": -0.02922280384418487,
+        "peak_separation_V": 0.05927458231028415,
+        "faradaic_charge_C": -2.8315078486545712e-05
+      },
+      "peaks": {
+        "anodic": {
+          "current_A": 1.3667761930942569e-05,
+          "potential_V": 0.03005177846609928,
+          "time_s": 7.800517784660993,
+          "sample_index": 780,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0010000000000000009,
+          "potential_interval_V": [
+            0.029000000000000026,
+            0.031000000000000028
+          ]
+        },
+        "cathodic": {
+          "current_A": -1.897306116004166e-05,
+          "potential_V": -0.02922280384418487,
+          "time_s": 2.7922280384418485,
+          "sample_index": 279,
+          "resolved": true,
+          "method": "local_quadratic_time",
+          "status": "RESOLVED",
+          "sampling_resolution_V": 0.0010000000000000009,
+          "potential_interval_V": [
+            -0.030000000000000027,
+            -0.028000000000000025
+          ]
+        },
+        "peak_separation_V": 0.05927458231028415,
+        "first_cycle_end_index": 1000,
+        "current_series": "current_A",
+        "potential_coordinate": "potential_V",
+        "status": "RESOLVED",
+        "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+      },
+      "residuals": {
+        "bv_residual_scaled": 2.416630413406037e-16,
+        "linear_residual_scaled": 6.661338147750938e-16,
+        "face_residual_scaled": 3.3306690738754696e-16,
+        "mass_balance_scaled": 7.664948762046716e-14,
+        "redox_charge_residual_scaled": 7.923372607077553e-16,
+        "iR_residual_V": 0.0
+      },
+      "runtime_s": 0.0301512079895474,
+      "result_storage_bytes": 314280,
+      "process_peak_rss_bytes": 126582784,
+      "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+      "deterministic_work_units": 120000,
+      "unknowns_per_species": 120,
+      "time_steps": 1000,
+      "actual_dt_range_s": [
+        0.00999999999999801,
+        0.010000000000001563
+      ],
+      "dx_m": 4.9999999999999996e-06,
+      "roundoff_corrections": 0,
+      "roundoff_inventory_added_mol": 0.0,
+      "reused_execution_label": "candidate_0",
+      "accepted": true,
+      "qoi_assessments": {
+        "anodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.00011969894677400231,
+          "time_difference_plus_reference_gci": 8.159691634908542e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00013822101118176396,
+          "combined_limit": 0.015
+        },
+        "cathodic_peak_A": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 8.800134800473393e-05,
+          "time_difference_plus_reference_gci": 5.968269929224032e-05,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00010127324939668044,
+          "combined_limit": 0.015
+        },
+        "anodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.0003221332342555396,
+          "time_difference_plus_reference_gci": 0.00026377887441752205,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0005807123534693592,
+          "combined_limit": 0.001
+        },
+        "cathodic_potential_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.0003200690824604917,
+          "time_difference_plus_reference_gci": 0.0002622969523280848,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.000579026729577916,
+          "combined_limit": 0.001
+        },
+        "peak_separation_V": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.0006422023148780502,
+          "time_difference_plus_reference_gci": 0.0005260750116609282,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.0011597382661246223,
+          "combined_limit": 0.002
+        },
+        "faradaic_charge_C": {
+          "accepted": true,
+          "space_difference_plus_reference_gci": 0.00037343530946668386,
+          "time_difference_plus_reference_gci": 0.0003014493139089087,
+          "domain_difference": 0.0,
+          "combined_difference_plus_reference_estimates": 0.00011807533004934889,
+          "combined_limit": 0.015
+        }
+      },
+      "curve_assessment": {
+        "accepted": true,
+        "space_difference_plus_reference_gci": 0.003235262022931533,
+        "time_difference_plus_reference_gci": 0.0026273364624240176,
+        "domain_difference": 0.0
+      },
+      "equation_residuals_accepted": true,
+      "control_residuals_accepted": true,
+      "residual_assessments": {
+        "candidate": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.416630413406037e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 6.661338147750938e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 3.3306690738754696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 7.664948762046716e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 7.923372607077553e-16,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "space_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.7419704704877323e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 1.731947918415102e-14,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 2.617394717217988e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 6.582494165879814e-15,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "time_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 3.239328016893415e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 5.551115123125783e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 4.440892098500626e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 7.378244571710618e-13,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 2.882888648575141e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        },
+        "domain_control": {
+          "accepted": true,
+          "checks": {
+            "bv_residual_scaled": {
+              "value": 2.416630413406037e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "linear_residual_scaled": {
+              "value": 6.661338147750938e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "face_residual_scaled": {
+              "value": 3.3306690738754696e-16,
+              "limit": 1e-08,
+              "accepted": true
+            },
+            "mass_balance_scaled": {
+              "value": 6.475223890583994e-14,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "redox_charge_residual_scaled": {
+              "value": 3.9616863035387766e-16,
+              "limit": 1e-06,
+              "accepted": true
+            },
+            "iR_residual_V": {
+              "value": 0.0,
+              "limit": 1e-09,
+              "accepted": true
+            }
+          }
+        }
+      },
+      "reference_comparison_note": "Engineering estimates conditional on reference asymptotic assumptions; not rigorous universal absolute-error bounds"
+    }
+  ],
+  "experimental_validation": "NOT_ASSESSED",
+  "acceptance_gates": {
+    "passed": true,
+    "reason": "All executed mandatory acceptance IDs match the numerical source",
+    "certificate": "/Users/bhupeshcholake/Desktop/Claude Codes/electrochemical module/.physimesh-review.a8Tyqj/alpha-replay/reports/mvp03/acceptance_results.json",
+    "evidence_commit": "991a4c57169622136b7aaab2325049f70604b8fc"
+  },
+  "reason": "Least deterministic-work passing candidate among actually tested configurations",
+  "reference_configuration_sha256": "cb3d57064d68816e5038f73c351244033fa145a96d34cc8ff9495f9c83b1c884",
+  "reference_status": "VERIFIED",
+  "runtime_s": 2.1425640410161577,
+  "selected_work_ratio_to_reference": 0.0078125
+}

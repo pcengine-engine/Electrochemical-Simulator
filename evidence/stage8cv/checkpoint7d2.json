@@ -1,0 +1,15 @@
+{
+  "stage": "7D2",
+  "parent_sha256": "1d042f7ed0485e0f138fa5cbd95d26d55b669b05606aa3684166c589d6ab6e2f",
+  "status": "BOUNDED_STUDY_PASS",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/convergence.py": "c1fbaf40af34f001ba95691517957ca9a124b76557f7bf26d3250ff49c95fff5",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7d2.py": "e545100e8f2ec1dade2f8f1884c0cbd51a8c9e5c11df164effbc71b8b60ea725",
+    "d2.xml": "9a435097f1e70d6ba59664af00894ab9c100c058afbaf43f8d83ff82c9ca6e31",
+    "d2.log": "cf5f349918711df0f4e48409c31d2c05f3626a81602600a01c776a8a0c00a958",
+    "study.json": "7d283dd0ea39708161b23eb92f4fd7e9049f6c23d7b607647ee217d1e12381fd",
+    "study.log": "d500e0718425d579f122e6a9d0a652902f4fab3437d2420c6727667ab44fdbde"
+  }
+}

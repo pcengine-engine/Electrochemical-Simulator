@@ -1,0 +1,105 @@
+{
+  "name": "Peng E conditional reconstruction \u2014 not independently validated",
+  "electrolyte": {
+    "type": "microemulsion",
+    "composition_basis": "mass_fraction",
+    "components": {
+      "Tween20": 0.6072,
+      "1_butanol": 0.1288,
+      "aqueous_KNO3_stock": 0.184,
+      "toluene_Fc_stock": 0.08
+    },
+    "redox_loading_mol_kg_mixture": 0.04,
+    "mixture_density_kg_m3": 1000.0,
+    "redox_species": "Fc+/Fc",
+    "temperature_K": 293.15,
+    "conductivity_S_m": 0.027308222725459432,
+    "conductivity_model": {
+      "mode": "measured"
+    },
+    "conductivity_provenance": "approximate Figure 6 digitization",
+    "chemical_loss_rate_s": 0.0,
+    "background": {
+      "cathodic_scale_A_m2": 0.0,
+      "cathodic_slope_V": 0.1
+    }
+  },
+  "electrode": {
+    "material": "glassy_carbon",
+    "geometry": "planar_disk",
+    "radius_mm": 1.4996197337620232,
+    "kinetic_active_fraction": 1.0,
+    "electron_transfer_k0_m_s": 0.0001,
+    "transfer_coefficient": 0.5,
+    "double_layer_capacitance_F_m2": 0.0
+  },
+  "cell": {
+    "electrolyte_volume_mL": 10.0,
+    "diffusion_domain_um": 500.0,
+    "electrode_spacing_mm": 3.0,
+    "uncompensated_resistance_ohm": 4660.084400020711,
+    "resistance_mode": "manual",
+    "resistance_geometry_factor": 1.0
+  },
+  "cv": {
+    "reference_electrode": "SCE",
+    "start_V": -0.3,
+    "vertex_V": 0.7,
+    "end_V": -0.3,
+    "scan_rate_V_s": 0.01,
+    "cycles": 1
+  },
+  "redox": {
+    "electrons": 1,
+    "formal_potential_V": 0.3,
+    "diffusion_oxidized_m2_s": 9.085014671036614e-12,
+    "diffusion_reduced_m2_s": 9.085014671036614e-12,
+    "initial_reduced_fraction": 1.0,
+    "oxidized_charge": 1,
+    "reduced_charge": 0
+  },
+  "numerics": {
+    "grid_points": 240,
+    "time_step_s": 0.05,
+    "electrode_boundary": "linear_face"
+  },
+  "transport": {
+    "mode": "phase_resolved",
+    "reference_environment": "effective_bulk",
+    "electrode_environment": "effective_bulk",
+    "environments": [
+      {
+        "name": "effective_bulk",
+        "fraction": 1.0,
+        "partition_oxidized": 1.0,
+        "partition_reduced": 1.0,
+        "diffusion_oxidized_m2_s": 9.085014671036614e-12,
+        "diffusion_reduced_m2_s": 9.085014671036614e-12
+      }
+    ],
+    "exchange": []
+  },
+  "parameter_provenance": {
+    "status": "CONDITIONAL reconstruction, not experimental validation",
+    "measured": "mass recipe, loading, scan rate, T, area, reference, tabulated peak density and separation",
+    "graph_read": "conductivity and EIS resistance approximately read from Figure 6",
+    "calibrated_in_source": "apparent D from Figure 7 was derived from CV; reuse is circular for peak-current validation",
+    "assumed": {
+      "mixture_density_kg_m3": 1000.0,
+      "E0_V_vs_SCE": 0.3,
+      "k0_m_s": 0.0001,
+      "D_oxidized_equals_D_reduced": true,
+      "waveform_V": [
+        -0.3,
+        0.7,
+        -0.3
+      ],
+      "double_layer_F_m2": 0.0,
+      "loss_rate_s": 0.0,
+      "domain_um": 500.0,
+      "conductivity_slab_spacing_mm": 3.0
+    },
+    "not_inferred": "No environment fractions, phase partition coefficients or composition law have been inferred from weight fractions. Single effective bulk is an explicit model reduction.",
+    "voltage_caveat": "Published CV is iR-corrected, but raw waveform, compensation fraction and raw CV files are absent; even an interface-coordinate comparison is conditional."
+  }
+}

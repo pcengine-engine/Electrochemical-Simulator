@@ -1,0 +1,68 @@
+electrochem/model.py:30:    state=redox.get('initial_state')
+electrochem/model.py:31:    if state is None: return float(redox.get('initial_reduced_fraction',0.))
+electrochem/model.py:56:        if e.get('composition_basis') not in ('volume_fraction','mass_fraction'):
+electrochem/model.py:67:    if int(c.get('numerics',{}).get('grid_points',120))<10: raise ValueError('grid_points >= 10 required')
+electrochem/model.py:68:    if not 0<float(e.get('redox_accessible_fraction',1))<=1: raise ValueError('accessible fraction in (0,1]')
+electrochem/model.py:69:    if not 0<float(el.get('kinetic_active_fraction',1))<=1: raise ValueError('kinetic_active_fraction in (0,1]')
+electrochem/model.py:70:    if not 0<float(el.get('transfer_coefficient',0.5))<1: raise ValueError('transfer coefficient in (0,1)')
+electrochem/model.py:71:    if float(e.get('chemical_loss_rate_s',0))<0: raise ValueError('chemical loss rate >= 0')
+electrochem/model.py:73:        if float(e.get('partition',{}).get(key,0))<0: raise ValueError('exchange rates >= 0')
+electrochem/model.py:74:    if int(cv.get('cycles',1))<1: raise ValueError('cycles >= 1')
+electrochem/model.py:75:    if float(cell.get('uncompensated_resistance_ohm',0))<0: raise ValueError('Ru >= 0')
+electrochem/model.py:78:    boundary=c.get('numerics',{}).get('electrode_boundary','cell_center')
+electrochem/model.py:80:    if boundary=='linear_face' and c.get('transport',{}).get('mode','legacy')!='phase_resolved': raise ValueError('linear_face boundary currently requires phase_resolved transport')
+electrochem/model.py:84:    num=c.get('numerics',{})
+electrochem/model.py:85:    if num.get('mesh_kind','uniform')!='uniform':raise NotImplementedError('Only uniform meshes are implemented and eligible for Alpha verification')
+electrochem/model.py:86:    if float(num.get('grid_points',120)) != int(num.get('grid_points',120)): raise ValueError('grid_points must be integer')
+electrochem/model.py:87:    if int(num.get('grid_points',120))>2000: raise ValueError('grid_points must be <= 2000')
+electrochem/model.py:88:    if float(num.get('time_step_s',0.05))<=0: raise ValueError('time_step_s must be > 0')
+electrochem/model.py:89:    if float(cv.get('cycles',1)) != int(cv.get('cycles',1)): raise ValueError('cycles must be integer')
+electrochem/model.py:92:    if cv.get('cycles',1)>1 and cv['start_V']!=cv['end_V']: raise ValueError('Multiple cycles require end = start')
+electrochem/model.py:93:    duration=(abs(cv['vertex_V']-cv['start_V'])+abs(cv['end_V']-cv['vertex_V']))/cv['scan_rate_V_s']*cv.get('cycles',1)
+electrochem/model.py:94:    if duration/num.get('time_step_s',0.05)>200000: raise ValueError('Requested run exceeds 200000 steps; increase time step')
+electrochem/model.py:98:        value=float(num.get(key,default))
+electrochem/model.py:100:    if num.get('potential_root_rtol',8.881784197001252e-16)<4*np.finfo(float).eps:raise ValueError('potential_root_rtol must be >= 4 machine epsilon')
+electrochem/model.py:101:    bg=e.get('background',{})
+electrochem/model.py:102:    if bg.get('cathodic_scale_A_m2',0)<0 or bg.get('cathodic_slope_V',0.1)<=0: raise ValueError('Invalid background scale/slope')
+electrochem/model.py:107:    if c.get('transport',{}).get('mode','legacy') not in ('legacy','phase_resolved'): raise ValueError('Unsupported transport mode')
+electrochem/model.py:108:    if c.get('transport',{}).get('mode')=='phase_resolved':
+electrochem/model.py:111:    elif c.get('electrode',{}).get('double_layer_capacitance_F_m2',0)!=0:
+electrochem/model.py:144:    dt_target=float(c.get('numerics',{}).get('time_step_s',0.05))
+electrochem/model.py:146:    for _ in range(int(cv.get('cycles',1))):
+electrochem/model.py:165:    scale=float(bg.get('cathodic_scale_A_m2',0))
+electrochem/model.py:167:    slope=max(float(bg.get('cathodic_slope_V',0.1)),1e-6)
+electrochem/model.py:169:    z=np.clip((float(bg.get('cathodic_onset_V',-1.8))-E)/slope,-80,80)
+electrochem/model.py:175:    cell=c['cell'];mode=cell.get('resistance_mode','manual')
+electrochem/model.py:176:    if mode=='manual': return float(cell.get('uncompensated_resistance_ohm',0))
+electrochem/model.py:178:    return resistance_from_conductivity(effective_conductivity(c),float(cell['electrode_spacing_mm'])*1e-3,area_m2(c['electrode']),float(cell.get('resistance_geometry_factor',1)))
+electrochem/model.py:182:    if c.get('transport',{}).get('mode')=='phase_resolved':
+electrochem/model.py:186:    n=int(c.get('numerics',{}).get('grid_points',120)); L=float(cell['diffusion_domain_um'])*1e-6
+electrochem/model.py:188:    beta=n_e*F/(R*temp); alpha=float(el.get('transfer_coefficient',0.5)); k0=float(el['electron_transfer_k0_m_s'])*float(el.get('kinetic_active_fraction',1))
+electrochem/model.py:189:    ctot=concentration_molm3(e); accessible=float(e.get('redox_accessible_fraction',1))
+electrochem/model.py:193:    k_loss=float(e.get('chemical_loss_rate_s',0))
+electrochem/model.py:194:    k_out=float(e.get('partition',{}).get('accessible_to_reservoir_forward_s',0))
+electrochem/model.py:195:    k_in=float(e.get('partition',{}).get('reservoir_to_accessible_reverse_s',0))
+electrochem/model.py:197:    bg=e.get('background',{}); trace=waveform(c)
+electrochem/model.py:206:            if Ru and bg.get('cathodic_scale_A_m2',0):
+electrochem/model.py:223:                if Ru and bg.get('cathodic_scale_A_m2',0):
+electrochem/multiphase.py:40:    for edge in spec.get('exchange',[]):
+electrochem/multiphase.py:53:            if isinstance(part,dict) and part.get('mode')=='transfer_free_energy' and species+'_charge' in red and part.get('charge',0)!=red[species+'_charge']:
+electrochem/multiphase.py:55:    if c.get('numerics',{}).get('electrode_boundary')=='linear_face':
+electrochem/multiphase.py:59:    if c['electrode'].get('double_layer_capacitance_F_m2',0)<0: raise ValueError('Capacitance must be nonnegative')
+electrochem/multiphase.py:60:    if len(phases)*c['numerics'].get('grid_points',120)>8000: raise ValueError('At most 8000 environment/grid unknowns per species')
+electrochem/multiphase.py:66:    for edge in c['transport'].get('exchange',[]):
+electrochem/multiphase.py:86:    n=int(num.get('grid_points',120));dx=c['cell']['diffusion_domain_um']*1e-6/n
+electrochem/multiphase.py:92:    face=num.get('electrode_boundary','cell_center')=='linear_face';contact=spec['environments'][active]
+electrochem/multiphase.py:96:    kloss=c['electrolyte'].get('chemical_loss_rate_s',0)
+electrochem/multiphase.py:98:    alpha=c['electrode'].get('transfer_coefficient',.5);k0=c['electrode']['electron_transfer_k0_m_s']*c['electrode'].get('kinetic_active_fraction',1)
+electrochem/multiphase.py:100:    cap=A*c['electrode'].get('double_layer_capacitance_F_m2',0);bg=c['electrolyte'].get('background',{})
+electrochem/multiphase.py:104:    xtol=float(num.get('potential_root_tolerance_V',1e-13));rtol=float(num.get('potential_root_rtol',4*np.finfo(float).eps))
+electrochem/multiphase.py:134:            anew,minO,nO,cO=check_positivity(anew,C,num.get('positivity_tolerance_mol_m3'))
+electrochem/multiphase.py:135:            bnew,minR,nR,cR=check_positivity(bnew,C,num.get('positivity_tolerance_mol_m3'))
+electrochem/constitutive.py:61:    e=config['electrolyte']; spec=e.get('conductivity_model',{})
+electrochem/constitutive.py:62:    mode=spec.get('mode','measured')
+electrochem/constitutive.py:68:    value=conductivity_from_ions(spec['ions'],e['temperature_K'],spec.get('conducting_fraction',1),spec.get('tortuosity',1),spec.get('correlation_factor',1))['effective_S_m']
+electrochem/constitutive.py:75:    elif spec.get('mode','coefficient')=='coefficient': value=float(spec['value'])
+electrochem/constitutive.py:76:    elif spec.get('mode')=='transfer_free_energy':
+electrochem/constitutive.py:77:        value=transfer_partition_coefficient(spec['delta_g_standard_J_mol'],temperature,spec.get('gamma_reference',1),spec.get('gamma_target',1),spec.get('charge',0),spec.get('delta_phi_V',0))
+electrochem/alpha.py:21:            if mesh.get('kind','uniform')!='uniform':raise NotImplementedError('Graded meshes are not implemented or verified in this Alpha')

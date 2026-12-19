@@ -1,0 +1,20 @@
+{
+  "stage": "7C7D4",
+  "status": "IDEAL_REFERENCE_ONLY",
+  "parent_sha256": "4632beef4a3b494376a51d69288fa230bd2abc0a84bc3c433610658d731c78b4",
+  "focused_passed": 7,
+  "selected_passed": 16,
+  "broader_regression": "TIMEOUT",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "execution_authorized": false,
+  "new_files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/ideal_reference.py": "55327cd61c2a4787d565c8c176b3dab05e8e2ea587124f50ba342e1c63483e39",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7c7d4.py": "1d1630f5222fba716d2230f5503882b242cad3397212b8ae3cb41e3419dcde8b",
+    "d4_focused.xml": "01ac7a8458c7078b7a43d344f91c61f3da014941977ee3fec6563d7699a7b162",
+    "d4_focused.log": "87b1f82a747bf0380dc857b0d227ed979b04e45f1adb28c2f26946be30b9d998",
+    "d4_selected.xml": "b0798d7a2be2e93323342554c389196ab2528f979267290b62a89487c3800069",
+    "d4_selected.log": "9b1cc1c3769548ac794da443ad078d2542f167a1ae964648b06bd7e017d8a2d7",
+    "d4_regression.log": "6eeb7d3eec55e471cdd55ace12dd4240767a01bfd6128ba04c7624e78b0c4bf5"
+  }
+}

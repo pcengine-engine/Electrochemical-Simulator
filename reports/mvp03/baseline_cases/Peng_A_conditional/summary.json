@@ -1,0 +1,41 @@
+{
+  "relative_mass_balance_error": 9.122988440216832e-14,
+  "inventory": {
+    "nominal_redox_M": 0.04,
+    "redox_moles": 0.0004,
+    "single_side_theoretical_C": 38.59413284800001,
+    "single_side_theoretical_mAh": 10.72059245777778,
+    "single_side_utilized_mAh": 10.72059245777778,
+    "warning": "A full battery requires both half-cells, membrane, flow, SOC and polarization models."
+  },
+  "conductivity_S_m": 1.129190076301399,
+  "uncompensated_resistance_ohm": 275.6858702663332,
+  "conductivity_provenance": "approximate Figure 6 digitization",
+  "relative_faradaic_material_balance_error": 8.987759337952324e-14,
+  "capacitive_charge_max_error_C": 0.0,
+  "electrical_closure_max_error_V": 1.6479873021779667e-16,
+  "parameter_provenance": {
+    "status": "CONDITIONAL reconstruction, not experimental validation",
+    "measured": "mass recipe, loading, scan rate, T, area, reference, tabulated peak density and separation",
+    "graph_read": "conductivity and EIS resistance approximately read from Figure 6",
+    "calibrated_in_source": "apparent D from Figure 7 was derived from CV; reuse is circular for peak-current validation",
+    "assumed": {
+      "mixture_density_kg_m3": 1000.0,
+      "E0_V_vs_SCE": 0.3,
+      "k0_m_s": 0.0001,
+      "D_oxidized_equals_D_reduced": true,
+      "waveform_V": [
+        -0.3,
+        0.7,
+        -0.3
+      ],
+      "double_layer_F_m2": 0.0,
+      "loss_rate_s": 0.0,
+      "domain_um": 500.0,
+      "conductivity_slab_spacing_mm": 3.0
+    },
+    "not_inferred": "No environment fractions, phase partition coefficients or composition law have been inferred from weight fractions. Single effective bulk is an explicit model reduction.",
+    "voltage_caveat": "Published CV is iR-corrected, but raw waveform, compensation fraction and raw CV files are absent; even an interface-coordinate comparison is conditional."
+  },
+  "solver_mode": "phase_resolved"
+}

@@ -1,0 +1,6 @@
+-r requirements.txt
+fastapi==0.128.2
+uvicorn==0.48.0
+httpx==0.28.1
+thermo>=0.6,<0.7
+rdkit>=2024.3,<2027

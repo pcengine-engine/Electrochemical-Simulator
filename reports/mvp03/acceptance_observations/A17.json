@@ -1,0 +1,49 @@
+{
+  "acceptance_id": "A17",
+  "test": "test_A17_deterministic_selection_and_refusal",
+  "observations": [
+    {
+      "deterministic_selected_work": 200,
+      "missing_certificate_refusal": "INCONCLUSIVE"
+    }
+  ],
+  "source_sha256": {
+    "electrochem/__init__.py": "98b167bb633f78954194b44072a240cb2b0e6f35bb244c2bf000843f96f07fff",
+    "electrochem/activity_cv.py": "ee84282d5a4e6910471558a6a0d67043d82fc4efe8febfc1adb283e19e4b127a",
+    "electrochem/alpha.py": "9bca00cc1f07476315dd1f1e38a000944bd7930e1fcff7156e34da8ae6ce8071",
+    "electrochem/analysis.py": "ddf5c860036536bb49031a333bee5a511aa529468dd829031f5ca8aedf947dd0",
+    "electrochem/constitutive.py": "1a6eff4d18353e9555bc11d6515e4d52c9686186a3f800441d2f362237eb95f7",
+    "electrochem/convergence.py": "e6fcd80d6504f0e8bf38896d5878bf28c900f720d083264172f2e9086ba600be",
+    "electrochem/diagnostic_evidence.py": "61cb7f2bd62325257c6da74a47770919a0b16ff09b7bedb3a01544906a2fcd4d",
+    "electrochem/formulation_evidence.py": "ef51d188a88c25eedd0596ddbc9cf012e632dbaceaab383a032b2d32426cc9c4",
+    "electrochem/formulation_intake.py": "fa4e7f1e068d20fb969bc560e540297ee287e40b24f903b4bd8ab9b0a3300251",
+    "electrochem/formulation_ui.py": "0131e8fabda10d9825dee123fab8ad8bb845582616ccf85c0d100c9249b69e36",
+    "electrochem/frontend_client.py": "8ec57af465e84c01de403ed7f83470ff3e6bb32679d0bec96eaf43736e6b13d6",
+    "electrochem/general_cv.py": "acdc15454fe7390338b4a4345597581323c62b8e34f2d6fd8a64d4353c241ce5",
+    "electrochem/guided_input.py": "6e3c03492c96fed4d45e456f86d53f503bc0a8600cc8d1d260d086d232a674ee",
+    "electrochem/inference.py": "0d780b8ea98fafdb500f6ef0a2cebf66836c632746813faad48684d828a0a0fa",
+    "electrochem/interpretation_extended.py": "17e459131b842c7734a08cdec8d73ced66668e029df392181f528a2096a3ddca",
+    "electrochem/interpretation_reasoning.py": "da41a963408b8fa5b08dc051ebbdcfc783e5760a2501a48033c614c54e060e45",
+    "electrochem/model.py": "0845343a294e8ec7c9dbb605018b7e9423b2e1321e02810ddb04593daf7b8d38",
+    "electrochem/multiphase.py": "713ce0342b5c0bf16585006aba0661262ece50a34f67f5ac50110afac84cd37c",
+    "electrochem/nonlinear_uncertainty.py": "e04474b35c1eeaa51f571e6ead70461f8776ab9f6fc47910c57722cbd05be627",
+    "electrochem/numerical.py": "b8fa37df8cb52d4b73e87a50543c619ff2d9463ea396e295bfb2859bedae4840",
+    "electrochem/optimisation.py": "763a0baf7afba57cedf39ae7c926afc5081f24c94e9d4d0eb585cc93aecdbd5c",
+    "electrochem/peaks.py": "9658c28143f444e6d09938a007a68c8c8d5cab1183f58f8756f5c3de5ef519b2",
+    "electrochem/property_editor.py": "9bc151b55e2b9029a3b12c5b26faac1ff058ea12353d231e42cae6ce8e004d4c",
+    "electrochem/property_editor_ui.py": "c4578fb6d15dae5b785f0f09665b94a8de2cca02fefbf722ca341a43b535f063",
+    "electrochem/registry.py": "5eb3af2bb3478450dd821346f19cfe6a12ed872d10dfc2dc24cf017f592b18e1",
+    "electrochem/report.py": "25f605bbf375c911c03bd40edeecdd9d51ee886efbec7db52949472989a9de8c",
+    "electrochem/scientific_diagnostics.py": "cce16e2a3db12832e93894fa71ac4549cf160b9b02ee7a16edfe6f64b1f99cc7",
+    "electrochem/scientific_interpretation.py": "cd5112652502ec90717fd4f0073fb655e9e2dabf2247f783719530e8f1a81daa",
+    "electrochem/sensitivity.py": "7b0fe3db2176453c470bb12b264dbc255611d74012a37434e5c0a75bc9a3a433",
+    "electrochem/sensitivity_uncertainty.py": "7877ff7520637e86a78ab40655eeec5cc037eba93219972e2b9f00b6b467a4d7",
+    "electrochem/uncertainty_campaigns.py": "fc9f2f41020ec79fb1e9c9ef38cd4aaef07df98b7d271ce98621ab4111f293e6",
+    "electrochem/uncertainty_closure.py": "751f51889ec8d57b94491c385b85328bfd4af8293aabb707f3e3f97a9204d7bf",
+    "electrochem/uncertainty_qualification.py": "14802f65a9e9a6a03bf26744d6e8917ee1b27b99fa336c6825f586de26c62688",
+    "electrochem/uncertainty_resume.py": "befd7ac42f6263e4a3b55389fe04cc5996d5791ab54bae17f57d1a03044d8814",
+    "electrochem/verification.py": "cafb19e05d510592bca4ac238b8e1a2dd380249ba17d2830aa3b38ca83ac84b1",
+    "electrochem/workbench_monitor.py": "6d7e86a8f102c5b2440d330b07ae3b0e2e1cbff1bb5a076471da36f1bf415c1d",
+    "electrochem/workbench_monitor_ui.py": "a4e4f4ac63570dcb581dcd0dad27f19c45f70f8cb3677701c5f60d877e196410"
+  }
+}

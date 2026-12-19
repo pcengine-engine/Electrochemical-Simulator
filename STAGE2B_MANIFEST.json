@@ -1,0 +1,23 @@
+{
+  "parent_archive_sha256": "47eaee716d92588b5e23699e380b6e36303ee4a7dd14e725e8e714cc87756e81",
+  "changed_files": {
+    "electrochem/domain/coverage.py": "27d367723743c37a60cab9686ad53f6a5e24cc61ebc221ea1bb92ca7af5ba84a",
+    "electrochem/domain/schemas.py": "d4751f3af4a25b255205d8763c03b608a25aee79ec91733157e0a17e1b1fc415",
+    "electrochem/domain/adapters.py": "d0da8dfaf0c4d1557ff673e5ea947f5212bcb41eb5c05d8bfe4a367f76170b1e",
+    "tests/test_stage2b.py": "4a3d4648061a95b9022a84f476979bdba34caf7a1d1ff5d144b8114e47277dea"
+  },
+  "unchanged_python_files": 74,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "pyyaml": "6.0.3",
+    "pytest": "9.0.2"
+  },
+  "test_log_sha256": "2af0e7e25b596462b1c17096fb33ba9cc6e701af1da5d2c1d565f53809ff9960",
+  "junit_sha256": "41a918d18100788361961e45a7cf7a3af5aee66828f0821fc624d7603b0442a4",
+  "coverage_sha256": "7c666d689c49a5407717160784ce37ba88e53b2f2c0e7d5175b1eb81dd1fd106",
+  "status": "increment; remaining gaps documented"
+}

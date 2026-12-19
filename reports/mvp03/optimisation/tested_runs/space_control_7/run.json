@@ -1,0 +1,146 @@
+{
+  "label": "space_control_7",
+  "configuration": {
+    "cell": {
+      "diffusion_domain_um": 600.0,
+      "electrode_spacing_mm": 3,
+      "electrolyte_volume_mL": 20,
+      "resistance_mode": "manual",
+      "uncompensated_resistance_ohm": 0.0
+    },
+    "cv": {
+      "cycles": 1,
+      "end_V": 0.25,
+      "reference_electrode": "configured theoretical reference (no conversion)",
+      "scan_rate_V_s": 0.1,
+      "start_V": 0.25,
+      "vertex_V": -0.25
+    },
+    "electrode": {
+      "double_layer_capacitance_F_m2": 0.0,
+      "electron_transfer_k0_m_s": 0.01,
+      "geometry": "planar_disk",
+      "kinetic_active_fraction": 1.0,
+      "material": "glassy_carbon",
+      "radius_mm": 1.5,
+      "transfer_coefficient": 0.5
+    },
+    "electrolyte": {
+      "background": {
+        "cathodic_onset_V": -1.8,
+        "cathodic_scale_A_m2": 0.0,
+        "cathodic_slope_V": 0.1
+      },
+      "chemical_loss_rate_s": 0.0,
+      "conductivity_S_m": 1.0,
+      "redox_accessible_fraction": 1.0,
+      "redox_concentration_M": 0.001,
+      "temperature_K": 298.15,
+      "type": "conventional"
+    },
+    "name": "MVP 0.3 Alpha independent planar reference (illustrative physical inputs)",
+    "numerics": {
+      "electrode_boundary": "linear_face",
+      "grid_points": 960,
+      "potential_root_tolerance_V": 1e-13,
+      "time_step_s": 0.005
+    },
+    "parameter_provenance": {
+      "purpose": "Independent numerical verification of planar reversible limit; not Peng or NMPI fit",
+      "status": "illustrative physical inputs, no experimental calibration"
+    },
+    "redox": {
+      "diffusion_oxidized_m2_s": 1e-09,
+      "diffusion_reduced_m2_s": 1e-09,
+      "electrons": 1,
+      "formal_potential_V": 0.0,
+      "initial_reduced_fraction": 0.0,
+      "initial_state": "oxidized"
+    },
+    "transport": {
+      "electrode_environment": "bulk",
+      "environments": [
+        {
+          "diffusion_oxidized_m2_s": 1e-09,
+          "diffusion_reduced_m2_s": 1e-09,
+          "fraction": 1.0,
+          "name": "bulk",
+          "partition_oxidized": 1.0,
+          "partition_reduced": 1.0
+        }
+      ],
+      "exchange": [],
+      "mode": "phase_resolved",
+      "reference_environment": "bulk"
+    }
+  },
+  "physical_config_sha256": "4e58dc976b372c0d04bda46ac8887a46de15c07f95291aac3df6eb5b27b2801c",
+  "configuration_sha256": "ae5feb7542751128aa4ccaf4c18b231eb7ecd736fb61a14643488de04539fa88",
+  "qois": {
+    "anodic_peak_A": 1.3669556950059091e-05,
+    "cathodic_peak_A": -1.8974885404249827e-05,
+    "anodic_potential_V": 0.029607286655340133,
+    "cathodic_potential_V": -0.028779155312957466,
+    "peak_separation_V": 0.0583864419682976,
+    "faradaic_charge_C": -2.830891684566288e-05
+  },
+  "peaks": {
+    "anodic": {
+      "current_A": 1.3669556950059091e-05,
+      "potential_V": 0.029607286655340133,
+      "time_s": 7.796072866553401,
+      "sample_index": 1559,
+      "resolved": true,
+      "method": "local_quadratic_time",
+      "status": "RESOLVED",
+      "sampling_resolution_V": 0.0005000000000000004,
+      "potential_interval_V": [
+        0.029000000000000026,
+        0.030000000000000027
+      ]
+    },
+    "cathodic": {
+      "current_A": -1.8974885404249827e-05,
+      "potential_V": -0.028779155312957466,
+      "time_s": 2.7877915531295745,
+      "sample_index": 558,
+      "resolved": true,
+      "method": "local_quadratic_time",
+      "status": "RESOLVED",
+      "sampling_resolution_V": 0.0005000000000000004,
+      "potential_interval_V": [
+        -0.029500000000000026,
+        -0.028500000000000025
+      ]
+    },
+    "peak_separation_V": 0.0583864419682976,
+    "first_cycle_end_index": 2000,
+    "current_series": "current_A",
+    "potential_coordinate": "potential_V",
+    "status": "RESOLVED",
+    "note": "Quadratic interpolation and sample brackets are numerical diagnostics, not statistical confidence intervals."
+  },
+  "residuals": {
+    "bv_residual_scaled": 3.140888872518696e-16,
+    "linear_residual_scaled": 9.325873406842497e-15,
+    "face_residual_scaled": 3.3306690738754696e-16,
+    "mass_balance_scaled": 3.1305367068603523e-12,
+    "redox_charge_residual_scaled": 1.486424701087749e-13,
+    "iR_residual_V": 0.0
+  },
+  "runtime_s": 0.09922837500926107,
+  "result_storage_bytes": 1359720,
+  "process_peak_rss_bytes": 126582784,
+  "memory_note": "RSS is cumulative process high-water mark, not isolated per-candidate allocation",
+  "deterministic_work_units": 1920000,
+  "unknowns_per_species": 960,
+  "time_steps": 2000,
+  "actual_dt_range_s": [
+    0.004999999999999005,
+    0.005000000000002558
+  ],
+  "dx_m": 6.249999999999999e-07,
+  "roundoff_corrections": 0,
+  "roundoff_inventory_added_mol": 0.0,
+  "reused_execution_label": "space_control_1"
+}

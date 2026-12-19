@@ -9,8 +9,6 @@ from .uncertainty_execution import attach as attach_uncertainty
 def factory():
     app = create_app(os.environ['PHYSIMESH_JOB_DB'], os.environ['PHYSIMESH_API_TOKEN'])
     attach_uncertainty(app)
-    from .formulation_review import attach as attach_formulation_review
-    attach_formulation_review(app)
     from ..beta.report import attach as attach_report
     attach_report(app)
     from ..beta.comparison import attach as attach_comparison
@@ -19,6 +17,8 @@ def factory():
     from ..generalized.report import attach as attach_generalized_report
     attach_generalized(app)
     attach_generalized_report(app)
+    from .research_integration import attach as attach_research
+    attach_research(app)
 
     @app.get("/v1/beta/contract")
     def contract():

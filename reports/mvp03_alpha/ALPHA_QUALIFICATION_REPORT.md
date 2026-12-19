@@ -1,0 +1,15 @@
+# PHYSIMESH MVP 0.3 Alpha qualification
+
+PhysiCore Engine. Baseline 6f7fbc0b682f20e86f5995580fca669d97f006b7; development branch codex/mvp03-alpha-qualification. No merge or deployment.
+
+Current reference workflow: VERIFIED. Independent saved-array/export audit: PASSED. Final automated suite: 91 passed, 0 failed, 1 skipped (executed JUnit). Literature executions saved: 18/18; numerical statuses {'VERIFIED': 18}. All requested literature numerical assessments passed: True. Two ME3 original spatial assessments remain INCONCLUSIVE in their original reports; the final status uses explicitly linked refined-spatial addenda with coarse-side GCI at the original 960-cell reference. This statement is calculated from executed per-job reports.
+
+Experimental qualification: NOT ESTABLISHED. The literature replay uses source-CV-derived D/k0 and explicitly assumed E0, residual resistance and other missing inputs. No experimental target fitting was performed here. Comparison errors are reported rather than tuned away. Numerical verification does not prove that a model describes the experimental microemulsion.
+
+Implemented: current-source acceptance evidence; independent space/time/domain/root verification; guarded Richardson/GCI; mass/charge/face/solver diagnostics; deterministic tested-mesh optimisation; direct UI qualification workflow; fresh forward execution after valid input edits; exact-configuration provenance/exports; selected-cycle peaks and charge; source-traceable ME2/ME2h/ME3 configurations, source digitization, overlays and numerical/experimental error tables. Previously working physics and legacy exploratory modes remain available. No placeholder CV curves enter exported predictions.
+
+See COMPONENT_STATUS.md, PHYSICS_AUDIT.md, NUMERICAL_VERIFICATION.md, THREE_SCENARIO_VALIDATION.md, TEST_RESULTS.md and KNOWN_LIMITATIONS.md. Machine evidence: numerical_summary.csv, literature_peak_errors.csv, literature_runs and reference_qualification. All statuses above are scoped to executed evidence; unavailable inputs and unsupported physics are not passed by omission.
+
+Reproduce the complete audit: install requirements; run `.venv/bin/python -m pytest tests/test_mvp03_acceptance.py -q --junitxml=reports/mvp03/acceptance_junit.xml`; `.venv/bin/python scripts/certify_mvp03_acceptance.py`; `.venv/bin/python scripts/qualify_borah_benchmarks.py --resume`, followed by `.venv/bin/python scripts/refine_borah_spatial.py --resume`; `.venv/bin/python -m pytest -q --junitxml=reports/mvp03_alpha/final_junit.xml`; `.venv/bin/python scripts/report_alpha_qualification.py`.
+
+Continuation if any study is incomplete: run `.venv/bin/python scripts/qualify_borah_benchmarks.py --resume`. Exact config/policy/source/script matches are explicitly reused; other jobs execute again. Do not alter physical parameters to obtain agreement, do not relax acceptance criteria, and retain unsuccessful evidence. Resolve missing experimental inputs before an experimental-validation release claim.

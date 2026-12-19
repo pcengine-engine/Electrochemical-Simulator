@@ -1,0 +1,50 @@
+{
+  "data_origin": "synthetic",
+  "status": "WITHIN_LIMITS",
+  "training_scan_rates_V_s": [
+    0.05,
+    0.15
+  ],
+  "holdout_scan_rate_V_s": 0.1,
+  "acceptance_limits": {
+    "waveform_rmse_A": 2e-08,
+    "peak_current_error_A": 5e-08,
+    "peak_potential_error_V": 0.012
+  },
+  "fitted": {
+    "k0_m_s": 1.9998575341226074e-05,
+    "loss_rate_s": 0.07998798352545489
+  },
+  "holdout": [
+    {
+      "label": "100 mV/s \u00b7 A",
+      "waveform_rmse_A": 2.1196092225610373e-09,
+      "waveform_mae_A": 1.7228064143620053e-09,
+      "peaks": {
+        "cathodic": {
+          "peak_current_error_A": 1.919419703073097e-09,
+          "peak_potential_error_V": 7.4067489037182854e-06
+        },
+        "anodic": {
+          "peak_current_error_A": 1.4051510114597703e-09,
+          "peak_potential_error_V": 0.00033827500418545653
+        }
+      }
+    },
+    {
+      "label": "100 mV/s \u00b7 B",
+      "waveform_rmse_A": 1.966101850319252e-09,
+      "waveform_mae_A": 1.5837633828716815e-09,
+      "peaks": {
+        "cathodic": {
+          "peak_current_error_A": 3.2217237936422918e-09,
+          "peak_potential_error_V": 0.00014349391448850723
+        },
+        "anodic": {
+          "peak_current_error_A": 2.097790437186926e-09,
+          "peak_potential_error_V": 0.000192809802433469
+        }
+      }
+    }
+  ]
+}

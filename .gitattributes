@@ -1,0 +1,4 @@
+# Python CSV exports use RFC-style CRLF record endings.
+*.csv whitespace=cr-at-eol
+# Matplotlib emits harmless trailing spaces in SVG path data.
+*.svg -whitespace

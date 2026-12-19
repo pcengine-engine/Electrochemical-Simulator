@@ -1,0 +1,101 @@
+{
+  "monte_carlo": {
+    "design": "85b593415bce1d0a3c267a5c50fbb59e428e3d61795425cc49b6684033e70f80",
+    "completed": 128,
+    "target": 128,
+    "new_runs": 1,
+    "experimental_validity": "NOT_VALIDATED",
+    "predictive_authorized": false,
+    "status": "COMPLETE",
+    "screen": {
+      "mean_difference": [
+        0.0008042971647375131,
+        0.0015192599562654423,
+        0.0006382022727746572
+      ],
+      "std_relative_difference": [
+        0.014441644304492584,
+        0.007318259424862495,
+        0.06254576773425499
+      ],
+      "quantile_difference": [
+        0.001379173183217074,
+        0.0017895467291864167,
+        0.0017296570641855327
+      ],
+      "prefix_screen_pass": true,
+      "experimental_validity": "NOT_VALIDATED",
+      "predictive_authorized": false,
+      "limitations": "Prefix stability screen only; not proof of sampling convergence or tail accuracy."
+    }
+  },
+  "relative_std_percent": [
+    4.041330851970182,
+    3.9816699691423563,
+    0.7395604348080504
+  ],
+  "extended": [
+    {
+      "kind": "convergence",
+      "completed": 7,
+      "target": 7,
+      "new_runs": 0,
+      "experimental_validity": "NOT_VALIDATED",
+      "predictive_authorized": false,
+      "differences": {
+        "space": [
+          [
+            0.000852347098835445,
+            0.001624983091518271,
+            0.0035934730054427337
+          ],
+          [
+            0.0002023230832969029,
+            0.0003861822594083716,
+            0.000884953828790037
+          ]
+        ],
+        "time": [
+          [
+            2.4716251468928497e-05,
+            4.996601462208059e-05,
+            0.00010614772810405499
+          ],
+          [
+            1.2386288975255232e-05,
+            2.500464168438016e-05,
+            5.3022479906531386e-05
+          ]
+        ],
+        "domain": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "correlated",
+      "completed": 4,
+      "target": 128,
+      "new_runs": 4,
+      "experimental_validity": "NOT_VALIDATED",
+      "predictive_authorized": false
+    },
+    {
+      "kind": "sobol",
+      "completed": 4,
+      "target": 1024,
+      "new_runs": 4,
+      "experimental_validity": "NOT_VALIDATED",
+      "predictive_authorized": false
+    }
+  ]
+}

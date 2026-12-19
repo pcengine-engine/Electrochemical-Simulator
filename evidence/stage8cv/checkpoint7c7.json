@@ -1,0 +1,24 @@
+{
+  "stage": "7C7",
+  "status": "BOUNDED_EXPLICIT_INPUT_AUTHORIZATION_PASSED_STAGE_OPEN",
+  "parent_sha256": "03e8d399b2e0760e53539919d0c36661ed0e6338b239682ca5ed7092ba7768cb",
+  "parent_entries": 604,
+  "passed": 153,
+  "new_tests": 16,
+  "failed": 0,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "new_files": {
+    "source/PHYSIMESH_MVP03_SOURCE/STAGE7C7_PLAN.md": "44b68fd9aa657e0cee41d640f4ee5622836a2d232e30c45cedb16a6d97912bfa",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/authorization.py": "1c7edda83ae39d208fa91b97e0af66aa38bd58a79235064d7c5172a6faf89cda",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7c7.py": "a9480f8fa9c52a4cf69a5276b5037ee850f9755b17d8654263573fbebe2ff922",
+    "stage7c7.log": "cb082307cdff01e4d9812840b44513da4981633e0252b4f1ea0ad98aee2778f7",
+    "stage7c7.xml": "5f1aed1b1129d7e96cdd6dc647e763be90cb2ec90c2b16f8852e1fb56ff15d5e"
+  },
+  "limitations": [
+    "all estimated/calculated inputs blocked pending qualification",
+    "caller declarations not authenticated",
+    "no solver enforcement",
+    "full regression not run"
+  ]
+}

@@ -1,0 +1,1 @@
+["tests/test_mvp03_integration.py::test_alpha_ui_preserves_unverified_forward_label", "tests/test_mvp03_integration.py::test_cli_forward_and_visible_invalid_config", "tests/test_mvp03_integration.py::test_verified_reference_and_actual_optimiser"]

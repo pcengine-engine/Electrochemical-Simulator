@@ -1,0 +1,1 @@
+["tests/test_stage2c.py::test_identity_migration", "tests/test_stage2c.py::test_inventory[path0]", "tests/test_stage2c.py::test_inventory[path1]", "tests/test_stage2c.py::test_inventory[path2]", "tests/test_stage2c.py::test_inventory[path3]", "tests/test_stage2c.py::test_inventory[path4]", "tests/test_stage2c.py::test_unused_and_clamp"]

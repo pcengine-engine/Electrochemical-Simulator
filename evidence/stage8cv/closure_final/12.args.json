@@ -1,0 +1,1 @@
+["python", "-m", "pytest", "-q", "--junitxml=/mnt/data/7cvfinal/closure_final/12.xml", "tests/test_stage5cv.py::test_counts[1]", "tests/test_stage5cv.py::test_counts[2]", "tests/test_stage5cv.py::test_counts[3]", "tests/test_stage5cv.py::test_counts[8]", "tests/test_stage5cv.py::test_domain[False]", "tests/test_stage5cv.py::test_domain[True]"]

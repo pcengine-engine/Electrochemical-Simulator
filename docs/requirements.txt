@@ -1,0 +1,2 @@
+# Optional PDF regeneration; the app does not need ReportLab.
+reportlab>=4,<5

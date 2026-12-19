@@ -1,0 +1,14 @@
+{
+  "parent_sha256": "b2d1e999b1048248c09dbf40b17e02bad394df395177dab24a9bc72a0298deb9",
+  "parent_files_preserved": 307,
+  "changed": [],
+  "new_files": {
+    "electrochem/general_cv.py": "23f81f2f220f649bed1d937edbb4f39b044187945d963bb8ad65a2ad7aac31b7",
+    "tests/test_stage5a.py": "a4ebfda352e036bffbf5abe25bc853fe1b163efe8d9cbfae851e709109471566",
+    "STAGE5A_README.md": "096f9a1d80abe48790b014013e5e1ba8facea48b63e2969ab3b2903950c19270"
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "tests": "24 passed, 10 deselected in 9.24s",
+  "model_version": "cv.single_pair.1",
+  "experimental_validation": false
+}

@@ -1,0 +1,21 @@
+{
+  "parent_sha256": "24ab177ec3fdfcbd25568775ecc438063055bdd7cf226107adfc6794c4e030ad",
+  "preserved_files": 311,
+  "changed": [],
+  "new_files": {
+    "electrochem/activity_cv.py": "001c2ab5dc0cba3eb5d57131b45bf953ee513fcb8a5fbdddbdbab3c2f4b8056c",
+    "tests/test_stage5b.py": "0182d979a91ec07176d092aa061d050a3fa37dc552346058317f351ee675a395",
+    "STAGE5B_README.md": "16d46a9b13ca4fdd38bcf062a84cae6b9edb934730c866b788cf632eb7a46456"
+  },
+  "tests": {
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q tests/test_stage5b.py tests/test_stage5a.py tests/test_stage2_schemas.py -k 'stage5b or stage5a or legacy_roundtrip_and_parity'",
+    "passed": 44,
+    "deselected": 10,
+    "log_sha256": "7f48d0fbab1812046fa6bd6961004c92bafdf581009a91037ed5b6a8280dafdc"
+  },
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pytest": "9.0.2",
+  "validation": "NOT_VALIDATED"
+}

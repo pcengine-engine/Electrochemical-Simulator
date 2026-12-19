@@ -1,0 +1,10 @@
+task,estimated_hour_window,work,acceptance_tests,deliverable
+01,0-3,"Inventory repository; baseline tests, commit and outputs","A01,A19",baseline report
+02,3-7,Equation registry; config redox initial state,"A02,A18",registry and tests
+03,7-12,Correct electrode face and nonlinear iR; conservation,A03-A09,corrected solver
+04,12-18,Analytical diffusion and reversible CV benchmarks,"A04,A10,A11",benchmark results
+05,18-25,Independent grid/time/domain studies and GCI,"A12-A14,A16",verification reports
+06,25-32,Deterministic optimiser; uniform reference; optional graded,"A15,A17",optimisation report
+07,32-39,CLI/API integration; reports and plots,A18-A20,reproducible outputs
+08,39-45,Stretch: sensitivity and candidate scan-rate comparison,prototype only,labeled demo
+09,45-48,"Full regression, numerical report, known limitations",all mandatory,handoff summary

@@ -1,0 +1,124 @@
+version: 0.3.0-alpha
+sign_convention: r>0 reduction; J_O(0)=-r, J_R(0)=r; cathodic current negative
+status: Registry is a specification, not itself evidence of passed acceptance
+equations:
+- id: FV01
+  equation: dy_s/dt=D_s*d2y_s/dx2+G_s*y_s-delta_sR*k_loss*y_R
+  implementation: electrochem/multiphase.py:73
+  source_sha256: d20d179f1ba57c23f26ac78556d7ad538b34019d10cf3a13569220dc3fb5c569
+  units: 'y: mol/m3 mixture; D: m2/s; G,k: 1/s'
+  assumptions: constant epsilon and effective D; finite planar layer
+  residual: linear_residual_scaled
+  acceptance_ids:
+  - A03
+  - A04
+  - A09
+- id: FACE01
+  equation: yO_face=AO-(hO+dx/(2DO))*r; yR_face=BR+(hR+dx/(2DR))*r
+  implementation: electrochem/numerical.py:9
+  source_sha256: 3fecd7d389921162e9e9fc21aac35a11be5052aaf5d4684785c7454948e77bd7
+  units: 'face amount: mol/m3 mixture; h: s/m; r: mol/m2/s'
+  assumptions: linear half-cell Fick reconstruction
+  residual: face_residual_scaled
+  acceptance_ids:
+  - A05
+- id: BV01
+  equation: r=(ka*AO-kb*BR)/(1+ka*hO+kb*hR); ka=k0*exp(-alpha*nF*eta/RT)/epsilon
+  implementation: electrochem/numerical.py:9
+  source_sha256: 3fecd7d389921162e9e9fc21aac35a11be5052aaf5d4684785c7454948e77bd7
+  units: 'k0: m/s; eta: V; concentrations: mol/m3 phase'
+  assumptions: one effective electron-transfer step; exponential normalization without
+    clipping
+  residual: bv_residual_scaled
+  acceptance_ids:
+  - A05
+  - A06
+  - A07
+  - A10
+  - A11
+- id: IR01
+  equation: Eint=Eapp-Ru*(IF+Ibg+IC); IF=-nFAr
+  implementation: electrochem/multiphase.py:82
+  source_sha256: d20d179f1ba57c23f26ac78556d7ad538b34019d10cf3a13569220dc3fb5c569
+  units: V, ohm, A; cathodic IF negative
+  assumptions: lumped solution resistance, one contacting environment
+  residual: iR_residual_V
+  acceptance_ids:
+  - A08
+- id: CAP01
+  equation: IC=A*Cdl*(Eint_new-Eint_old)/dt
+  implementation: electrochem/multiphase.py:82
+  source_sha256: d20d179f1ba57c23f26ac78556d7ad538b34019d10cf3a13569220dc3fb5c569
+  units: 'Cdl: F/m2; I: A'
+  assumptions: constant optional lumped capacitance
+  residual: capacitive_charge_C
+  acceptance_ids:
+  - A08
+  - A09
+- id: EX01
+  equation: w_s=epsilon*K_s; k_ab=lambda*w_b/(w_a+w_b); G_s*w_s=0
+  implementation: electrochem/multiphase.py:63
+  source_sha256: d20d179f1ba57c23f26ac78556d7ad538b34019d10cf3a13569220dc3fb5c569
+  units: 'lambda,G: 1/s; K,epsilon dimensionless'
+  assumptions: fixed environment fractions/partition, local detailed balance
+  residual: mass_balance_scaled
+  acceptance_ids:
+  - A09
+- id: INIT01
+  equation: yO=(1-fR)*C*epsilon*KO/sum(epsilon*KO); yR=fR*C*epsilon*KR/sum(epsilon*KR)
+  implementation: electrochem/model.py:29
+  source_sha256: caa5ff9e39c414f62ce25ab91277d5fc5cf102168af5606c45d2f67d8c914b34
+  units: 'C,y: mol/m3; fraction dimensionless'
+  assumptions: named oxidized/reduced/mixed or compatible legacy fraction
+  residual: initial total/reduced inventory
+  acceptance_ids:
+  - A02
+- id: MASS01
+  equation: N_O+N_R+N_product=N_initial; deltaN_R+N_product=sum(r*A*dt)
+  implementation: electrochem/multiphase.py:82
+  source_sha256: d20d179f1ba57c23f26ac78556d7ad538b34019d10cf3a13569220dc3fb5c569
+  units: 'inventory: mol; current charge: C'
+  assumptions: no flux at outer boundary; separate whole-cell inventory
+  residual: mass_balance_scaled,redox_charge_residual_scaled
+  acceptance_ids:
+  - A09
+- id: NE01
+  equation: kappa_eff=F^2/(RT)*sum(z_i^2*D_i*c_i)*H*epsilon/tau
+  implementation: electrochem/constitutive.py:12
+  source_sha256: 5df34651f9529a83668797e0da630f6f53e288109efb1fc3ff35d440a07ca03e
+  units: S/m; ci mol/m3; Di m2/s
+  assumptions: independent-ion estimate or supplied measured conductivity
+  residual: effective conductivity and Ru input
+  acceptance_ids:
+  - A08
+  - A18
+- id: PART01
+  equation: K=(gamma_ref/gamma_target)*exp(-(DG0+zF*dPhi)/(RT))
+  implementation: electrochem/constitutive.py:44
+  source_sha256: 5df34651f9529a83668797e0da630f6f53e288109efb1fc3ff35d440a07ca03e
+  units: DG0 J/mol; dPhi V
+  assumptions: compatible standard states; fixed phase potentials, not Poisson solution
+  residual: equilibrium electrochemical potential difference
+  acceptance_ids:
+  - A09
+- id: PEAK01
+  equation: interior local quadratic in time; flat extrema retain intervals
+  implementation: electrochem/peaks.py:26
+  source_sha256: eb4c3e179ec03e1fa99f0cb0736ad5379ffe57edcd85ea86fc144c9f96a63072
+  units: potential V; current A; time s
+  assumptions: no baseline subtraction or statistical uncertainty
+  residual: sampling_resolution_V,peak status
+  acceptance_ids:
+  - A16
+- id: GCI01
+  equation: p=log(abs(d32/d21))/log(r); Qext=Qfine+(Qfine-Qmed)/(r^p-1); GCI=1.25*abs(Qfine-Qmed)/(abs(Qfine)*(r^p-1))
+  implementation: electrochem/convergence.py:11
+  source_sha256: 0f048c5b7212f05f0bb92db0c744ca40e61e78ab8b4957d30f5060c9fa56eeaf
+  units: QOI-dependent units; relative GCI dimensionless
+  assumptions: monotonic asymptotic regime; four levels by default, stable consecutive
+    orders
+  residual: observed orders; INCONCLUSIVE on invalid assumptions
+  acceptance_ids:
+  - A12
+  - A13
+  - A20

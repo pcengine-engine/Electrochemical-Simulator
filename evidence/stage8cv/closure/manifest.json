@@ -1,0 +1,2391 @@
+{
+  "stage": "7C-V closure attempt",
+  "status": "OPEN",
+  "parent_sha256": "d4c72e432b85039ad6290646a9e894dfd57e5b75be1d55d35f8853c0aade8297",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "collected": 796,
+  "counts": {
+    "passed": 390,
+    "failure": 3
+  },
+  "unaccounted": [
+    "tests/test_alpha_qualification.py::test_coarse_side_GCI_qualifies_the_reference_grid_not_the_finer_grid",
+    "tests/test_alpha_qualification.py::test_literature_units_and_mass_basis_are_frozen",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path0]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path1]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path2]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[-inf-path3]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path0]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path1]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path2]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[inf-path3]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path0]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path1]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path2]",
+    "tests/test_alpha_qualification.py::test_nonfinite_rejected[nan-path3]",
+    "tests/test_alpha_qualification.py::test_sixteen_input_paths",
+    "tests/test_alpha_qualification.py::test_third_cycle_peaks_and_charge_use_selected_cycle",
+    "tests/test_alpha_qualification.py::test_ui_executes_numerical_qualification_and_selected_export",
+    "tests/test_alpha_qualification.py::test_ui_input_change_reexecutes_and_exports_actual_arrays",
+    "tests/test_complete_verification_corrections.py::test_bad_control_residual_blocks_selection[domain_control]",
+    "tests/test_complete_verification_corrections.py::test_bad_control_residual_blocks_selection[space_control]",
+    "tests/test_complete_verification_corrections.py::test_bad_control_residual_blocks_selection[time_control]",
+    "tests/test_complete_verification_corrections.py::test_export_method_follows_actual_route[legacy-cell_center-legacy_cell_center_BE_split_exact_exchange_exponential_EC]",
+    "tests/test_complete_verification_corrections.py::test_export_method_follows_actual_route[phase_resolved-cell_center-phase_cell_center_Schur_backward_Euler]",
+    "tests/test_complete_verification_corrections.py::test_export_method_follows_actual_route[phase_resolved-linear_face-stable_face_Schur_v03]",
+    "tests/test_complete_verification_corrections.py::test_generic_first_cycle_is_not_selected_cycle",
+    "tests/test_complete_verification_corrections.py::test_removed_diagnostics_switch_is_explicit",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-bv_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-face_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-iR_residual_V]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-linear_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-mass_balance_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[-1.0-redox_charge_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-bv_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-face_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-iR_residual_V]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-linear_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-mass_balance_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[1.0-redox_charge_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-bv_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-face_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-iR_residual_V]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-linear_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-mass_balance_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[None-redox_charge_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-bv_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-face_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-iR_residual_V]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-linear_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-mass_balance_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[inf-redox_charge_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-bv_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-face_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-iR_residual_V]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-linear_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-mass_balance_scaled]",
+    "tests/test_complete_verification_corrections.py::test_residual_gate_rejects_missing_nonfinite_negative_or_excess[nan-redox_charge_residual_scaled]",
+    "tests/test_complete_verification_corrections.py::test_verified_export_labels_qualification_metrics",
+    "tests/test_coupled_transport.py::test_capacitive_blank_ramp_and_volume_scope",
+    "tests/test_coupled_transport.py::test_coupled_mass_charge_nonnegative[0.0]",
+    "tests/test_coupled_transport.py::test_coupled_mass_charge_nonnegative[0.3]",
+    "tests/test_coupled_transport.py::test_coupled_refinement",
+    "tests/test_coupled_transport.py::test_detailed_balance[oxidized-2]",
+    "tests/test_coupled_transport.py::test_detailed_balance[reduced-3]",
+    "tests/test_coupled_transport.py::test_export_phase_units_and_implicit_ec",
+    "tests/test_coupled_transport.py::test_one_environment_reduces_to_legacy",
+    "tests/test_coupled_transport.py::test_partition_equilibrium_no_electrode_perturbation",
+    "tests/test_coupled_transport.py::test_partition_transfer_and_finite_validation",
+    "tests/test_coupled_transport.py::test_separate_partition_and_transport_influence",
+    "tests/test_equation_audit.py::test_fast_exchange_diffusion_limit",
+    "tests/test_equation_audit.py::test_ferrocene_initialization_and_face_boundary",
+    "tests/test_equation_audit.py::test_first_cycle_and_endpoint_detection",
+    "tests/test_equation_audit.py::test_initial_state_legacy_and_invalid_face",
+    "tests/test_equation_audit.py::test_mass_based_ferrocene_ui_connection",
+    "tests/test_equation_audit.py::test_mass_basis_is_not_volume_basis",
+    "tests/test_equation_audit.py::test_transfer_electrochemical_potential_balance",
+    "tests/test_inference.py::test_blank_and_waveform_validation",
+    "tests/test_inference.py::test_conductivity_calibration",
+    "tests/test_inference.py::test_csv_import_and_invalid",
+    "tests/test_inference.py::test_joint_recovery_across_rates",
+    "tests/test_model.py::test_conductivity",
+    "tests/test_model.py::test_conservation_no_loss",
+    "tests/test_model.py::test_fraction_validation",
+    "tests/test_model.py::test_loading_and_nominal_concentration",
+    "tests/test_model.py::test_loss_reduces_inventory",
+    "tests/test_model.py::test_waveform",
+    "tests/test_mvp02_package.py::test_conductivity_coupling",
+    "tests/test_mvp02_package.py::test_conductivity_units_and_geometry",
+    "tests/test_mvp02_package.py::test_invalid_morphology",
+    "tests/test_mvp02_package.py::test_partition_mass_balance",
+    "tests/test_mvp02_package.py::test_transfer_standard_states",
+    "tests/test_mvp03_acceptance.py::test_A01_baseline",
+    "tests/test_mvp03_acceptance.py::test_A02_initial_states",
+    "tests/test_mvp03_acceptance.py::test_A03_constant_diffusion",
+    "tests/test_mvp03_acceptance.py::test_A04_analytic_refinement",
+    "tests/test_mvp03_acceptance.py::test_A05_face_flux_both_signs",
+    "tests/test_mvp03_acceptance.py::test_A06_BV_equilibrium",
+    "tests/test_mvp03_acceptance.py::test_A07_kinetics_and_extremes",
+    "tests/test_mvp03_acceptance.py::test_A08_coupled_iR_background_capacitance",
+    "tests/test_mvp03_acceptance.py::test_A09_complete_conservation",
+    "tests/test_mvp03_acceptance.py::test_A10_reversible_peak_separation",
+    "tests/test_mvp03_acceptance.py::test_A11_Randles_Sevcik_scaling",
+    "tests/test_mvp03_acceptance.py::test_A12_spatial_and_guarded_GCI",
+    "tests/test_mvp03_acceptance.py::test_A13_independent_time",
+    "tests/test_mvp03_acceptance.py::test_A14_domain_spacing_fixed",
+    "tests/test_mvp03_acceptance.py::test_A15_graded_mesh",
+    "tests/test_mvp03_acceptance.py::test_A16_peak_resolution_and_nonuniform_sampling",
+    "tests/test_mvp03_acceptance.py::test_A17_deterministic_selection_and_refusal",
+    "tests/test_mvp03_acceptance.py::test_A18_immutable_reproducibility",
+    "tests/test_mvp03_acceptance.py::test_A19_regression_evidence",
+    "tests/test_mvp03_acceptance.py::test_A20_errors_and_inconclusive",
+    "tests/test_mvp03_integration.py::test_alpha_ui_preserves_unverified_forward_label",
+    "tests/test_mvp03_integration.py::test_cli_forward_and_visible_invalid_config",
+    "tests/test_mvp03_integration.py::test_verified_reference_and_actual_optimiser",
+    "tests/test_optional_frontend_metadata.py::test_installed_streamlit_metadata",
+    "tests/test_optional_frontend_metadata.py::test_missing_streamlit_metadata",
+    "tests/test_stage2_schemas.py::test_legacy_roundtrip_and_parity[conventional]",
+    "tests/test_stage2_schemas.py::test_legacy_roundtrip_and_parity[mvp03_alpha]",
+    "tests/test_stage2_schemas.py::test_mass_loading_and_conflicts",
+    "tests/test_stage2_schemas.py::test_mesh_dt_adapter",
+    "tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_microemulsion]",
+    "tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_mvp02]",
+    "tests/test_stage2_schemas.py::test_other_yaml_roundtrip[nmpi_mvp02_package]",
+    "tests/test_stage2_schemas.py::test_phase",
+    "tests/test_stage2_schemas.py::test_reaction",
+    "tests/test_stage2_schemas.py::test_strict_version_and_metadata",
+    "tests/test_stage2_schemas.py::test_units",
+    "tests/test_stage2_schemas.py::test_unresolved",
+    "tests/test_stage2b.py::test_bounds",
+    "tests/test_stage2b.py::test_constitutive_modes",
+    "tests/test_stage2b.py::test_coverage[path0]",
+    "tests/test_stage2b.py::test_coverage[path1]",
+    "tests/test_stage2b.py::test_coverage[path2]",
+    "tests/test_stage2b.py::test_coverage[path3]",
+    "tests/test_stage2b.py::test_coverage[path4]",
+    "tests/test_stage2b.py::test_tampering",
+    "tests/test_stage2c.py::test_identity_migration",
+    "tests/test_stage2c.py::test_inventory[path0]",
+    "tests/test_stage2c.py::test_inventory[path1]",
+    "tests/test_stage2c.py::test_inventory[path2]",
+    "tests/test_stage2c.py::test_inventory[path3]",
+    "tests/test_stage2c.py::test_inventory[path4]",
+    "tests/test_stage2c.py::test_unused_and_clamp",
+    "tests/test_stage2c_bounded.py::test_route[False-conductivity-False-cell_center]",
+    "tests/test_stage2c_bounded.py::test_route[False-conductivity-True-cell_center]",
+    "tests/test_stage2c_bounded.py::test_route[False-conductivity-True-linear_face]",
+    "tests/test_stage2c_bounded.py::test_route[False-manual-False-cell_center]",
+    "tests/test_stage2c_bounded.py::test_route[False-manual-True-cell_center]",
+    "tests/test_stage2c_bounded.py::test_route[False-manual-True-linear_face]",
+    "tests/test_stage2c_bounded.py::test_route[True-conductivity-False-cell_center]",
+    "tests/test_stage2c_bounded.py::test_route[True-conductivity-True-cell_center]",
+    "tests/test_stage2c_bounded.py::test_route[True-conductivity-True-linear_face]",
+    "tests/test_stage2c_bounded.py::test_route[True-manual-False-cell_center]",
+    "tests/test_stage2c_bounded.py::test_route[True-manual-True-cell_center]",
+    "tests/test_stage2c_bounded.py::test_route[True-manual-True-linear_face]",
+    "tests/test_stage2c_bounded.py::test_unknown_basis_related_ion",
+    "tests/test_stage3a.py::test_output_tamper",
+    "tests/test_stage3a.py::test_tamper",
+    "tests/test_stage3a.py::test_unresolved[conductivity]",
+    "tests/test_stage3a.py::test_unresolved[diffusivity]",
+    "tests/test_stage3a.py::test_unresolved[exchange]",
+    "tests/test_stage3a.py::test_unresolved[formal_potential]",
+    "tests/test_stage3a.py::test_unresolved[kinetics]",
+    "tests/test_stage3a.py::test_unresolved[partitioning]",
+    "tests/test_stage3a.py::test_unresolved[phase_assessment]",
+    "tests/test_stage3a.py::test_wrong_kind",
+    "tests/test_stage3b.py::test_match[applicability]",
+    "tests/test_stage3b.py::test_match[basis]",
+    "tests/test_stage3b.py::test_match[conflict]",
+    "tests/test_stage3b.py::test_match[dependency]",
+    "tests/test_stage3b.py::test_match[empty]",
+    "tests/test_stage3b.py::test_match[identity]",
+    "tests/test_stage3b.py::test_match[route]",
+    "tests/test_stage3b.py::test_match[units]",
+    "tests/test_stage3b.py::test_match[unknown_related]",
+    "tests/test_stage3b.py::test_match[valid]",
+    "tests/test_stage3b.py::test_no_production_qualification",
+    "tests/test_stage3c.py::test_qualification[applicability-conductivity]",
+    "tests/test_stage3c.py::test_qualification[applicability-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[applicability-exchange]",
+    "tests/test_stage3c.py::test_qualification[applicability-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[applicability-kinetics]",
+    "tests/test_stage3c.py::test_qualification[applicability-partitioning]",
+    "tests/test_stage3c.py::test_qualification[applicability-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[basis-conductivity]",
+    "tests/test_stage3c.py::test_qualification[basis-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[basis-exchange]",
+    "tests/test_stage3c.py::test_qualification[basis-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[basis-kinetics]",
+    "tests/test_stage3c.py::test_qualification[basis-partitioning]",
+    "tests/test_stage3c.py::test_qualification[basis-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[conditions-conductivity]",
+    "tests/test_stage3c.py::test_qualification[conditions-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[conditions-exchange]",
+    "tests/test_stage3c.py::test_qualification[conditions-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[conditions-kinetics]",
+    "tests/test_stage3c.py::test_qualification[conditions-partitioning]",
+    "tests/test_stage3c.py::test_qualification[conditions-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[conflict-conductivity]",
+    "tests/test_stage3c.py::test_qualification[conflict-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[conflict-exchange]",
+    "tests/test_stage3c.py::test_qualification[conflict-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[conflict-kinetics]",
+    "tests/test_stage3c.py::test_qualification[conflict-partitioning]",
+    "tests/test_stage3c.py::test_qualification[conflict-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[dependency-conductivity]",
+    "tests/test_stage3c.py::test_qualification[dependency-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[dependency-exchange]",
+    "tests/test_stage3c.py::test_qualification[dependency-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[dependency-kinetics]",
+    "tests/test_stage3c.py::test_qualification[dependency-partitioning]",
+    "tests/test_stage3c.py::test_qualification[dependency-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[dependency_units-conductivity]",
+    "tests/test_stage3c.py::test_qualification[dependency_units-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[dependency_units-exchange]",
+    "tests/test_stage3c.py::test_qualification[dependency_units-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[dependency_units-kinetics]",
+    "tests/test_stage3c.py::test_qualification[dependency_units-partitioning]",
+    "tests/test_stage3c.py::test_qualification[dependency_units-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[empty-conductivity]",
+    "tests/test_stage3c.py::test_qualification[empty-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[empty-exchange]",
+    "tests/test_stage3c.py::test_qualification[empty-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[empty-kinetics]",
+    "tests/test_stage3c.py::test_qualification[empty-partitioning]",
+    "tests/test_stage3c.py::test_qualification[empty-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[identity-conductivity]",
+    "tests/test_stage3c.py::test_qualification[identity-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[identity-exchange]",
+    "tests/test_stage3c.py::test_qualification[identity-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[identity-kinetics]",
+    "tests/test_stage3c.py::test_qualification[identity-partitioning]",
+    "tests/test_stage3c.py::test_qualification[identity-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[outside-conductivity]",
+    "tests/test_stage3c.py::test_qualification[outside-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[outside-exchange]",
+    "tests/test_stage3c.py::test_qualification[outside-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[outside-kinetics]",
+    "tests/test_stage3c.py::test_qualification[outside-partitioning]",
+    "tests/test_stage3c.py::test_qualification[outside-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[production-conductivity]",
+    "tests/test_stage3c.py::test_qualification[production-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[production-exchange]",
+    "tests/test_stage3c.py::test_qualification[production-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[production-kinetics]",
+    "tests/test_stage3c.py::test_qualification[production-partitioning]",
+    "tests/test_stage3c.py::test_qualification[production-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[unapproved-conductivity]",
+    "tests/test_stage3c.py::test_qualification[unapproved-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[unapproved-exchange]",
+    "tests/test_stage3c.py::test_qualification[unapproved-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[unapproved-kinetics]",
+    "tests/test_stage3c.py::test_qualification[unapproved-partitioning]",
+    "tests/test_stage3c.py::test_qualification[unapproved-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[units-conductivity]",
+    "tests/test_stage3c.py::test_qualification[units-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[units-exchange]",
+    "tests/test_stage3c.py::test_qualification[units-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[units-kinetics]",
+    "tests/test_stage3c.py::test_qualification[units-partitioning]",
+    "tests/test_stage3c.py::test_qualification[units-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[user_confirmed-conductivity]",
+    "tests/test_stage3c.py::test_qualification[user_confirmed-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[user_confirmed-exchange]",
+    "tests/test_stage3c.py::test_qualification[user_confirmed-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[user_confirmed-kinetics]",
+    "tests/test_stage3c.py::test_qualification[user_confirmed-partitioning]",
+    "tests/test_stage3c.py::test_qualification[user_confirmed-phase_assessment]",
+    "tests/test_stage3c.py::test_qualification[valid-conductivity]",
+    "tests/test_stage3c.py::test_qualification[valid-diffusivity]",
+    "tests/test_stage3c.py::test_qualification[valid-exchange]",
+    "tests/test_stage3c.py::test_qualification[valid-formal_potential]",
+    "tests/test_stage3c.py::test_qualification[valid-kinetics]",
+    "tests/test_stage3c.py::test_qualification[valid-partitioning]",
+    "tests/test_stage3c.py::test_qualification[valid-phase_assessment]",
+    "tests/test_stage4a.py::test_conflict",
+    "tests/test_stage4a.py::test_fraction_basis",
+    "tests/test_stage4a.py::test_incomplete_total",
+    "tests/test_stage4a.py::test_legacy[conventional]",
+    "tests/test_stage4a.py::test_legacy[mvp03_alpha]",
+    "tests/test_stage4a.py::test_legacy[nmpi_microemulsion]",
+    "tests/test_stage4a.py::test_legacy[nmpi_mvp02]",
+    "tests/test_stage4a.py::test_legacy[nmpi_mvp02_package]",
+    "tests/test_stage4a.py::test_map",
+    "tests/test_stage4a.py::test_migration_preserves_old_claim_without_promoting",
+    "tests/test_stage4a.py::test_no_authorization",
+    "tests/test_stage4a.py::test_no_value_in_unknown",
+    "tests/test_stage4a.py::test_recipe_cannot_establish_count",
+    "tests/test_stage4a.py::test_revision",
+    "tests/test_stage4a.py::test_roundtrip",
+    "tests/test_stage4a.py::test_states[conflicting]",
+    "tests/test_stage4a.py::test_states[not_measured]",
+    "tests/test_stage4a.py::test_states[out_of_scope]",
+    "tests/test_stage4a.py::test_states[unknown]",
+    "tests/test_stage4a.py::test_unsupported[AI inference]",
+    "tests/test_stage4a.py::test_unsupported[recipe percentages]",
+    "tests/test_stage4a.py::test_unsupported[visual guess]",
+    "tests/test_stage4b.py::test_batch_conflict",
+    "tests/test_stage4b.py::test_conditions_observation",
+    "tests/test_stage4b.py::test_conflict",
+    "tests/test_stage4b.py::test_environments_not_phases",
+    "tests/test_stage4b.py::test_fraction_basis",
+    "tests/test_stage4b.py::test_fraction_method",
+    "tests/test_stage4b.py::test_invalid[[]]",
+    "tests/test_stage4b.py::test_invalid[{\"record_id\":\"a\",\"record_id\":\"b\"}]",
+    "tests/test_stage4b.py::test_invalid[{]",
+    "tests/test_stage4b.py::test_invalid[{}]",
+    "tests/test_stage4b.py::test_method[AI inference]",
+    "tests/test_stage4b.py::test_method[conductivity]",
+    "tests/test_stage4b.py::test_method[recipe percentages]",
+    "tests/test_stage4b.py::test_mismatch[equilibration]",
+    "tests/test_stage4b.py::test_mismatch[feed]",
+    "tests/test_stage4b.py::test_mismatch[preparation]",
+    "tests/test_stage4b.py::test_mismatch[temperature]",
+    "tests/test_stage4b.py::test_missing_conditions",
+    "tests/test_stage4b.py::test_missing_fraction",
+    "tests/test_stage4b.py::test_no_records",
+    "tests/test_stage4b.py::test_states[conflicting]",
+    "tests/test_stage4b.py::test_states[not_measured]",
+    "tests/test_stage4b.py::test_states[out_of_scope]",
+    "tests/test_stage4b.py::test_states[unknown]",
+    "tests/test_stage4b.py::test_unknown_feed_basis",
+    "tests/test_stage4b.py::test_unreviewed",
+    "tests/test_stage4b.py::test_valid",
+    "tests/test_stage5c.py::test_equilibrium",
+    "tests/test_stage5c.py::test_refinement[mesh]",
+    "tests/test_stage5c.py::test_refinement[time]",
+    "tests/test_stage5c.py::test_reject[assumptions]",
+    "tests/test_stage5c.py::test_reject[atoms]",
+    "tests/test_stage5c.py::test_reject[charge]",
+    "tests/test_stage5c.py::test_reject[duplicate_reaction]",
+    "tests/test_stage5c.py::test_reject[grid]",
+    "tests/test_stage5c.py::test_reject[missing_gamma]",
+    "tests/test_stage5c.py::test_reject[phase]",
+    "tests/test_stage5c.py::test_reject[reference]",
+    "tests/test_stage5c.py::test_reject[shared]",
+    "tests/test_stage5c.py::test_reject[standard]",
+    "tests/test_stage5c.py::test_reject[version]",
+    "tests/test_stage5c.py::test_single",
+    "tests/test_stage5c.py::test_superposition[False]",
+    "tests/test_stage5c.py::test_superposition[True]",
+    "tests/test_stage5cv.py::test_counts[1]",
+    "tests/test_stage5cv.py::test_counts[2]",
+    "tests/test_stage5cv.py::test_counts[3]",
+    "tests/test_stage5cv.py::test_counts[8]",
+    "tests/test_stage5cv.py::test_domain[False]",
+    "tests/test_stage5cv.py::test_domain[True]",
+    "tests/test_stage5d.py::test_conflict",
+    "tests/test_stage5d.py::test_equilibrium",
+    "tests/test_stage5d.py::test_reduction[1]",
+    "tests/test_stage5d.py::test_reduction[2]",
+    "tests/test_stage5d.py::test_refinement[domain]",
+    "tests/test_stage5d.py::test_refinement[mesh]",
+    "tests/test_stage5d.py::test_refinement[time]",
+    "tests/test_stage5d.py::test_shared",
+    "tests/test_stage5dv.py::test_equilibrium[chain]",
+    "tests/test_stage5dv.py::test_equilibrium[fork]",
+    "tests/test_stage5dv.py::test_equilibrium[merge]",
+    "tests/test_stage5dv.py::test_refinement[domain]",
+    "tests/test_stage5dv.py::test_slow_limit",
+    "tests/test_stage5dv.py::test_topology[0.01-chain]",
+    "tests/test_stage5dv.py::test_topology[0.01-fork]",
+    "tests/test_stage5dv.py::test_topology[0.01-merge]",
+    "tests/test_stage5dv.py::test_topology[1.0-chain]",
+    "tests/test_stage5dv.py::test_topology[1.0-fork]",
+    "tests/test_stage5dv.py::test_topology[1.0-merge]",
+    "tests/test_stage5dv.py::test_topology[1e-06-chain]",
+    "tests/test_stage5dv.py::test_topology[1e-06-fork]",
+    "tests/test_stage5dv.py::test_topology[1e-06-merge]",
+    "tests/test_stage5e.py::test_equilibrium",
+    "tests/test_stage5e.py::test_ideal",
+    "tests/test_stage5e.py::test_reject[extra]",
+    "tests/test_stage5e.py::test_reject[formal]",
+    "tests/test_stage5e.py::test_reject[guard]",
+    "tests/test_stage5e.py::test_reject[missing]",
+    "tests/test_stage5e.py::test_reject[quotient]",
+    "tests/test_stage5e.py::test_reject[reference]",
+    "tests/test_stage5e.py::test_reject[standard]",
+    "tests/test_stage5e.py::test_reject[state]",
+    "tests/test_stage5e.py::test_reject[zero]",
+    "tests/test_stage5ev.py::test_equilibrium[chain]",
+    "tests/test_stage5ev.py::test_equilibrium[merge]",
+    "tests/test_stage5ev.py::test_ideal[chain]",
+    "tests/test_stage5ev.py::test_ideal[merge]",
+    "tests/test_stage5ev.py::test_reference[chain]",
+    "tests/test_stage5ev.py::test_reference[merge]",
+    "tests/test_stage5ev.py::test_screening[chain]",
+    "tests/test_stage5ev.py::test_screening[merge]",
+    "tests/test_stage5ev2.py::test_startup[chain]",
+    "tests/test_stage5ev2.py::test_startup[fork]",
+    "tests/test_stage5ev2.py::test_startup[merge]",
+    "tests/test_verification.py::test_charge_and_mass[0.3]",
+    "tests/test_verification.py::test_charge_and_mass[0]",
+    "tests/test_verification.py::test_cycles",
+    "tests/test_verification.py::test_diffusion_neumann",
+    "tests/test_verification.py::test_invalid[path0-0]",
+    "tests/test_verification.py::test_invalid[path1-1.5]",
+    "tests/test_verification.py::test_invalid[path2--1]",
+    "tests/test_verification.py::test_invalid[path3-nan]",
+    "tests/test_verification.py::test_invalid[path4-1.5]",
+    "tests/test_verification.py::test_ir_and_export",
+    "tests/test_verification.py::test_mass_basis_and_config_roundtrip",
+    "tests/test_verification.py::test_reversible_benchmark_and_refinement",
+    "tests/test_verification.py::test_zero_analyte"
+  ],
+  "cases": {
+    "tests/test_stage7c7.py::test_ready[req]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_ready[request]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_block[evidence-estimated]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_block[evidence-calculated]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_block[applicability-proxy]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_block[origin-defaulted]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_block[active-False]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_block[conflicts-val5]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_block[dependencies-val6]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_block[chemical_id-wrong]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_block[quantity-None]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_consent[kw0]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_consent[kw1]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_consent[kw2]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_consent[kw3]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7.py::test_conditions": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7b.py::test_prequalified": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7b.py::test_block[stale]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7b.py::test_block[consent]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7b.py::test_block[formulation]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7b.py::test_block[temperature]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7b.py::test_block[target]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7b.py::test_block[identity]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7b.py::test_block[domain]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7c.py::test_prequalification_not_approval": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7c.py::test_reject[kw0]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7c.py::test_reject[kw1]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7c.py::test_reject[kw2]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7c.py::test_reject[kw3]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7c.py::test_wrong_domain": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7c.py::test_wrong_value": {
+      "status": "passed",
+      "evidence": "stage7cv/auth1.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d.py::test_reference": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d.py::test_qualified": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d.py::test_block[<lambda>0]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d.py::test_block[<lambda>1]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d.py::test_block[<lambda>2]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d.py::test_block[<lambda>3]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d.py::test_block[<lambda>4]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d2.py::test_review_only": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d2.py::test_mismatch[configuration_sha256-stale]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d2.py::test_mismatch[request_sha256-stale]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d2.py::test_mismatch[chemical_id-wrong]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d2.py::test_mismatch[phase-wrong]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d2.py::test_mismatch[finding-conflicting]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d2.py::test_mismatch[assumption-wrong]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d2.py::test_missing": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d3.py::test_production_empty": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d3.py::test_private_exact_match_not_execution": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d3.py::test_changed_evidence": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d3.py::test_block[exploratory_consent-False]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d3.py::test_block[assumed_consent-False]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d3.py::test_block[expected_sha256-wrong]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d3.py::test_block[formulation-wrong]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d3.py::test_block[evidence-value4]": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d3.py::test_no_public_approval_override": {
+      "status": "passed",
+      "evidence": "stage7cv/auth2.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_positive": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_consent[kw0]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_consent[kw1]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_consent[kw2]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_consent[kw3]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_changes[value]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_changes[other]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_changes[proxy]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_changes[identity]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_changes[temperature]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_changes[interval]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_changes[conflict]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_changes[unresolved]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_changes[phase]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d5.py::test_changes[grid]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d4.py::test_reference": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d4.py::test_block[real-True-True]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d4.py::test_block[stokes-einstein.ideal-reference.v1-False-True]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d4.py::test_block[stokes-einstein.ideal-reference.v1-True-False]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d4.py::test_block[stokes-einstein.ideal-reference.v1-1-True]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d4.py::test_block[None-True-True]": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7c7d4.py::test_real_review_still_blocked": {
+      "status": "passed",
+      "evidence": "stage7cv/focused.xml",
+      "detail": null
+    },
+    "tests/test_stage7a.py::test_proposal[req]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7a.py::test_proposal[request]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7a.py::test_block[route]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7a.py::test_block[assumptions]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7a.py::test_block[phase]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7a.py::test_block[kinetics]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7a.py::test_block[stoich]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7a.py::test_block[gamma]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7a.py::test_block[reference]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7a.py::test_unknown": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_valid[json-req]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_valid[json-request]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_valid[yaml-req]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_valid[yaml-request]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_valid[typed-req]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_valid[typed-request]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_units": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[missing]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[unknown]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[unit]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[nan]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[identity]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[source]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[charge]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[atoms]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[gamma]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[standard]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[conflict]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[proxy]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[waveform]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[phase]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[defaulted]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_reject[missing_applicability]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_parser[{\"model_version\":1,\"model_version\":2}-json]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_parser[a: 1\\na: 2-yaml]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_parser[a: &a [1]\\nb: *a-yaml]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_parser[a: .nan-yaml]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_text": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7b.py::test_text_duplicate": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c.py::test_inventory[formal]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c.py::test_inventory[activity]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c.py::test_blocked[incomplete]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c.py::test_blocked[rejected]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c.py::test_text": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c.py::test_wrong_screen_type": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c.py::test_screen[homogeneous_liquid-PROXY_ONLY]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c.py::test_screen[structured_microemulsion-UNRESOLVED]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c.py::test_registry_membership_not_approval": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c2.py::test_incomplete": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c2.py::test_malformed": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c2.py::test_conflict": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c2.py::test_text": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c3.py::test_bound": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c3.py::test_reject[phase]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c3.py::test_reject[identity]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c3.py::test_reject[temperature]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c3.py::test_reject[missing]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c3.py::test_reject[extra]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c4.py::test_registry": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c4.py::test_provider_refusal_parity[conductivity]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c4.py::test_provider_refusal_parity[distribution]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c4.py::test_provider_refusal_parity[fast_exchange_diffusion]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c4.py::test_provider_refusal_parity[feed_volume]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c4.py::test_provider_refusal_parity[partition]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c4.py::test_provider_refusal_parity[resistance]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c4.py::test_diffusivity_parity": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c4.py::test_dispatch_rejects": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c5.py::test_chain": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c5.py::test_invalid[cycle]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c5.py::test_invalid[unknown]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c5.py::test_invalid[duplicate]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c5.py::test_invalid[overwrite]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c5.py::test_refusal[context]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c5.py::test_refusal[alias]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c5.py::test_refusal[missing]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c6.py::test_exact": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c6.py::test_interval": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c6.py::test_conditions[phase-oil]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c6.py::test_conditions[formulation-other]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c6.py::test_conditions[temperature_K-300]": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c6.py::test_unknown": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c6.py::test_invalid_interval": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7c6.py::test_singular": {
+      "status": "passed",
+      "evidence": "stage7cv/foundation.xml",
+      "detail": null
+    },
+    "tests/test_stage7cv_integration.py::test_snapshot_and_provenance": {
+      "status": "passed",
+      "evidence": "stage7cv/integration.xml",
+      "detail": null
+    },
+    "tests/test_stage7cv_integration.py::test_modified_snapshot[path0-ASSUMED]": {
+      "status": "passed",
+      "evidence": "stage7cv/integration.xml",
+      "detail": null
+    },
+    "tests/test_stage7cv_integration.py::test_modified_snapshot[path1-forged]": {
+      "status": "passed",
+      "evidence": "stage7cv/integration.xml",
+      "detail": null
+    },
+    "tests/test_stage7cv_integration.py::test_modified_snapshot[path2-1e-12]": {
+      "status": "passed",
+      "evidence": "stage7cv/integration.xml",
+      "detail": null
+    },
+    "tests/test_stage7cv_integration.py::test_modified_snapshot[path3-real]": {
+      "status": "passed",
+      "evidence": "stage7cv/integration.xml",
+      "detail": null
+    },
+    "tests/test_stage7cv_integration.py::test_modified_snapshot[path4-2]": {
+      "status": "passed",
+      "evidence": "stage7cv/integration.xml",
+      "detail": null
+    },
+    "tests/test_stage7cv_integration.py::test_malformed[{}]": {
+      "status": "passed",
+      "evidence": "stage7cv/integration.xml",
+      "detail": null
+    },
+    "tests/test_stage7cv_integration.py::test_malformed[{\"model_version\":1,\"model_version\":2}]": {
+      "status": "passed",
+      "evidence": "stage7cv/integration.xml",
+      "detail": null
+    },
+    "tests/test_stage7cv_integration.py::test_malformed[{\"temperature\":NaN}]": {
+      "status": "passed",
+      "evidence": "stage7cv/integration.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_retired": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_resistance": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_ne[valid]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_ne[basis]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_ne[zero_temperature]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_ne[missing]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_ne[charge]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_partition[0]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_partition[1000000000.0]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_mixture[distribution]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_mixture[fast_exchange_diffusion]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3d.py::test_mixture[feed_volume]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_dimension_and_provenance": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_scaling[0-2-2]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_scaling[1-2-0.5]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_scaling[2-2-0.5]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_missing[0]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_missing[1]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_missing[2]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_nonphysical[0-0]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_nonphysical[1-0]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_nonphysical[2-0]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_nonphysical[0--1]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_nonphysical[1--1]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_nonphysical[2--1]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_wrong_units[0]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_wrong_units[1]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_wrong_units[2]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_basis": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_domain[structured_microemulsion]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_domain[unknown]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_domain[bicontinuous]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_context[identity]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_context[entered]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_context[assumptions]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_context[phase]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_context[radius_identity]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_context[applicability]": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_interval": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage3e.py::test_invalid_interval": {
+      "status": "passed",
+      "evidence": "stage7cv/property.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_roundtrip_and_conservation": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[charge]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[atoms]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[unknown_charge]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[unknown_identity]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[unknown_stoich]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[activity]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[standard]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[missing_k]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[wrong_units]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[wrong_basis]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[phase]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[network]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[version]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refusal[assumptions]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_equilibrium_face": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_slow_kinetics": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refinement[mesh]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_refinement[time]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_alpha_homogeneous_limit": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_two_electron_pair": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5a.py::test_reverse_initial_state": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5a.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_ideal": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_nonideal": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_equilibrium_and_limits": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[missing_gamma]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[zero_gamma]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[wrong_units]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[wrong_basis]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[reference]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[quotient]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[standard]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[formal]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[kinetics]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[assumptions]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[phase]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[charge]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[version]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[missing_k]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_refusal[conflicting_gamma]": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_asymmetric_two_electron": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5b.py::test_equilibrium_in_actual_first_step": {
+      "status": "passed",
+      "evidence": "stage7cv/solver5b.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv.py::test_refinement[mesh]": {
+      "status": "failure",
+      "evidence": "closure/historical_mesh_installer.xml",
+      "detail": "assert (0.02683268443254545 < 0.01)"
+    },
+    "tests/test_installer.py::test_installer_prerequisites": {
+      "status": "failure",
+      "evidence": "closure/historical_mesh_installer.xml",
+      "detail": "AssertionError: assert 2 == 0\n +  where 2 = CompletedProcess(args=['/opt/pyvenv/bin/python', '/mnt/data/closure7cv/source/PHYSIMESH_MVP03_SOURCE/install_physimesh... stdout='', stderr='Please install Python 3.12 from https://www.python.org/downloads/ and run this installer again.\\n').returncode"
+    },
+    "tests/test_stage5dv.py::test_refinement[time]": {
+      "status": "failure",
+      "evidence": "closure/historical_time.xml",
+      "detail": "assert (0.012502287654351976 < 0.01)"
+    },
+    "tests/test_stage5dv3.py::test_bounded_parity": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv3.py::test_startup": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv3.py::test_guard": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv5.py::test_decimal_reference[chain]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv5.py::test_decimal_reference[fork]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv5.py::test_decimal_reference[merge]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv5.py::test_scales": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv5.py::test_equilibrium_and_zero_concentration": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv5.py::test_envelope_and_parity": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv5.py::test_extreme_coefficients_json": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv6.py::test_map": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_cases[1e-08-0]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_cases[1e-08--0.2]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_cases[1e-05-0]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_cases[1e-05--0.2]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_cases[0.01-0]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_cases[0.01--0.2]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_partial_match[grid]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_partial_match[dt]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_partial_match[length]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_partial_match[rate]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_partial_match[potential]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_partial_match[concentration]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_partial_match[startup]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_partial_match[cycles]": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_execution_independent": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage5dv7.py::test_original_unmatched_resolution": {
+      "status": "passed",
+      "evidence": "closure/shard3.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_candidate": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_overlap[source_family]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_overlap[campaign]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_overlap[batch]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_overlap[experiment]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_overlap[sha256]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_derivative": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_dependency": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_missing[kw0]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_missing[kw1]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_missing[kw2]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_missing[kw3]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_missing[kw4]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_nonexperimental[synthetic]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_nonexperimental[numerical verification]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_nonexperimental[literature replay]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_nonexperimental[insufficient provenance]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_fingerprints[solver_source]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_fingerprints[configuration]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_fingerprints[parameters]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_fingerprints[protocol]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_fingerprints[policy]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_retire": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_initial": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6b.py::test_opt_in": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_artifacts[correct]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_artifacts[wrong]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_artifacts[missing]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_artifacts[malformed]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_artifacts[traversal]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_artifacts[symlink]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_artifacts[duplicate]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_artifacts[directory]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_candidate": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_changed[solver_source]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_changed[configuration]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_changed[parameters]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_changed[protocol]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_changed[policy]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_protocol[missing]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_protocol[modified]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_protocol[postdated]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_protocol[policy]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[confirmed-source_family]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[confirmed-campaign]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[confirmed-batch]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[confirmed-experiment]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[possible-source_family]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[possible-campaign]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[possible-batch]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[possible-experiment]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[conflict-source_family]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[conflict-campaign]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[conflict-batch]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_alias[conflict-experiment]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_missing_identity[source_family]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_missing_identity[campaign]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_missing_identity[batch]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_missing_identity[experiment]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_derivative": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_history[edit]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_history[delete]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_history[reorder]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_history[link]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_history[tail]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_history[malformed]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_roles[synthetic]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_roles[calibration]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_roles[literature replay]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_roles[numerical verification]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6bv.py::test_retire": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_bounds": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_refusal[change0]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_refusal[change1]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_refusal[change2]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_refusal[change3]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_refusal[change4]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_refusal[change5]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_covariance": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_bad_covariance[None]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_bad_covariance[m1]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_bad_covariance[m2]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_bad_covariance[m3]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_sampling[uniform-pars0]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_sampling[normal-pars1]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_sampling_refusal[kw0]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_sampling_refusal[kw1]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_sampling_refusal[kw2]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_sampling_refusal[kw3]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_area": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_failure": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_exact_attachment": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_area_unknown": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_measurement_not_inferred": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6c.py::test_invalid_distribution": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_all[False]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_all[True]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_covariance": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_sampling": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_boundary": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_rejected_samples": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_refusal[unit]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_refusal[evidence]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_refusal[configuration]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_refusal[parameter]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_refusal[unknown]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_refusal[unsupported]": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_budget_and_failure": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_route": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_bounds": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_covariance_shape": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    },
+    "tests/test_stage6cv.py::test_missing_dependence": {
+      "status": "passed",
+      "evidence": "closure/shard4.xml",
+      "detail": null
+    }
+  },
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "solver_dispatch": "NOT_STARTED",
+  "notes": [
+    "Parent Stage 7C-V JUnit evidence reused; new completed shards and targeted historical reruns counted once.",
+    "Incomplete shards excluded from counts.",
+    "No source edits."
+  ]
+}

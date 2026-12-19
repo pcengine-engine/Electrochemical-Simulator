@@ -1,0 +1,1 @@
+["tests/test_equation_audit.py::test_fast_exchange_diffusion_limit", "tests/test_equation_audit.py::test_ferrocene_initialization_and_face_boundary", "tests/test_equation_audit.py::test_first_cycle_and_endpoint_detection"]

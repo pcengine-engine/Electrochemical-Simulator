@@ -1,0 +1,25 @@
+{
+  "status": "BOUNDED_ASYNC_PASS",
+  "parent_sha256": "67785621286df0971ef446f957f9ff0fa20e78c28e0477f58bb53d8d435746d2",
+  "tests": {
+    "new": 4,
+    "regression": 14
+  },
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "limitations": [
+    "in-memory only",
+    "single process",
+    "no queue",
+    "no live server or full regression",
+    "no restart recovery"
+  ],
+  "files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/jobs.py": "23eb0669a13fd659045af771896051661de05181c829d9ddcda02b14babb7faa",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7e2.py": "876ad94e42f7d3b095af08ccf30e9c48fac7205aafdb520ec39e28c59f1daf4b",
+    "jobs.xml": "14b45315cd99834742f93be2892406e8ea96d011d3ccb5cd034282eee6d404ae",
+    "jobs.log": "1f475f029a9bb6a654d6687d3773a7bc41d8528868be1149868413f413e04cf7",
+    "reg2.xml": "293a4e8b81980ebe7c5c6cf06aeed72a048ed3e9c08f310220afea4113e681b1",
+    "reg2.log": "700d9b7f1e60588dfe22517a73c6c695789e27a693bb288101a11937f88bb47e"
+  }
+}

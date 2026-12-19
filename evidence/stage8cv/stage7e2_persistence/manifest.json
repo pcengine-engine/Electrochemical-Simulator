@@ -1,0 +1,25 @@
+{
+  "parent_sha256": "49164157478371afa54fac0997a52ee0c216f5dd07d7eb7f23d4062a1b3fcd95",
+  "modified": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/integrated_qualification.py": {
+      "before": "2ce9f9018a17429baa3ff899040259af7c478fe52a221e4035077685fecf5cf7",
+      "after": "22b00ec0cbdd671b53ad54e87edab7aed032e5c4055cc35add736f7f86de0158"
+    }
+  },
+  "added": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/api/persistent_jobs.py": "8aa02cb1db9327ffdbd60720e1f6c27b64eea45beb4ca68610d372eaef84bd8c",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7e2_persistence.py": "75f23f2dd70483009f3b0d1ee53a1432815e29f50ee99433f59ef886f2d0ce10"
+  },
+  "tests": {
+    "persistence": 4,
+    "legacy": 4,
+    "api": 14
+  },
+  "verdict": "BOUNDED_PERSISTENCE_PASS",
+  "limitations": [
+    "single local server and database",
+    "abrupt server death can leave worker alive until it exits; no orphan fencing",
+    "full regression and live HTTP not run",
+    "hash is corruption detection, not authentication"
+  ]
+}

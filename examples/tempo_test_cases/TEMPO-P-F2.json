@@ -1,0 +1,95 @@
+{
+  "name": "TEMPO-P F2 exploratory CV (0.1 M)",
+  "electrolyte": {
+    "type": "microemulsion",
+    "temperature_K": 298.15,
+    "redox_concentration_M": 0.001,
+    "conductivity_S_m": 3.0,
+    "redox_accessible_fraction": 1.0,
+    "chemical_loss_rate_s": 0.0,
+    "background": {
+      "cathodic_onset_V": -1.8,
+      "cathodic_scale_A_m2": 0.0,
+      "cathodic_slope_V": 0.1
+    },
+    "solvent": "Aqueous NaCl / toluene / Triton X-100",
+    "salt": "NaCl (assumed 1 M aqueous feed), nominal pH 7",
+    "redox_species": "TEMPO-P (disodium TEMPO phosphate)",
+    "composition_basis": "mass_fraction",
+    "components": {
+      "aqueous": 0.72,
+      "toluene": 0.013,
+      "Triton_X_100": 0.267
+    },
+    "cosurfactant_identity": "None",
+    "redox_concentration_M_total": 0.1,
+    "conductivity_model": {
+      "mode": "measured"
+    },
+    "conductivity_provenance": "Illustrative input",
+    "conductivity_source": "Assumed F2 conductivity, not measured; source mixture phase untested"
+  },
+  "electrode": {
+    "material": "Glassy carbon",
+    "geometry": "planar_disk",
+    "radius_mm": 1.5,
+    "kinetic_active_fraction": 1.0,
+    "electron_transfer_k0_m_s": 6.03e-05,
+    "transfer_coefficient": 0.5,
+    "double_layer_capacitance_F_m2": 0.2,
+    "counter_material": "Platinum"
+  },
+  "cell": {
+    "electrolyte_volume_mL": 20,
+    "diffusion_domain_um": 600.0,
+    "electrode_spacing_mm": 3,
+    "uncompensated_resistance_ohm": 20.0,
+    "resistance_mode": "manual",
+    "shape": "Vial"
+  },
+  "cv": {
+    "reference_electrode": "Ag/AgCl (literature reference)",
+    "start_V": 0.35,
+    "vertex_V": 0.8,
+    "end_V": 0.35,
+    "scan_rate_V_s": 0.1,
+    "cycles": 1
+  },
+  "redox": {
+    "electrons": 1,
+    "formal_potential_V": 0.59,
+    "diffusion_oxidized_m2_s": 1e-10,
+    "diffusion_reduced_m2_s": 1.5e-10,
+    "initial_state": "reduced",
+    "initial_reduced_fraction": 1.0,
+    "oxidized_charge": -1,
+    "reduced_charge": -2
+  },
+  "numerics": {
+    "grid_points": 240,
+    "time_step_s": 0.01,
+    "electrode_boundary": "linear_face",
+    "potential_root_tolerance_V": 1e-13
+  },
+  "transport": {
+    "mode": "phase_resolved",
+    "reference_environment": "bulk",
+    "electrode_environment": "bulk",
+    "environments": [
+      {
+        "name": "bulk",
+        "fraction": 1.0,
+        "partition_oxidized": 1.0,
+        "partition_reduced": 1.0,
+        "diffusion_oxidized_m2_s": 1e-10,
+        "diffusion_reduced_m2_s": 1.5e-10
+      }
+    ],
+    "exchange": []
+  },
+  "parameter_provenance": {
+    "source": "TEMPO-P aqueous data DOI 10.1002/anie.202525352; E0=0.59 V vs Ag/AgCl and k0=6.03e-5 m/s borrowed; aqueous D=2.96e-10 m2/s, F2 diffusivities assumed; F2 untested, single homogenized domain, nominal dianion; no oxidation side reactions modeled.",
+    "status": "Exploratory only; phase, safety, stability window, transport and kinetics in F2 unvalidated",
+    "purpose": "F2 CV software test, not experimental validation"
+  }
+}

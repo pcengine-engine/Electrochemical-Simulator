@@ -1,0 +1,11 @@
+{
+  "parent_sha256": "ae6dd82ce85a00c01986a5e7599b267b9df1a7a966bc04dc01df0d44b5b4348c",
+  "changed_existing": [
+    "tests/test_stage3b.py",
+    "electrochem/presolver/matching.py"
+  ],
+  "tests": "122 passed in 7.85s",
+  "python": "3.13.5",
+  "production_registry": "empty",
+  "solver_integration": false
+}

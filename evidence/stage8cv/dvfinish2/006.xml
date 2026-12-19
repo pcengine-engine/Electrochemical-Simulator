@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="0.497" timestamp="2026-12-03T16:49:58.692127+00:00" hostname="54483383c834"><testcase classname="tests.test_equation_audit" name="test_transfer_electrochemical_potential_balance" time="0.026" /></testsuite></testsuites>

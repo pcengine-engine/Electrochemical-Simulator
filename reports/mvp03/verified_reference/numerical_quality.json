@@ -1,0 +1,44 @@
+{
+  "status": "NUMERICALLY_VERIFIED",
+  "experimental_accuracy": "NOT_VERIFIED",
+  "reason": "All numerical and executed acceptance gates required",
+  "qoi_policy": {
+    "spatial_cells": [
+      120,
+      240,
+      480,
+      960
+    ],
+    "time_steps_s": [
+      0.005,
+      0.0025,
+      0.00125,
+      0.000625
+    ],
+    "spatial_dt_s": 0.000625,
+    "domain_factors": [
+      1.0,
+      1.5,
+      2.0
+    ],
+    "potential_root_tolerances_V": [
+      1e-06,
+      1e-09,
+      1e-13
+    ],
+    "current_spatial_gci": 0.01,
+    "temporal_fraction": 0.005,
+    "domain_fraction": 0.005,
+    "curve_fraction": 0.01,
+    "potential_tolerance_V": 0.001,
+    "separation_tolerance_V": 0.002,
+    "conservation_tolerance": 1e-06,
+    "equation_tolerance": 1e-08,
+    "electrical_tolerance_V": 1e-09,
+    "nonlinear_fraction": 0.0001,
+    "order_relative_tolerance": 0.25,
+    "potential_coordinate": "potential_V",
+    "cycle_index": 1,
+    "certificate_path": "reports/mvp03/acceptance_results.json"
+  }
+}

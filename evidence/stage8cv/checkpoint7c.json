@@ -1,0 +1,23 @@
+{
+  "stage": "7C",
+  "status": "BOUNDED_INCREMENT_PASSED_STAGE_OPEN",
+  "next": "7C continuation",
+  "parent_archive_sha256": "fa6da5326cb9159b96b43498ff8dd1fb62fb786717a8727357679e6b2710025a",
+  "parent_entries_preserved": 567,
+  "new_files": {
+    "source/PHYSIMESH_MVP03_SOURCE/STAGE7C_PLAN.md": "04436c05d9392d549d9a95123a97e49ea904a304944e7592f0ea20a1df3ba525",
+    "source/PHYSIMESH_MVP03_SOURCE/STAGE7C_README.md": "8808ebd57f0472eab5b93344b9a662b6e7c9616ca03b18c02f6fc6f56bcf0fca",
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/evidence.py": "2fd8fa25f17468309f584906ac0b0d3dde221a598cd70317fd3c36662b7e6b24",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7c.py": "f8ba3b067321725eb07eb18c30fac8c0ee56065025108d9c6f6635175c1338c2",
+    "stage7c_tests.log": "3fc14e4b86519917d7bb54307f84fd43d193ae75b7e787398b2288c4e2abf715",
+    "stage7c_tests.xml": "204fadef0509f8c6cec4c93f7f854e5295a5b589d006a892c3d8dae70a819fd2"
+  },
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q tests/test_stage7c.py tests/test_stage7b.py tests/test_stage7a.py tests/test_stage3e.py --junitxml=../../stage7c_tests.xml",
+  "passed": 76,
+  "failed": 0,
+  "skipped": 0,
+  "python": "3.13.5",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "full_regression": "NOT_RUN"
+}

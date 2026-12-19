@@ -1,0 +1,8 @@
+tests/test_stage5d.py::test_conflict
+tests/test_stage5d.py::test_equilibrium
+tests/test_stage5d.py::test_reduction[1]
+tests/test_stage5d.py::test_reduction[2]
+tests/test_stage5d.py::test_refinement[domain]
+tests/test_stage5d.py::test_refinement[mesh]
+tests/test_stage5d.py::test_refinement[time]
+tests/test_stage5d.py::test_shared

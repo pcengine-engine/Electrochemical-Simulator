@@ -1,0 +1,48 @@
+{
+  "name": "Synthetic planar reference",
+  "electrolyte": {
+    "type": "conventional",
+    "temperature_K": 298.15,
+    "redox_concentration_M": 0.001,
+    "conductivity_S_m": 1.0,
+    "redox_accessible_fraction": 1.0,
+    "chemical_loss_rate_s": 0.03,
+    "background": {
+      "cathodic_onset_V": -1.8,
+      "cathodic_scale_A_m2": 0.0,
+      "cathodic_slope_V": 0.1
+    }
+  },
+  "electrode": {
+    "material": "glassy_carbon",
+    "geometry": "planar_disk",
+    "radius_mm": 1.5,
+    "kinetic_active_fraction": 1.0,
+    "electron_transfer_k0_m_s": 1e-05,
+    "transfer_coefficient": 0.5
+  },
+  "cell": {
+    "electrolyte_volume_mL": 20,
+    "diffusion_domain_um": 500,
+    "electrode_spacing_mm": 3,
+    "uncompensated_resistance_ohm": 0
+  },
+  "cv": {
+    "reference_electrode": "Ag_AgCl",
+    "start_V": 0.35,
+    "vertex_V": -0.35,
+    "end_V": 0.35,
+    "scan_rate_V_s": 0.15,
+    "cycles": 1
+  },
+  "redox": {
+    "electrons": 1,
+    "formal_potential_V": 0.0,
+    "diffusion_oxidized_m2_s": 8e-10,
+    "diffusion_reduced_m2_s": 8e-10
+  },
+  "numerics": {
+    "grid_points": 48,
+    "time_step_s": 0.05
+  }
+}

@@ -5,12 +5,13 @@ import streamlit as st
 import httpx
 from electrochem.frontend_client import Backend
 from electrochem.guided_input import fields, edit, review_key, eligible, evidence_rows
-from electrochem.workbench.formulation import panel as formulation_panel
 
 beta = os.environ.get('PHYSIMESH_BETA_WORKBENCH') == '1'
 
 st.set_page_config(page_title='PHYSIMESH | Scientific workbench',layout='wide')
 st.title('PHYSIMESH · Electrochemical workbench')
+from electrochem.workbench.formulation import panel as formulation_panel
+formulation_panel(st)
 st.warning('Exploratory only • NOT_VALIDATED • Predictive authorization: False')
 if beta:
     mode = st.radio('Workbench', ['Reference qualification', 'Generalized electrolyte'], horizontal=True)
@@ -22,7 +23,6 @@ if beta:
     from electrochem.beta.workbench import project_panel, uncertainty_panel, result_panels
     st.caption('Electrochemical Beta 0.1 · Internal release candidate')
 st.caption('Scientific decisions and numerical calculations are performed by the authenticated backend.')
-formulation_panel(st)
 try:
     with Backend(os.environ.get('PHYSIMESH_API_TOKEN',''),int(os.environ.get('PHYSIMESH_API_PORT','8000'))) as api:
         st.caption(api.status()['scope'])

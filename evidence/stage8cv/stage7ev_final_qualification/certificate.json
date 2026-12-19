@@ -1,0 +1,52 @@
+{
+  "certificate_id": "PHYSIMESH-7EV-001",
+  "type": "unsigned internal engineering qualification",
+  "verdict": "BOUNDED_BACKEND_QUALIFICATION_CLOSED_WITH_LIMITATIONS",
+  "parent_sha256": "8fa8c116664b7f97e7a01e3d6e0e075427432782043c7f3c8a2649ac70addd93",
+  "scope": "Linux local single-user backend; authorized synthetic homogeneous single-pair CV reference only",
+  "regression": {
+    "collected": 882,
+    "passed": 874,
+    "failed": 3,
+    "skipped": 5,
+    "outstanding": 0
+  },
+  "additional_tests": {
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "combined": {
+    "total": 885,
+    "passed": 877,
+    "failed": 3,
+    "skipped": 5
+  },
+  "timeout": {
+    "production_seconds": 120,
+    "observed_seconds": 120.92410718200063,
+    "worker_exit": -9,
+    "test_seconds": 121.84,
+    "scope": "asynchronous scheduler; deliberately stalled worker; worker workload replaced only"
+  },
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "source_changes": "none in closure",
+  "limitations": [
+    "Historical Stage 5D spatial and temporal convergence failures",
+    "Python 3.12 installer prerequisite not satisfied",
+    "Four frontend skips and one graded-mesh skip",
+    "No experimental validation or predictive authorization",
+    "No public deployment, multiuser or TLS qualification",
+    "No power-loss recovery, export memory benchmark or concurrent solver throughput qualification",
+    "Full-duration test covers asynchronous scheduler, not synchronous endpoint",
+    "Certificate is unsigned and not third-party certification"
+  ],
+  "evidence_sha256": {
+    "regression_manifest": "cb37adceafed0dc838afe6ba531456f1e7fdbbf5fc113e59e30faa975b9495d0",
+    "extended_xml": "04e20f86e559a890ec594308f125dcd6829a4a0f61dee17c506ad14f73dcbd81",
+    "timeout_xml": "4e9478be4a78bb6dc94afd69a879e30ef0488ce987b2edc3e3c02cbd82f26e4a",
+    "timeout_log": "1e9bfd8d539d39ccf6df2246ecb74d35064fd82b24b3d03ea5ece1dc8ce45696"
+  },
+  "parent_entry_registry_sha256": "0abfbbfa48b99d0ac1ab2ff633d6f83aa90d5af8df94e1dc0e8dbd22a6a9ad8c"
+}

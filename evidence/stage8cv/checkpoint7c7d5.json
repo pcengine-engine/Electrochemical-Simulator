@@ -1,0 +1,21 @@
+{
+  "stage": "7C7D5",
+  "status": "SYNTHETIC_REFERENCE_READY_SELECTED_PASS",
+  "parent_sha256": "3dfb92c0d53f38b766b41efc09bce113041ca2ca512bce0c0968c7153135f9d1",
+  "focused_passed": 15,
+  "selected_passed": 22,
+  "broader_regression": "TIMEOUT",
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "solver_execution": "NOT_STARTED",
+  "real_estimates_authorized": false,
+  "new_files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/reference_cv_authorization.py": "2630769ae6499940894a3ebe60bca343d1a67440eb92ab721df7955d67ed9542",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7c7d5.py": "997c745b24d9c0a44a1a8196c6146edb542c7cc7fdd7f7314b7a40f872791262",
+    "d5_focused.xml": "7d9672aecde40760450240e0469944fe2113cb565bf60237e33b4bb766c15fd2",
+    "d5_focused.log": "dd7b376d3bd64a34e188d325e200384529f773c32a370d404f567290ef453a5c",
+    "d5_selected.xml": "7b29b9f9e2f145c5910af37993b4fa4ca4b9eb812fabb8e44fdcc0a927a60519",
+    "d5_selected.log": "65060bd8216304900664bfedb0022342cb6770a1c9df7b677cc45c88b3920f50",
+    "d5_regression.log": "4f51aa88a338ce8b5e2b5f579a6ec35c68528a3bb6f52cf8c4ceef8aca844fd2"
+  }
+}

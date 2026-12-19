@@ -1,0 +1,1 @@
+["tests/test_stage5c.py::test_reject[duplicate_reaction]", "tests/test_stage5c.py::test_reject[grid]", "tests/test_stage5c.py::test_reject[missing_gamma]"]

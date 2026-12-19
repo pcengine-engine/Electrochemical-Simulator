@@ -1,0 +1,24 @@
+{
+  "stage": "7C7D3",
+  "status": "REVIEW_BINDING_ONLY",
+  "parent_sha256": "c2e1bfced2c98a961c0ab56011c72e690e83f8259bd96c09af9463c1776e8320",
+  "focused_passed": 9,
+  "selected_passed": 55,
+  "experimental_validity": "NOT_VALIDATED",
+  "predictive_authorized": false,
+  "execution_authorized": false,
+  "new_files": {
+    "source/PHYSIMESH_MVP03_SOURCE/electrochem/orchestration/review_policy.py": "b7e82a5d24764dca3ba3d3a3dca257de1946758079898c1c6051bdb4fa75a78e",
+    "source/PHYSIMESH_MVP03_SOURCE/tests/test_stage7c7d3.py": "9d0ac3dac724593f0b07bad196fbfb9a2191e695b2d2675655653748b1626e0f",
+    "source/PHYSIMESH_MVP03_SOURCE/STAGE7C7D3_PLAN.md": "ed96510222c97618450550c2fbba862e5cb6b12de8eac5d390fc005c4c02a908",
+    "d3_focused.xml": "2e1c8f871743b6427542f0ed5b0d2912714eb6420e5415c662becc7ad5ba1997",
+    "d3_focused.log": "0fbad52a855a1ea34d258141723580bdcefa5ea719c2ee41bcff78bb82da40f3",
+    "d3_regression.xml": "766c7c72d81353d249c2357b3ae73d5fa9ea95133944d935458147525c8aa7e0",
+    "d3_regression.log": "2629932bb3728bef10dc00c9ce90ddede7c58d438af2be487d63343db4328b9b"
+  },
+  "limitations": [
+    "empty independent review registry",
+    "positive estimated authorization outstanding",
+    "full regression not run"
+  ]
+}

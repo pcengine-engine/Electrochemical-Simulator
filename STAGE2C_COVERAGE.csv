@@ -1,0 +1,338 @@
+classification,dependencies,example,origin,parameter,path,usage,value
+physical,{},conventional.yaml,supplied,/electrolyte/type,/electrolyte/type,computational,conventional
+physical,{},conventional.yaml,supplied,/electrolyte/temperature_K,/electrolyte/temperature_K,computational,298.15
+physical,{},conventional.yaml,supplied,/electrolyte/redox_concentration_M,/electrolyte/redox_concentration_M,computational,0.001
+physical,{'/electrolyte/redox_concentration_M': 'computational'},conventional.yaml,effective,/effective/concentration,/effective/concentration,computational,1.0
+physical,{},conventional.yaml,supplied,/electrolyte/redox_accessible_fraction,/electrolyte/redox_accessible_fraction,computational,1.0
+physical,{},conventional.yaml,supplied,/electrolyte/chemical_loss_rate_s,/electrolyte/chemical_loss_rate_s,computational,0.0
+physical,{},conventional.yaml,defaulted,/electrolyte/partition/accessible_to_reservoir_forward_s,/electrolyte/partition/accessible_to_reservoir_forward_s,computational,0.0
+physical,{},conventional.yaml,defaulted,/electrolyte/partition/reservoir_to_accessible_reverse_s,/electrolyte/partition/reservoir_to_accessible_reverse_s,computational,0.0
+physical,{},conventional.yaml,supplied,/electrolyte/background/cathodic_scale_A_m2,/electrolyte/background/cathodic_scale_A_m2,computational,0.0
+physical,{},conventional.yaml,supplied,/electrolyte/background/cathodic_onset_V,/electrolyte/background/cathodic_onset_V,inactive,-1.8
+physical,{},conventional.yaml,supplied,/electrolyte/background/cathodic_slope_V,/electrolyte/background/cathodic_slope_V,inactive,0.1
+physical,{},conventional.yaml,supplied,/electrolyte/conductivity_S_m,/electrolyte/conductivity_S_m,validation_only,1.0
+physical,{},conventional.yaml,defaulted,/electrolyte/conductivity_model/mode,/electrolyte/conductivity_model/mode,inactive,measured
+physical,{},conventional.yaml,defaulted,/electrolyte/conductivity_model/conducting_fraction,/electrolyte/conductivity_model/conducting_fraction,inactive,1.0
+physical,{},conventional.yaml,defaulted,/electrolyte/conductivity_model/tortuosity,/electrolyte/conductivity_model/tortuosity,inactive,1.0
+physical,{},conventional.yaml,defaulted,/electrolyte/conductivity_model/correlation_factor,/electrolyte/conductivity_model/correlation_factor,inactive,1.0
+physical,{'/electrolyte/conductivity_S_m': 'computational'},conventional.yaml,effective,/effective/conductivity,/effective/conductivity,validation_only,1.0
+physical,{},conventional.yaml,supplied,/electrode/geometry,/electrode/geometry,computational,planar_disk
+physical,{},conventional.yaml,supplied,/electrode/radius_mm,/electrode/radius_mm,computational,1.5
+physical,{'/electrode/radius_mm': 'computational'},conventional.yaml,effective,/effective/area,/effective/area,computational,7.068583470577034e-06
+physical,{},conventional.yaml,supplied,/electrode/kinetic_active_fraction,/electrode/kinetic_active_fraction,computational,1.0
+physical,{},conventional.yaml,supplied,/electrode/electron_transfer_k0_m_s,/electrode/electron_transfer_k0_m_s,computational,0.0001
+physical,{},conventional.yaml,supplied,/electrode/transfer_coefficient,/electrode/transfer_coefficient,computational,0.5
+physical,{},conventional.yaml,defaulted,/electrode/double_layer_capacitance_F_m2,/electrode/double_layer_capacitance_F_m2,inactive,0.0
+physical,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}",conventional.yaml,effective,/effective/kinetic_rate,/effective/kinetic_rate,computational,0.0001
+physical,{},conventional.yaml,supplied,/cell/electrolyte_volume_mL,/cell/electrolyte_volume_mL,validation_only,20.0
+physical,{},conventional.yaml,supplied,/cell/diffusion_domain_um,/cell/diffusion_domain_um,computational,500.0
+physical,{},conventional.yaml,supplied,/cell/electrode_spacing_mm,/cell/electrode_spacing_mm,validation_only,3.0
+physical,{},conventional.yaml,defaulted,/cell/resistance_geometry_factor,/cell/resistance_geometry_factor,inactive,1.0
+physical,{},conventional.yaml,defaulted,/cell/resistance_mode,/cell/resistance_mode,computational,manual
+physical,{},conventional.yaml,supplied,/cell/uncompensated_resistance_ohm,/cell/uncompensated_resistance_ohm,computational,0.0
+physical,{'/cell/uncompensated_resistance_ohm': 'computational'},conventional.yaml,effective,/effective/resistance,/effective/resistance,computational,0.0
+physical,{},conventional.yaml,supplied,/cv/start_V,/cv/start_V,computational,-0.5
+physical,{},conventional.yaml,supplied,/cv/vertex_V,/cv/vertex_V,computational,-1.9
+physical,{},conventional.yaml,supplied,/cv/end_V,/cv/end_V,computational,-0.5
+physical,{},conventional.yaml,supplied,/cv/scan_rate_V_s,/cv/scan_rate_V_s,computational,0.1
+physical,{},conventional.yaml,supplied,/cv/cycles,/cv/cycles,computational,1.0
+physical,{},conventional.yaml,supplied,/redox/electrons,/redox/electrons,computational,1.0
+physical,{},conventional.yaml,supplied,/redox/formal_potential_V,/redox/formal_potential_V,computational,-1.3
+physical,{},conventional.yaml,defaulted,/redox/initial_reduced_fraction,/redox/initial_reduced_fraction,computational,0.0
+physical,{'/redox/initial_reduced_fraction': 'computational'},conventional.yaml,effective,/effective/initial_reduced_fraction,/effective/initial_reduced_fraction,computational,0.0
+physical,{},conventional.yaml,supplied,/redox/diffusion_oxidized_m2_s,/redox/diffusion_oxidized_m2_s,computational,8e-10
+physical,{},conventional.yaml,supplied,/redox/diffusion_reduced_m2_s,/redox/diffusion_reduced_m2_s,computational,8e-10
+physical,{},conventional.yaml,defaulted,/transport/mode,/transport/mode,computational,legacy
+numerical,,conventional.yaml,supplied,,/numerics/grid_points,computational,120
+numerical,,conventional.yaml,supplied,,/numerics/time_step_s,computational,0.05
+numerical,,conventional.yaml,defaulted,,/numerics/mesh_kind,validation_only,uniform
+numerical,,conventional.yaml,defaulted,,/numerics/electrode_boundary,validation_only,cell_center
+numerical,,conventional.yaml,defaulted,,/numerics/potential_root_tolerance_V,validation_only,1e-13
+numerical,,conventional.yaml,defaulted,,/numerics/potential_root_rtol,validation_only,8.881784197001252e-16
+numerical,,conventional.yaml,defaulted,,/numerics/positivity_tolerance_mol_m3,inactive,
+context,,conventional.yaml,supplied,,/name,contextual,Conventional redox CV example
+context,,conventional.yaml,supplied,,/electrode/material,contextual,glassy_carbon
+context,,conventional.yaml,supplied,,/cv/reference_electrode,contextual,Ag_AgCl
+physical,{},mvp03_alpha.yaml,supplied,/electrolyte/type,/electrolyte/type,computational,conventional
+physical,{},mvp03_alpha.yaml,supplied,/electrolyte/temperature_K,/electrolyte/temperature_K,computational,298.15
+physical,{},mvp03_alpha.yaml,supplied,/electrolyte/redox_concentration_M,/electrolyte/redox_concentration_M,computational,0.001
+physical,{'/electrolyte/redox_concentration_M': 'computational'},mvp03_alpha.yaml,effective,/effective/concentration,/effective/concentration,computational,1.0
+physical,{},mvp03_alpha.yaml,supplied,/electrolyte/redox_accessible_fraction,/electrolyte/redox_accessible_fraction,validation_only,1.0
+physical,{},mvp03_alpha.yaml,supplied,/electrolyte/chemical_loss_rate_s,/electrolyte/chemical_loss_rate_s,computational,0.0
+physical,{},mvp03_alpha.yaml,defaulted,/electrolyte/partition/accessible_to_reservoir_forward_s,/electrolyte/partition/accessible_to_reservoir_forward_s,validation_only,0.0
+physical,{},mvp03_alpha.yaml,defaulted,/electrolyte/partition/reservoir_to_accessible_reverse_s,/electrolyte/partition/reservoir_to_accessible_reverse_s,validation_only,0.0
+physical,{},mvp03_alpha.yaml,supplied,/electrolyte/background/cathodic_scale_A_m2,/electrolyte/background/cathodic_scale_A_m2,computational,0.0
+physical,{},mvp03_alpha.yaml,supplied,/electrolyte/background/cathodic_onset_V,/electrolyte/background/cathodic_onset_V,inactive,-1.8
+physical,{},mvp03_alpha.yaml,supplied,/electrolyte/background/cathodic_slope_V,/electrolyte/background/cathodic_slope_V,inactive,0.1
+physical,{},mvp03_alpha.yaml,supplied,/electrolyte/conductivity_S_m,/electrolyte/conductivity_S_m,validation_only,1.0
+physical,{},mvp03_alpha.yaml,defaulted,/electrolyte/conductivity_model/mode,/electrolyte/conductivity_model/mode,inactive,measured
+physical,{},mvp03_alpha.yaml,defaulted,/electrolyte/conductivity_model/conducting_fraction,/electrolyte/conductivity_model/conducting_fraction,inactive,1.0
+physical,{},mvp03_alpha.yaml,defaulted,/electrolyte/conductivity_model/tortuosity,/electrolyte/conductivity_model/tortuosity,inactive,1.0
+physical,{},mvp03_alpha.yaml,defaulted,/electrolyte/conductivity_model/correlation_factor,/electrolyte/conductivity_model/correlation_factor,inactive,1.0
+physical,{'/electrolyte/conductivity_S_m': 'computational'},mvp03_alpha.yaml,effective,/effective/conductivity,/effective/conductivity,validation_only,1.0
+physical,{},mvp03_alpha.yaml,supplied,/electrode/geometry,/electrode/geometry,computational,planar_disk
+physical,{},mvp03_alpha.yaml,supplied,/electrode/radius_mm,/electrode/radius_mm,computational,1.5
+physical,{'/electrode/radius_mm': 'computational'},mvp03_alpha.yaml,effective,/effective/area,/effective/area,computational,7.068583470577034e-06
+physical,{},mvp03_alpha.yaml,supplied,/electrode/kinetic_active_fraction,/electrode/kinetic_active_fraction,computational,1.0
+physical,{},mvp03_alpha.yaml,supplied,/electrode/electron_transfer_k0_m_s,/electrode/electron_transfer_k0_m_s,computational,0.01
+physical,{},mvp03_alpha.yaml,supplied,/electrode/transfer_coefficient,/electrode/transfer_coefficient,computational,0.5
+physical,{},mvp03_alpha.yaml,supplied,/electrode/double_layer_capacitance_F_m2,/electrode/double_layer_capacitance_F_m2,computational,0.0
+physical,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}",mvp03_alpha.yaml,effective,/effective/kinetic_rate,/effective/kinetic_rate,computational,0.01
+physical,{},mvp03_alpha.yaml,supplied,/cell/electrolyte_volume_mL,/cell/electrolyte_volume_mL,validation_only,20.0
+physical,{},mvp03_alpha.yaml,supplied,/cell/diffusion_domain_um,/cell/diffusion_domain_um,computational,600.0
+physical,{},mvp03_alpha.yaml,supplied,/cell/electrode_spacing_mm,/cell/electrode_spacing_mm,validation_only,3.0
+physical,{},mvp03_alpha.yaml,defaulted,/cell/resistance_geometry_factor,/cell/resistance_geometry_factor,inactive,1.0
+physical,{},mvp03_alpha.yaml,supplied,/cell/resistance_mode,/cell/resistance_mode,computational,manual
+physical,{},mvp03_alpha.yaml,supplied,/cell/uncompensated_resistance_ohm,/cell/uncompensated_resistance_ohm,computational,0.0
+physical,{'/cell/uncompensated_resistance_ohm': 'computational'},mvp03_alpha.yaml,effective,/effective/resistance,/effective/resistance,computational,0.0
+physical,{},mvp03_alpha.yaml,supplied,/cv/start_V,/cv/start_V,computational,0.25
+physical,{},mvp03_alpha.yaml,supplied,/cv/vertex_V,/cv/vertex_V,computational,-0.25
+physical,{},mvp03_alpha.yaml,supplied,/cv/end_V,/cv/end_V,computational,0.25
+physical,{},mvp03_alpha.yaml,supplied,/cv/scan_rate_V_s,/cv/scan_rate_V_s,computational,0.1
+physical,{},mvp03_alpha.yaml,supplied,/cv/cycles,/cv/cycles,computational,1.0
+physical,{},mvp03_alpha.yaml,supplied,/redox/electrons,/redox/electrons,computational,1.0
+physical,{},mvp03_alpha.yaml,supplied,/redox/formal_potential_V,/redox/formal_potential_V,computational,0.0
+physical,{},mvp03_alpha.yaml,supplied,/redox/initial_state,/redox/initial_state,computational,oxidized
+physical,{},mvp03_alpha.yaml,supplied,/redox/initial_reduced_fraction,/redox/initial_reduced_fraction,inactive,0.0
+physical,{'/redox/initial_state': 'computational'},mvp03_alpha.yaml,effective,/effective/initial_reduced_fraction,/effective/initial_reduced_fraction,computational,0.0
+physical,{},mvp03_alpha.yaml,supplied,/redox/diffusion_oxidized_m2_s,/redox/diffusion_oxidized_m2_s,validation_only,1e-09
+physical,{},mvp03_alpha.yaml,supplied,/redox/diffusion_reduced_m2_s,/redox/diffusion_reduced_m2_s,validation_only,1e-09
+physical,{},mvp03_alpha.yaml,supplied,/transport/mode,/transport/mode,computational,phase_resolved
+physical,{},mvp03_alpha.yaml,supplied,/transport/reference_environment,/transport/reference_environment,computational,bulk
+physical,{},mvp03_alpha.yaml,supplied,/transport/electrode_environment,/transport/electrode_environment,computational,bulk
+physical,{},mvp03_alpha.yaml,supplied,environment/bulk/name,/transport/environments/0/name,computational,bulk
+physical,{},mvp03_alpha.yaml,supplied,environment/bulk/fraction,/transport/environments/0/fraction,computational,1.0
+physical,{},mvp03_alpha.yaml,supplied,environment/bulk/oxidized/diffusion,/transport/environments/0/diffusion_oxidized_m2_s,computational,1e-09
+physical,{},mvp03_alpha.yaml,supplied,environment/bulk/oxidized/partition/configured,/transport/environments/0/partition_oxidized,computational,1.0
+physical,"{'/transport/reference_environment': 'contextual', 'environment/bulk/oxidized/partition/configured': 'computational'}",mvp03_alpha.yaml,effective,environment/bulk/oxidized/partition/effective,/effective/environment~1bulk~1oxidized~1partition,computational,1.0
+physical,{},mvp03_alpha.yaml,supplied,environment/bulk/reduced/diffusion,/transport/environments/0/diffusion_reduced_m2_s,computational,1e-09
+physical,{},mvp03_alpha.yaml,supplied,environment/bulk/reduced/partition/configured,/transport/environments/0/partition_reduced,computational,1.0
+physical,"{'/transport/reference_environment': 'contextual', 'environment/bulk/reduced/partition/configured': 'computational'}",mvp03_alpha.yaml,effective,environment/bulk/reduced/partition/effective,/effective/environment~1bulk~1reduced~1partition,computational,1.0
+numerical,,mvp03_alpha.yaml,supplied,,/numerics/grid_points,computational,240
+numerical,,mvp03_alpha.yaml,supplied,,/numerics/time_step_s,computational,0.01
+numerical,,mvp03_alpha.yaml,defaulted,,/numerics/mesh_kind,computational,uniform
+numerical,,mvp03_alpha.yaml,supplied,,/numerics/electrode_boundary,computational,linear_face
+numerical,,mvp03_alpha.yaml,supplied,,/numerics/potential_root_tolerance_V,computational,1e-13
+numerical,,mvp03_alpha.yaml,defaulted,,/numerics/potential_root_rtol,computational,8.881784197001252e-16
+numerical,,mvp03_alpha.yaml,defaulted,,/numerics/positivity_tolerance_mol_m3,computational,
+context,,mvp03_alpha.yaml,supplied,,/name,contextual,MVP 0.3 Alpha independent planar reference (illustrative physical inputs)
+context,,mvp03_alpha.yaml,supplied,,/electrode/material,contextual,glassy_carbon
+context,,mvp03_alpha.yaml,supplied,,/cv/reference_electrode,contextual,configured theoretical reference (no conversion)
+context,,mvp03_alpha.yaml,supplied,,/parameter_provenance/status,contextual,"illustrative physical inputs, no experimental calibration"
+context,,mvp03_alpha.yaml,supplied,,/parameter_provenance/purpose,contextual,Independent numerical verification of planar reversible limit; not Peng or NMPI fit
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/type,/electrolyte/type,computational,microemulsion
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/temperature_K,/electrolyte/temperature_K,computational,298.15
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/nmpi_concentration_M_in_toluene,/electrolyte/nmpi_concentration_M_in_toluene,computational,0.01
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/composition_basis,/electrolyte/composition_basis,computational,volume_fraction
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/components/sls,/electrolyte/components/sls,inactive,0.15
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/components/toluene,/electrolyte/components/toluene,computational,0.05
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/components/water,/electrolyte/components/water,inactive,0.8
+physical,"{'/electrolyte/components/toluene': 'computational', '/electrolyte/nmpi_concentration_M_in_toluene': 'computational'}",nmpi_microemulsion.yaml,effective,/effective/concentration,/effective/concentration,computational,0.5
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/redox_accessible_fraction,/electrolyte/redox_accessible_fraction,computational,0.5
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/chemical_loss_rate_s,/electrolyte/chemical_loss_rate_s,computational,0.0
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/partition/accessible_to_reservoir_forward_s,/electrolyte/partition/accessible_to_reservoir_forward_s,computational,0.0
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/partition/reservoir_to_accessible_reverse_s,/electrolyte/partition/reservoir_to_accessible_reverse_s,computational,0.0
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/background/cathodic_scale_A_m2,/electrolyte/background/cathodic_scale_A_m2,computational,0.0
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/background/cathodic_onset_V,/electrolyte/background/cathodic_onset_V,inactive,-1.8
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/background/cathodic_slope_V,/electrolyte/background/cathodic_slope_V,inactive,0.1
+physical,{},nmpi_microemulsion.yaml,supplied,/electrolyte/conductivity_S_m,/electrolyte/conductivity_S_m,validation_only,0.3
+physical,{},nmpi_microemulsion.yaml,defaulted,/electrolyte/conductivity_model/mode,/electrolyte/conductivity_model/mode,inactive,measured
+physical,{},nmpi_microemulsion.yaml,defaulted,/electrolyte/conductivity_model/conducting_fraction,/electrolyte/conductivity_model/conducting_fraction,inactive,1.0
+physical,{},nmpi_microemulsion.yaml,defaulted,/electrolyte/conductivity_model/tortuosity,/electrolyte/conductivity_model/tortuosity,inactive,1.0
+physical,{},nmpi_microemulsion.yaml,defaulted,/electrolyte/conductivity_model/correlation_factor,/electrolyte/conductivity_model/correlation_factor,inactive,1.0
+physical,{'/electrolyte/conductivity_S_m': 'computational'},nmpi_microemulsion.yaml,effective,/effective/conductivity,/effective/conductivity,validation_only,0.3
+physical,{},nmpi_microemulsion.yaml,supplied,/electrode/geometry,/electrode/geometry,computational,planar_disk
+physical,{},nmpi_microemulsion.yaml,supplied,/electrode/radius_mm,/electrode/radius_mm,computational,1.5
+physical,{'/electrode/radius_mm': 'computational'},nmpi_microemulsion.yaml,effective,/effective/area,/effective/area,computational,7.068583470577034e-06
+physical,{},nmpi_microemulsion.yaml,supplied,/electrode/kinetic_active_fraction,/electrode/kinetic_active_fraction,computational,1.0
+physical,{},nmpi_microemulsion.yaml,supplied,/electrode/electron_transfer_k0_m_s,/electrode/electron_transfer_k0_m_s,computational,1e-05
+physical,{},nmpi_microemulsion.yaml,supplied,/electrode/transfer_coefficient,/electrode/transfer_coefficient,computational,0.5
+physical,{},nmpi_microemulsion.yaml,defaulted,/electrode/double_layer_capacitance_F_m2,/electrode/double_layer_capacitance_F_m2,inactive,0.0
+physical,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}",nmpi_microemulsion.yaml,effective,/effective/kinetic_rate,/effective/kinetic_rate,computational,1e-05
+physical,{},nmpi_microemulsion.yaml,supplied,/cell/electrolyte_volume_mL,/cell/electrolyte_volume_mL,validation_only,20.0
+physical,{},nmpi_microemulsion.yaml,supplied,/cell/diffusion_domain_um,/cell/diffusion_domain_um,computational,500.0
+physical,{},nmpi_microemulsion.yaml,supplied,/cell/electrode_spacing_mm,/cell/electrode_spacing_mm,validation_only,3.0
+physical,{},nmpi_microemulsion.yaml,defaulted,/cell/resistance_geometry_factor,/cell/resistance_geometry_factor,inactive,1.0
+physical,{},nmpi_microemulsion.yaml,defaulted,/cell/resistance_mode,/cell/resistance_mode,computational,manual
+physical,{},nmpi_microemulsion.yaml,supplied,/cell/uncompensated_resistance_ohm,/cell/uncompensated_resistance_ohm,computational,0.0
+physical,{'/cell/uncompensated_resistance_ohm': 'computational'},nmpi_microemulsion.yaml,effective,/effective/resistance,/effective/resistance,computational,0.0
+physical,{},nmpi_microemulsion.yaml,supplied,/cv/start_V,/cv/start_V,computational,-0.4
+physical,{},nmpi_microemulsion.yaml,supplied,/cv/vertex_V,/cv/vertex_V,computational,-1.9
+physical,{},nmpi_microemulsion.yaml,supplied,/cv/end_V,/cv/end_V,computational,-0.4
+physical,{},nmpi_microemulsion.yaml,supplied,/cv/scan_rate_V_s,/cv/scan_rate_V_s,computational,0.05
+physical,{},nmpi_microemulsion.yaml,supplied,/cv/cycles,/cv/cycles,computational,1.0
+physical,{},nmpi_microemulsion.yaml,supplied,/redox/electrons,/redox/electrons,computational,1.0
+physical,{},nmpi_microemulsion.yaml,supplied,/redox/formal_potential_V,/redox/formal_potential_V,computational,-1.5
+physical,{},nmpi_microemulsion.yaml,defaulted,/redox/initial_reduced_fraction,/redox/initial_reduced_fraction,computational,0.0
+physical,{'/redox/initial_reduced_fraction': 'computational'},nmpi_microemulsion.yaml,effective,/effective/initial_reduced_fraction,/effective/initial_reduced_fraction,computational,0.0
+physical,{},nmpi_microemulsion.yaml,supplied,/redox/diffusion_oxidized_m2_s,/redox/diffusion_oxidized_m2_s,computational,5e-10
+physical,{},nmpi_microemulsion.yaml,supplied,/redox/diffusion_reduced_m2_s,/redox/diffusion_reduced_m2_s,computational,5e-10
+physical,{},nmpi_microemulsion.yaml,defaulted,/transport/mode,/transport/mode,computational,legacy
+numerical,,nmpi_microemulsion.yaml,supplied,,/numerics/grid_points,computational,120
+numerical,,nmpi_microemulsion.yaml,supplied,,/numerics/time_step_s,computational,0.05
+numerical,,nmpi_microemulsion.yaml,defaulted,,/numerics/mesh_kind,validation_only,uniform
+numerical,,nmpi_microemulsion.yaml,defaulted,,/numerics/electrode_boundary,validation_only,cell_center
+numerical,,nmpi_microemulsion.yaml,defaulted,,/numerics/potential_root_tolerance_V,validation_only,1e-13
+numerical,,nmpi_microemulsion.yaml,defaulted,,/numerics/potential_root_rtol,validation_only,8.881784197001252e-16
+numerical,,nmpi_microemulsion.yaml,defaulted,,/numerics/positivity_tolerance_mol_m3,inactive,
+context,,nmpi_microemulsion.yaml,supplied,,/name,contextual,NMPI exploratory microemulsion CV
+context,,nmpi_microemulsion.yaml,supplied,,/electrode/material,contextual,glassy_carbon
+context,,nmpi_microemulsion.yaml,supplied,,/cv/reference_electrode,contextual,Ag_AgCl
+physical,,nmpi_microemulsion.yaml,supplied,,/numerics/nonlinear_tolerance,inactive,1e-08
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/type,/electrolyte/type,computational,microemulsion
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/temperature_K,/electrolyte/temperature_K,computational,298.15
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/nmpi_concentration_M_in_toluene,/electrolyte/nmpi_concentration_M_in_toluene,computational,0.01
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/composition_basis,/electrolyte/composition_basis,computational,volume_fraction
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/components/sls,/electrolyte/components/sls,inactive,0.15
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/components/toluene,/electrolyte/components/toluene,computational,0.05
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/components/water,/electrolyte/components/water,inactive,0.8
+physical,"{'/electrolyte/components/toluene': 'computational', '/electrolyte/nmpi_concentration_M_in_toluene': 'computational'}",nmpi_mvp02.yaml,effective,/effective/concentration,/effective/concentration,computational,0.5
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/redox_accessible_fraction,/electrolyte/redox_accessible_fraction,validation_only,0.5
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/chemical_loss_rate_s,/electrolyte/chemical_loss_rate_s,computational,0.0
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/partition/accessible_to_reservoir_forward_s,/electrolyte/partition/accessible_to_reservoir_forward_s,validation_only,0.0
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/partition/reservoir_to_accessible_reverse_s,/electrolyte/partition/reservoir_to_accessible_reverse_s,validation_only,0.0
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/background/cathodic_scale_A_m2,/electrolyte/background/cathodic_scale_A_m2,computational,0.0
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/background/cathodic_onset_V,/electrolyte/background/cathodic_onset_V,inactive,-1.8
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/background/cathodic_slope_V,/electrolyte/background/cathodic_slope_V,inactive,0.1
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/conductivity_S_m,/electrolyte/conductivity_S_m,computational,0.3
+physical,{},nmpi_mvp02.yaml,supplied,/electrolyte/conductivity_model/mode,/electrolyte/conductivity_model/mode,computational,measured
+physical,{},nmpi_mvp02.yaml,defaulted,/electrolyte/conductivity_model/conducting_fraction,/electrolyte/conductivity_model/conducting_fraction,inactive,1.0
+physical,{},nmpi_mvp02.yaml,defaulted,/electrolyte/conductivity_model/tortuosity,/electrolyte/conductivity_model/tortuosity,inactive,1.0
+physical,{},nmpi_mvp02.yaml,defaulted,/electrolyte/conductivity_model/correlation_factor,/electrolyte/conductivity_model/correlation_factor,inactive,1.0
+physical,{'/electrolyte/conductivity_S_m': 'computational'},nmpi_mvp02.yaml,effective,/effective/conductivity,/effective/conductivity,computational,0.3
+physical,{},nmpi_mvp02.yaml,supplied,/electrode/geometry,/electrode/geometry,computational,planar_disk
+physical,{},nmpi_mvp02.yaml,supplied,/electrode/radius_mm,/electrode/radius_mm,computational,1.5
+physical,{'/electrode/radius_mm': 'computational'},nmpi_mvp02.yaml,effective,/effective/area,/effective/area,computational,7.068583470577034e-06
+physical,{},nmpi_mvp02.yaml,supplied,/electrode/kinetic_active_fraction,/electrode/kinetic_active_fraction,computational,1.0
+physical,{},nmpi_mvp02.yaml,supplied,/electrode/electron_transfer_k0_m_s,/electrode/electron_transfer_k0_m_s,computational,1e-05
+physical,{},nmpi_mvp02.yaml,supplied,/electrode/transfer_coefficient,/electrode/transfer_coefficient,computational,0.5
+physical,{},nmpi_mvp02.yaml,supplied,/electrode/double_layer_capacitance_F_m2,/electrode/double_layer_capacitance_F_m2,computational,0.0
+physical,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}",nmpi_mvp02.yaml,effective,/effective/kinetic_rate,/effective/kinetic_rate,computational,1e-05
+physical,{},nmpi_mvp02.yaml,supplied,/cell/electrolyte_volume_mL,/cell/electrolyte_volume_mL,validation_only,20.0
+physical,{},nmpi_mvp02.yaml,supplied,/cell/diffusion_domain_um,/cell/diffusion_domain_um,computational,500.0
+physical,{},nmpi_mvp02.yaml,supplied,/cell/electrode_spacing_mm,/cell/electrode_spacing_mm,computational,3.0
+physical,{},nmpi_mvp02.yaml,supplied,/cell/resistance_geometry_factor,/cell/resistance_geometry_factor,computational,1.0
+physical,{},nmpi_mvp02.yaml,supplied,/cell/resistance_mode,/cell/resistance_mode,computational,conductivity
+physical,{},nmpi_mvp02.yaml,supplied,/cell/uncompensated_resistance_ohm,/cell/uncompensated_resistance_ohm,validation_only,0.0
+physical,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}",nmpi_mvp02.yaml,effective,/effective/resistance,/effective/resistance,computational,1414.710605261292
+physical,{},nmpi_mvp02.yaml,supplied,/cv/start_V,/cv/start_V,computational,-0.4
+physical,{},nmpi_mvp02.yaml,supplied,/cv/vertex_V,/cv/vertex_V,computational,-1.9
+physical,{},nmpi_mvp02.yaml,supplied,/cv/end_V,/cv/end_V,computational,-0.4
+physical,{},nmpi_mvp02.yaml,supplied,/cv/scan_rate_V_s,/cv/scan_rate_V_s,computational,0.05
+physical,{},nmpi_mvp02.yaml,supplied,/cv/cycles,/cv/cycles,computational,1.0
+physical,{},nmpi_mvp02.yaml,supplied,/redox/electrons,/redox/electrons,computational,1.0
+physical,{},nmpi_mvp02.yaml,supplied,/redox/formal_potential_V,/redox/formal_potential_V,computational,-1.5
+physical,{},nmpi_mvp02.yaml,defaulted,/redox/initial_reduced_fraction,/redox/initial_reduced_fraction,computational,0.0
+physical,{'/redox/initial_reduced_fraction': 'computational'},nmpi_mvp02.yaml,effective,/effective/initial_reduced_fraction,/effective/initial_reduced_fraction,computational,0.0
+physical,{},nmpi_mvp02.yaml,supplied,/redox/diffusion_oxidized_m2_s,/redox/diffusion_oxidized_m2_s,validation_only,5e-10
+physical,{},nmpi_mvp02.yaml,supplied,/redox/oxidized_charge,/redox/oxidized_charge,inactive,0.0
+physical,{},nmpi_mvp02.yaml,supplied,/redox/diffusion_reduced_m2_s,/redox/diffusion_reduced_m2_s,validation_only,5e-10
+physical,{},nmpi_mvp02.yaml,supplied,/redox/reduced_charge,/redox/reduced_charge,inactive,-1.0
+physical,{},nmpi_mvp02.yaml,supplied,/transport/mode,/transport/mode,computational,phase_resolved
+physical,{},nmpi_mvp02.yaml,supplied,/transport/reference_environment,/transport/reference_environment,computational,water
+physical,{},nmpi_mvp02.yaml,supplied,/transport/electrode_environment,/transport/electrode_environment,computational,water
+physical,{},nmpi_mvp02.yaml,supplied,environment/water/name,/transport/environments/0/name,computational,water
+physical,{},nmpi_mvp02.yaml,supplied,environment/water/fraction,/transport/environments/0/fraction,computational,0.7
+physical,{},nmpi_mvp02.yaml,supplied,environment/water/oxidized/diffusion,/transport/environments/0/diffusion_oxidized_m2_s,computational,5e-10
+physical,{},nmpi_mvp02.yaml,supplied,environment/water/oxidized/partition/configured,/transport/environments/0/partition_oxidized,computational,1.0
+physical,"{'/transport/reference_environment': 'contextual', 'environment/water/oxidized/partition/configured': 'computational'}",nmpi_mvp02.yaml,effective,environment/water/oxidized/partition/effective,/effective/environment~1water~1oxidized~1partition,computational,1.0
+physical,{},nmpi_mvp02.yaml,supplied,environment/water/reduced/diffusion,/transport/environments/0/diffusion_reduced_m2_s,computational,5e-10
+physical,{},nmpi_mvp02.yaml,supplied,environment/water/reduced/partition/configured,/transport/environments/0/partition_reduced,computational,1.0
+physical,"{'/transport/reference_environment': 'contextual', 'environment/water/reduced/partition/configured': 'computational'}",nmpi_mvp02.yaml,effective,environment/water/reduced/partition/effective,/effective/environment~1water~1reduced~1partition,computational,1.0
+physical,{},nmpi_mvp02.yaml,supplied,environment/oil/name,/transport/environments/1/name,computational,oil
+physical,{},nmpi_mvp02.yaml,supplied,environment/oil/fraction,/transport/environments/1/fraction,computational,0.1
+physical,{},nmpi_mvp02.yaml,supplied,environment/oil/oxidized/diffusion,/transport/environments/1/diffusion_oxidized_m2_s,computational,2e-10
+physical,{},nmpi_mvp02.yaml,supplied,environment/oil/oxidized/partition/configured,/transport/environments/1/partition_oxidized,computational,20.0
+physical,"{'/transport/reference_environment': 'contextual', 'environment/oil/oxidized/partition/configured': 'computational'}",nmpi_mvp02.yaml,effective,environment/oil/oxidized/partition/effective,/effective/environment~1oil~1oxidized~1partition,computational,20.0
+physical,{},nmpi_mvp02.yaml,supplied,environment/oil/reduced/diffusion,/transport/environments/1/diffusion_reduced_m2_s,computational,2e-10
+physical,{},nmpi_mvp02.yaml,supplied,environment/oil/reduced/partition/configured,/transport/environments/1/partition_reduced,computational,0.2
+physical,"{'/transport/reference_environment': 'contextual', 'environment/oil/reduced/partition/configured': 'computational'}",nmpi_mvp02.yaml,effective,environment/oil/reduced/partition/effective,/effective/environment~1oil~1reduced~1partition,computational,0.2
+physical,{},nmpi_mvp02.yaml,supplied,environment/interface/name,/transport/environments/2/name,computational,interface
+physical,{},nmpi_mvp02.yaml,supplied,environment/interface/fraction,/transport/environments/2/fraction,computational,0.2
+physical,{},nmpi_mvp02.yaml,supplied,environment/interface/oxidized/diffusion,/transport/environments/2/diffusion_oxidized_m2_s,computational,1e-10
+physical,{},nmpi_mvp02.yaml,supplied,environment/interface/oxidized/partition/configured,/transport/environments/2/partition_oxidized,computational,5.0
+physical,"{'/transport/reference_environment': 'contextual', 'environment/interface/oxidized/partition/configured': 'computational'}",nmpi_mvp02.yaml,effective,environment/interface/oxidized/partition/effective,/effective/environment~1interface~1oxidized~1partition,computational,5.0
+physical,{},nmpi_mvp02.yaml,supplied,environment/interface/reduced/diffusion,/transport/environments/2/diffusion_reduced_m2_s,computational,1e-10
+physical,{},nmpi_mvp02.yaml,supplied,environment/interface/reduced/partition/configured,/transport/environments/2/partition_reduced,computational,3.0
+physical,"{'/transport/reference_environment': 'contextual', 'environment/interface/reduced/partition/configured': 'computational'}",nmpi_mvp02.yaml,effective,environment/interface/reduced/partition/effective,/effective/environment~1interface~1reduced~1partition,computational,3.0
+physical,{},nmpi_mvp02.yaml,supplied,exchange/water/oil/from,/transport/exchange/0/from,computational,water
+physical,{},nmpi_mvp02.yaml,supplied,exchange/water/oil/to,/transport/exchange/0/to,computational,oil
+physical,{},nmpi_mvp02.yaml,supplied,exchange/water/oil/rate,/transport/exchange/0/rate_s,computational,0.2
+physical,{},nmpi_mvp02.yaml,supplied,exchange/water/interface/from,/transport/exchange/1/from,computational,water
+physical,{},nmpi_mvp02.yaml,supplied,exchange/water/interface/to,/transport/exchange/1/to,computational,interface
+physical,{},nmpi_mvp02.yaml,supplied,exchange/water/interface/rate,/transport/exchange/1/rate_s,computational,0.5
+numerical,,nmpi_mvp02.yaml,supplied,,/numerics/grid_points,computational,120
+numerical,,nmpi_mvp02.yaml,supplied,,/numerics/time_step_s,computational,0.05
+numerical,,nmpi_mvp02.yaml,defaulted,,/numerics/mesh_kind,computational,uniform
+numerical,,nmpi_mvp02.yaml,defaulted,,/numerics/electrode_boundary,computational,cell_center
+numerical,,nmpi_mvp02.yaml,defaulted,,/numerics/potential_root_tolerance_V,computational,1e-13
+numerical,,nmpi_mvp02.yaml,defaulted,,/numerics/potential_root_rtol,computational,8.881784197001252e-16
+numerical,,nmpi_mvp02.yaml,defaulted,,/numerics/positivity_tolerance_mol_m3,computational,
+context,,nmpi_mvp02.yaml,supplied,,/name,contextual,NMPI MVP 0.2 coupled exploratory environments
+context,,nmpi_mvp02.yaml,supplied,,/electrolyte/conductivity_provenance,contextual,illustrative placeholder; NOT measured for NMPI
+context,,nmpi_mvp02.yaml,supplied,,/electrode/material,contextual,glassy_carbon
+context,,nmpi_mvp02.yaml,supplied,,/cv/reference_electrode,contextual,Ag_AgCl
+physical,,nmpi_mvp02.yaml,supplied,,/numerics/nonlinear_tolerance,inactive,1e-08
+context,,nmpi_mvp02.yaml,supplied,,/parameter_provenance/status,contextual,illustrative
+context,,nmpi_mvp02.yaml,supplied,,/parameter_provenance/source,contextual,Exploratory NMPI formulation; no experimental parameter validation
+context,,nmpi_mvp02.yaml,supplied,,/parameter_provenance/environment_fractions,contextual,Hypothetical homogenized fractions independent of feed recipe
+context,,nmpi_mvp02.yaml,supplied,,/parameter_provenance/partition,contextual,Illustrative oxidized-neutral/reduced-charged hypotheses; species charges unverified
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/type,/electrolyte/type,computational,microemulsion
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/temperature_K,/electrolyte/temperature_K,computational,298.15
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/nmpi_concentration_M_in_toluene,/electrolyte/nmpi_concentration_M_in_toluene,computational,0.01
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/composition_basis,/electrolyte/composition_basis,computational,volume_fraction
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/components/sls,/electrolyte/components/sls,inactive,0.15
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/components/toluene,/electrolyte/components/toluene,computational,0.05
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/components/water,/electrolyte/components/water,inactive,0.8
+physical,"{'/electrolyte/components/toluene': 'computational', '/electrolyte/nmpi_concentration_M_in_toluene': 'computational'}",nmpi_mvp02_package.yaml,effective,/effective/concentration,/effective/concentration,computational,0.5
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/redox_accessible_fraction,/electrolyte/redox_accessible_fraction,computational,0.5
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/chemical_loss_rate_s,/electrolyte/chemical_loss_rate_s,computational,0.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/partition/accessible_to_reservoir_forward_s,/electrolyte/partition/accessible_to_reservoir_forward_s,computational,0.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/partition/reservoir_to_accessible_reverse_s,/electrolyte/partition/reservoir_to_accessible_reverse_s,computational,0.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/background/cathodic_scale_A_m2,/electrolyte/background/cathodic_scale_A_m2,computational,0.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/background/cathodic_onset_V,/electrolyte/background/cathodic_onset_V,inactive,-1.8
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/background/cathodic_slope_V,/electrolyte/background/cathodic_slope_V,inactive,0.1
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/conductivity_S_m,/electrolyte/conductivity_S_m,computational,0.3
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrolyte/conductivity_model/mode,/electrolyte/conductivity_model/mode,computational,measured
+physical,{},nmpi_mvp02_package.yaml,defaulted,/electrolyte/conductivity_model/conducting_fraction,/electrolyte/conductivity_model/conducting_fraction,inactive,1.0
+physical,{},nmpi_mvp02_package.yaml,defaulted,/electrolyte/conductivity_model/tortuosity,/electrolyte/conductivity_model/tortuosity,inactive,1.0
+physical,{},nmpi_mvp02_package.yaml,defaulted,/electrolyte/conductivity_model/correlation_factor,/electrolyte/conductivity_model/correlation_factor,inactive,1.0
+physical,{'/electrolyte/conductivity_S_m': 'computational'},nmpi_mvp02_package.yaml,effective,/effective/conductivity,/effective/conductivity,computational,0.3
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrode/geometry,/electrode/geometry,computational,planar_disk
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrode/radius_mm,/electrode/radius_mm,computational,1.5
+physical,{'/electrode/radius_mm': 'computational'},nmpi_mvp02_package.yaml,effective,/effective/area,/effective/area,computational,7.068583470577034e-06
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrode/kinetic_active_fraction,/electrode/kinetic_active_fraction,computational,1.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrode/electron_transfer_k0_m_s,/electrode/electron_transfer_k0_m_s,computational,1e-05
+physical,{},nmpi_mvp02_package.yaml,supplied,/electrode/transfer_coefficient,/electrode/transfer_coefficient,computational,0.5
+physical,{},nmpi_mvp02_package.yaml,defaulted,/electrode/double_layer_capacitance_F_m2,/electrode/double_layer_capacitance_F_m2,inactive,0.0
+physical,"{'/electrode/electron_transfer_k0_m_s': 'computational', '/electrode/kinetic_active_fraction': 'computational'}",nmpi_mvp02_package.yaml,effective,/effective/kinetic_rate,/effective/kinetic_rate,computational,1e-05
+physical,{},nmpi_mvp02_package.yaml,supplied,/cell/electrolyte_volume_mL,/cell/electrolyte_volume_mL,validation_only,20.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/cell/diffusion_domain_um,/cell/diffusion_domain_um,computational,500.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/cell/electrode_spacing_mm,/cell/electrode_spacing_mm,computational,3.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/cell/resistance_geometry_factor,/cell/resistance_geometry_factor,computational,1.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/cell/resistance_mode,/cell/resistance_mode,computational,conductivity
+physical,{},nmpi_mvp02_package.yaml,supplied,/cell/uncompensated_resistance_ohm,/cell/uncompensated_resistance_ohm,validation_only,0.0
+physical,"{'/cell/electrode_spacing_mm': 'computational', '/cell/resistance_geometry_factor': 'computational', '/effective/area': 'computational', '/effective/conductivity': 'computational'}",nmpi_mvp02_package.yaml,effective,/effective/resistance,/effective/resistance,computational,1414.710605261292
+physical,{},nmpi_mvp02_package.yaml,supplied,/cv/start_V,/cv/start_V,computational,-0.4
+physical,{},nmpi_mvp02_package.yaml,supplied,/cv/vertex_V,/cv/vertex_V,computational,-1.9
+physical,{},nmpi_mvp02_package.yaml,supplied,/cv/end_V,/cv/end_V,computational,-0.4
+physical,{},nmpi_mvp02_package.yaml,supplied,/cv/scan_rate_V_s,/cv/scan_rate_V_s,computational,0.05
+physical,{},nmpi_mvp02_package.yaml,supplied,/cv/cycles,/cv/cycles,computational,1.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/redox/electrons,/redox/electrons,computational,1.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/redox/formal_potential_V,/redox/formal_potential_V,computational,-1.5
+physical,{},nmpi_mvp02_package.yaml,defaulted,/redox/initial_reduced_fraction,/redox/initial_reduced_fraction,computational,0.0
+physical,{'/redox/initial_reduced_fraction': 'computational'},nmpi_mvp02_package.yaml,effective,/effective/initial_reduced_fraction,/effective/initial_reduced_fraction,computational,0.0
+physical,{},nmpi_mvp02_package.yaml,supplied,/redox/diffusion_oxidized_m2_s,/redox/diffusion_oxidized_m2_s,computational,5e-10
+physical,{},nmpi_mvp02_package.yaml,supplied,/redox/diffusion_reduced_m2_s,/redox/diffusion_reduced_m2_s,computational,5e-10
+physical,{},nmpi_mvp02_package.yaml,defaulted,/transport/mode,/transport/mode,computational,legacy
+numerical,,nmpi_mvp02_package.yaml,supplied,,/numerics/grid_points,computational,120
+numerical,,nmpi_mvp02_package.yaml,supplied,,/numerics/time_step_s,computational,0.05
+numerical,,nmpi_mvp02_package.yaml,defaulted,,/numerics/mesh_kind,validation_only,uniform
+numerical,,nmpi_mvp02_package.yaml,defaulted,,/numerics/electrode_boundary,validation_only,cell_center
+numerical,,nmpi_mvp02_package.yaml,defaulted,,/numerics/potential_root_tolerance_V,validation_only,1e-13
+numerical,,nmpi_mvp02_package.yaml,defaulted,,/numerics/potential_root_rtol,validation_only,8.881784197001252e-16
+numerical,,nmpi_mvp02_package.yaml,defaulted,,/numerics/positivity_tolerance_mol_m3,inactive,
+context,,nmpi_mvp02_package.yaml,supplied,,/name,contextual,NMPI exploratory microemulsion CV
+context,,nmpi_mvp02_package.yaml,supplied,,/electrode/material,contextual,glassy_carbon
+context,,nmpi_mvp02_package.yaml,supplied,,/cv/reference_electrode,contextual,Ag_AgCl
+physical,,nmpi_mvp02_package.yaml,supplied,,/numerics/nonlinear_tolerance,inactive,1e-08

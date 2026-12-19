@@ -8,8 +8,8 @@ import { join, extname, resolve, sep } from 'node:path';
 const job = '[a-zA-Z0-9_-]{1,128}';
 const role = '(?:baseline|optimized)';
 const routes = {
-  GET: new RegExp('^(?:/openapi\\.json|/v1/(?:status|history|reference|beta/contract|generalized/(?:policy|jobs/'+job+'(?:/(?:result|evidence|report/(?:json|pdf)))?)|jobs/'+job+'/(?:comparison|result|diagnostics/'+role+'|export/'+role+'/csv|report/'+role+'/(?:json|pdf))|uncertainty/(?:execution-policy|jobs/'+job+'(?:/(?:result|evidence))?)))$'),
-  POST: new RegExp('^/v1/(?:formulation/review|generalized/(?:authorize|property-screening|jobs|jobs/'+job+'/(?:cancel|report/(?:json|pdf)))|jobs/'+job+'/experimental-comparison/'+role+'|uncertainty/jobs(?:/'+job+'/(?:cancel|resume))?)$')
+  GET: new RegExp('^(?:/openapi\\.json|/v1/(?:storage(?:/archive/'+job+')?|status|history|reference|beta/contract|integration/(?:formulation/examples|heldout/example)|generalized/(?:policy|jobs/'+job+'(?:/(?:result|evidence|report/(?:json|pdf)))?)|jobs/'+job+'(?:/(?:comparison|result|diagnostics/'+role+'|export/'+role+'/csv|report/'+role+'/(?:json|pdf)))?|uncertainty/(?:execution-policy|jobs/'+job+'(?:/(?:result|evidence))?)))$'),
+  POST: new RegExp('^/v1/(?:storage/(?:purge-failed|archive/'+job+')|integration/(?:formulation/(?:recognize|properties|review|freeze|replay)|heldout/validate)|jobs|generalized/(?:authorize|property-screening|jobs|jobs/'+job+'/(?:cancel|report/(?:json|pdf)))|jobs/'+job+'/experimental-comparison/'+role+'|uncertainty/jobs(?:/'+job+'/(?:cancel|resume))?)$')
 };
 const quiet = () => {};
 const json = (res, status, detail) => {
